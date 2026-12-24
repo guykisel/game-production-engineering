@@ -1,0 +1,8 @@
+.venv/
+.cache/
+site/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.rumdl_cache/

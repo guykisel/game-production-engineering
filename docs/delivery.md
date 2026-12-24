@@ -1,0 +1,26 @@
+# Do more edits turn into more playable changes?
+
+<!-- AUTHOR NOTES · Synthesis · proposed, not copy
+What changes when the cost of drafting falls?
+
+- Separate attempts, integrated work, verified artifacts, experiments, releases and player value. More arrivals may saturate a fixed stage or enable more ambitious work.
+- Track scope and first-pass quality as rival explanations. Recompute demand per verified result when retries change. Build capacity can stay idle while review is limiting.
+- Synthetic: Ten jobs/hour capacity facing twelve arrivals/hour grows a backlog by two/hour while conditions hold, absent diversion. If two redundant retries disappear, the arithmetic changes.
+- Push back: Tool adoption is not submission rate. Outcomes may improve through quality at flat counts. No general ranking of game versus other tooling follows from one company.
+- Check: Which steps got busier? Who changed behavior? Which output did the study actually measure, and what would count as valuable here?
+- Figure idea: Separate count series, not a funnel that implies every commit maps to a release.
+
+Source leads (verify before citing):
+- Anthropic · Redesigning source control (Oct 2026): First-party infrastructure change at exceptional scale. No causal AI estimate.
+  https://www.anthropic.com/research/redesigning-source-control
+- Demirer et al. · Writing Code vs. Shipping Code (Sept 2026 PDF): Matched observational estimates; repository releases are not verified game changes.
+  https://www.mertdemirer.com/Papers/Demirer_Writing_vs_shipping_code.pdf
+- METR · Follow-up and caveats (Feb 2026): Who participates and overlapping agent work complicate comparisons.
+  https://metr.org/blog/2026-02-24-uplift-update/
+-->
+
+## Related questions
+
+- [AI wrote the fix. How does it know it worked?](agent-feedback.md)
+- [Can a faster build leave throughput unchanged?](flow.md)
+- [When should we stop optimizing?](margin.md)

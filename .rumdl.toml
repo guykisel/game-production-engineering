@@ -1,0 +1,3 @@
+[global]
+# Allow paragraphs to soft-wrap, including source URLs in drafting comments.
+disable = ["MD013"]

@@ -1,0 +1,26 @@
+# When is an internal failure an incident?
+
+<!-- AUTHOR NOTES · Decision · proposed, not copy
+What consequence changes the urgency of restoring an internal path?
+
+- Classify by blocked outcomes, time sensitivity, reachable alternatives and who can restore service. Define escalation and communication separately.
+- A recovery dependency can matter even when it does not serve traffic. Separate notification from intervention and remediation.
+- Synthetic: A release path is unavailable. On a quiet day a tested alternative exists. During a time-sensitive fix the same fault may determine recovery time.
+- Push back: Not every degraded service warrants interruption. A page with no possible responder action adds harm. Decide coverage based on realistic mitigation.
+- Check: Name a fallback, when it was last exercised, who can invoke it, and what waiting until staffed hours changes.
+- Figure idea: Matrix: urgency × usable fallback. Avoid copying any real severity policy.
+
+Source leads (verify before citing):
+- Google SRE · Monitoring Distributed Systems (2016): Symptoms vs causes and the cost of alerts.
+  https://sre.google/sre-book/monitoring-distributed-systems/
+- Google SRE · Postmortem Culture (2016): Action items and discoverability across teams.
+  https://sre.google/sre-book/postmortem-culture/
+- SRE Workbook · Implementing SLOs (2018): Using service objectives to prioritize work, not universal targets.
+  https://sre.google/workbook/implementing-slos/
+-->
+
+## Related questions
+
+- [What changes between a prototype and a dependable release?](release.md)
+- [What keeps a working pipeline working?](service.md)
+- [When does a failure become actionable?](diagnosis.md)

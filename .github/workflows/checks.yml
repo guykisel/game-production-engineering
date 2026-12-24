@@ -1,0 +1,35 @@
+name: Check guide
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  guide:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install pinned tools
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Markdown
+        run: rumdl check docs ./*.md
+      - name: Typos
+        if: ${{ !cancelled() }}
+        run: typos docs ./*.md
+      - name: Check links and build
+        if: ${{ !cancelled() }}
+        run: zensical build --clean --strict
+      - name: Check rendered pages and search for drafting notes
+        run: |
+          test -s site/index.html
+          test -s site/search.json
+          status=0
+          grep -rFl --include='*.html' --include='*.json' 'AUTHOR NOTES' site/ || status=$?
+          test "$status" -eq 1

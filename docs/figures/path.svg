@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d"><title id="t">Why a shorter compile can leave the finish fixed</title><desc id="d">Prepare for 4 minutes. Compile for 8 and cook for 15 in parallel. Package for 5. Total: 24 minutes.</desc>
+<rect width="720" height="420" rx="12" fill="#fbfaf6"/><g font-family="Segoe UI, Arial, sans-serif">
+<text x="32" y="40" fill="#08675f" font-size="18" font-weight="700" text-anchor="start">ILLUSTRATION  /  SYNTHETIC</text>
+<text x="32" y="83" fill="#193042" font-size="28" font-weight="700" text-anchor="start">Why a shorter compile can leave the finish fixed</text>
+<text x="32" y="146" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Prepare</text>
+<rect x="141" y="121" width="88" height="36" fill="#08675f"/>
+<text x="185" y="146" fill="white" font-size="19" font-weight="700" text-anchor="middle">4 min</text>
+<text x="32" y="195" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Compile</text>
+<rect x="229" y="170" width="176" height="36" fill="#4b6171"/>
+<text x="317" y="195" fill="white" font-size="19" font-weight="700" text-anchor="middle">8 min</text>
+<text x="32" y="244" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Cook</text>
+<rect x="229" y="219" width="330" height="36" fill="#08675f"/>
+<text x="394" y="244" fill="white" font-size="19" font-weight="700" text-anchor="middle">15 min</text>
+<text x="32" y="293" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Package</text>
+<rect x="559" y="268" width="110" height="36" fill="#08675f"/>
+<text x="614" y="293" fill="white" font-size="19" font-weight="700" text-anchor="middle">5 min</text>
+<text x="141" y="332" fill="#4b6171" font-size="18" font-weight="500" text-anchor="middle">0</text>
+<text x="229" y="332" fill="#4b6171" font-size="18" font-weight="500" text-anchor="middle">4</text>
+<text x="405" y="332" fill="#4b6171" font-size="18" font-weight="500" text-anchor="middle">12</text>
+<text x="559" y="332" fill="#4b6171" font-size="18" font-weight="500" text-anchor="middle">19</text>
+<text x="669" y="332" fill="#4b6171" font-size="18" font-weight="500" text-anchor="middle">24</text>
+<rect x="405" y="187" width="154" height="3" fill="#ad4822"/>
+<text x="482" y="178" fill="#ad4822" font-size="18" font-weight="600" text-anchor="middle">7 min slack</text>
+<text x="32" y="384" fill="#193042" font-size="23" font-weight="600" text-anchor="start">Earliest finish: 4 + max(8, 15) + 5 = 24 minutes.</text>
+</g></svg>

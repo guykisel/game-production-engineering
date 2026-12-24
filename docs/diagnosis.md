@@ -1,0 +1,26 @@
+# When does a failure become actionable?
+
+<!-- AUTHOR NOTES · Practice · proposed, not copy
+What would let the recipient take the next valid step?
+
+- Include affected target, input revision, violated contract, relevant evidence and smallest meaningful recheck. Separate symptom grouping from attribution.
+- A source-level diagnostic can outlast log format changes. Similar-looking symptoms can have different causes; keep an escape route to underlying evidence.
+- Synthetic: A notification says package failed. The useful information is which consumer needs the missing asset, which target excluded it and who owns that decision.
+- Push back: A precise-looking wrong owner can waste more time. Broad incidents should be coordinated once rather than assigned to every submitting team.
+- Check: Compare time to a useful next action, misroutes and repeated escalations, not raw alert delivery. Can a non-specialist recover safely?
+- Figure idea: Before/after diagnostic using invented names. Highlight the new decision, not the amount of text.
+
+Source leads (verify before citing):
+- Epic · Horde build health (UE 5.9): Fingerprints, spans and attribution; grouping remains an inference.
+  https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-health-for-unreal-engine
+- Google SRE · Monitoring Distributed Systems (2016): Symptoms vs causes and the cost of alerts.
+  https://sre.google/sre-book/monitoring-distributed-systems/
+- Sadowski · Static Analysis (2020): Review advice vs gates, actionability and effective false positives.
+  https://abseil.io/resources/swe-book/html/ch20.html
+-->
+
+## Related questions
+
+- [Where does the feedback loop actually end?](loop.md)
+- [What did the green retry prove?](flaky.md)
+- [When is an internal failure an incident?](incidents.md)

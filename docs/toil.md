@@ -1,0 +1,26 @@
+# Why does recovery keep displacing prevention?
+
+<!-- AUTHOR NOTES · Mechanism · proposed, not copy
+Is the next hour better spent on restoration, diagnosis or removing recurrence?
+
+- Separate novel incidents from recurring manual recovery. Model a possible loop: recurring interruptions displace prevention, leaving the same failure to recur.
+- Compare the cost of the whole failure class with the next intervention, not mean time per ticket alone.
+- Synthetic: Ten recoveries at six minutes each cost as much responder time as three at twenty. A shorter incident can coexist with more people blocked.
+- Push back: Urgent recovery can be the right choice. Recurrence may reflect workload growth; normalize by exposure and inspect total cost too.
+- Check: Would the proposed change actually have prevented the last few events? Who checks back after rollout when attention moves elsewhere?
+- Figure idea: Use the two equal-hour examples; a loop diagram only if the reinforcing mechanism needs explanation.
+
+Source leads (verify before citing):
+- Google SRE · Eliminating Toil (2016): Recurring operational work vs durable engineering. Local staffing goals are not prescriptions.
+  https://sre.google/sre-book/eliminating-toil/
+- Keating et al. · Overcoming the Improvement Paradox (1999, abstract): System feedback can erase apparent improvement. Non-game settings.
+  https://web.mit.edu/jsterman/www/EMJPaper.html
+- Google SRE · Postmortem Culture (2016): Action items and discoverability across teams.
+  https://sre.google/sre-book/postmortem-culture/
+-->
+
+## Related questions
+
+- [When is an internal failure an incident?](incidents.md)
+- [What would make another week of engineering worthwhile?](value.md)
+- [When should teams share the machinery?](sharing.md)

@@ -1,0 +1,24 @@
+# Where does the feedback loop actually end?
+
+<!-- AUTHOR NOTES · Mechanism · proposed, not copy
+When did someone learn enough to change course?
+
+- Distinguish editing, waiting, computation, delivery, noticing, understanding and action. Work backwards from the decision, not forwards from CI start.
+- Track the first actionable answer separately from the final verified outcome. An early rejection can be useful without proving the repair.
+- Synthetic: A check turns red at 10:04. The right person sees it at 10:21 and learns which target failed at 10:33. A faster check may not remove those 29 minutes.
+- Push back: Work may overlap another useful task; elapsed delay is not active labor. A vague early warning can add distraction.
+- Check: Find the first time an informed person could act. Was more evidence needed, or did it already exist somewhere else?
+- Figure idea: A timeline with separate marks for reported, seen and understood. Mark unknowns explicitly.
+
+Source leads (verify before citing):
+- DevEx author interview (2023): Surveys and observations complement system data. Practitioner discussion.
+  https://newsletter.pragmaticengineer.com/p/developer-productivity-a-new-framework
+- SRE Workbook · Data Processing Pipelines (2018): End-to-end measurement; a data record is not a creative experiment.
+  https://sre.google/workbook/data-processing/
+-->
+
+## Related questions
+
+- [How do you follow a change across tools?](trace.md)
+- [When does a failure become actionable?](diagnosis.md)
+- [When is waiting actually expensive?](attention.md)

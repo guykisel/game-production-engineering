@@ -1,0 +1,28 @@
+# What can we know before the build?
+
+<!-- AUTHOR NOTES · Decision · proposed, not copy
+Can an early check safely reject a candidate without reproducing the whole pipeline?
+
+- Identify the earliest available evidence for each failure class. Distinguish a sufficient reason for rejection, no finding and insufficient evidence. Unknown routes to a stronger check.
+- An early negative is useful even if success proves very little. Keep the authoritative target path and creative evaluation separate.
+- Synthetic: A required reference points to excluded content. The dependency exists now, but target substitutions might not yet have been resolved.
+- Push back: If an existing command already rejects it cheaply, expose that result sooner. If a later stage creates the relevant facts, move the check there instead.
+- Check: How often is the cause both expensive and knowable from the saved snapshot? What does every clean edit pay?
+- Figure idea: Decision tree: complete facts? → proven conflict? → reject, defer, or no finding. Label all outcomes.
+
+Source leads (verify before citing):
+- Epic · Data Validation (UE 5.9): Save-time and command-line paths; verify enabled rule sets.
+  https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine
+- Sadowski · Static Analysis (2020): Review advice vs gates, actionability and effective false positives.
+  https://abseil.io/resources/swe-book/html/ch20.html
+- Tannenbaum · Continuous Integration (2020): Trade-offs in pre- and post-submit coverage.
+  https://abseil.io/resources/swe-book/html/ch23.html
+- Hines · TestMonkey (GDC 2023, abstract): Local vs remote tests and presenting results; no independent outcomes.
+  https://gdcvault.com/play/1029379/Tools-Summit-TestMonkey-Automated-Testing
+-->
+
+## Related questions
+
+- [Can this icon ship on the target?](rule.md)
+- [Who checks the validator?](validation.md)
+- [AI wrote the fix. How does it know it worked?](agent-feedback.md)

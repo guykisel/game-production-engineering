@@ -1,0 +1,26 @@
+# How do you follow a change across tools?
+
+<!-- AUTHOR NOTES · Practice · proposed, not copy
+What is the smallest trace that can distinguish two competing explanations?
+
+- Keep work intent, snapshot, run, attempt, target, artifact and use distinct. Record join keys, desired outcome, terminal reason and times. Batches and fan-out need links beyond a parent ID.
+- Mark missing joins as unknown. Validate ordering, sampling and overhead. Collect minimal workflow events, not raw content or an individual productivity trail.
+- Synthetic: Two edits enter one run, two targets fan out, one retries, one reaches the device. A run ID alone cannot tell which version the group saw.
+- Push back: A volunteer walkthrough or existing artifact manifest may answer the question without new instrumentation. Avoid treating absence of a local event as zero duration.
+- Check: Which join changes the decision? What coverage and clock accuracy does it need? Can the data be discarded after that decision?
+- Figure idea: Draw only the join that changes the answer. Show the unmatched event rather than silently removing it.
+
+Source leads (verify before citing):
+- OpenTelemetry · Traces (2026): Trace structure and span links; not a mandate for a particular backend.
+  https://opentelemetry.io/docs/concepts/signals/traces/
+- SRE Workbook · Data Processing Pipelines (2018): End-to-end measurement; a data record is not a creative experiment.
+  https://sre.google/workbook/data-processing/
+- Jaspan · Measuring Engineering Productivity (2020): Triage: which decisions can change, and who can act?
+  https://abseil.io/resources/swe-book/html/ch07.html
+-->
+
+## Related questions
+
+- [Where does the feedback loop actually end?](loop.md)
+- [Did the pipeline improve, or did the workload change?](mix.md)
+- [What would make another week of engineering worthwhile?](value.md)

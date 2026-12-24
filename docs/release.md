@@ -1,0 +1,26 @@
+# What changes between a prototype and a dependable release?
+
+<!-- AUTHOR NOTES · Domain · proposed, not copy
+Which assumptions stop being safe when players depend on the result?
+
+- Map version identity, reproducible inputs, approval, distribution, compatibility, recovery and observability. Decide what must still work when the original author is absent.
+- A narrow change can affect a wide audience. Treat data and configuration as releases when consequences justify it.
+- Synthetic: A valid configuration references content only a newer client understands. Compare a format check, compatibility check and a staged rollout.
+- Push back: A tiny experiment should not inherit every launch control. Some compatibility failures resist rollback; explicitly consider forward repair.
+- Check: Can a second person identify the active version, affected cohort and a tested safe next step? What can be reused on the next title?
+- Figure idea: A release timeline with one point where reversing becomes costly; specify the hypothetical assumption.
+
+Source leads (verify before citing):
+- Google SRE · Reliable Product Launches (2016): Reusable checks for launch readiness; not a game certification guide.
+  https://sre.google/sre-book/reliable-product-launches/
+- Google SRE · Release Engineering (2016): Self-service release processes and repeatable construction.
+  https://sre.google/sre-book/release-engineering/
+- SRE Workbook · Canarying Releases (2018): Limited exposure and evaluation before a broader rollout.
+  https://sre.google/workbook/canarying-releases/
+-->
+
+## Related questions
+
+- [When is an internal failure an incident?](incidents.md)
+- [What can we know before the build?](preflight.md)
+- [When should teams share the machinery?](sharing.md)

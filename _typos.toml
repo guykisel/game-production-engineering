@@ -1,0 +1,3 @@
+[default.extend-words]
+# Unreal Engine, as used in versioned documentation references.
+UE = "UE"

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" width="720" height="416" role="img" aria-labelledby="t d">
+<title id="t">Two 30-minute builds. Only one can make the playtest by skipping the queue.</title>
+<desc id="d">Illustration. Both changes are ready to submit at 1:40 for a 2 pm playtest. A waits 18 minutes, then runs for 12. B waits 2 minutes, then runs for 28. Without waiting A would finish at 1:52; B would still finish at 2:08.</desc>
+<defs><pattern id="wait" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="9" height="9" fill="#fee3aa"/><path d="M0 0V9" stroke="#ad741c" stroke-width="2"/></pattern></defs>
+<rect width="720" height="416" rx="10" fill="#fbfaf6"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#172f40">
+<text x="32" y="38" font-size="19" font-weight="bold" letter-spacing="1.4">ILLUSTRATIVE  /  NO RETRIES</text>
+<text x="32" y="75" font-size="29" font-weight="bold">Two 30-minute builds. One deadline.</text>
+<g font-size="21" font-weight="600"><text x="56" y="118">1:40 · Submit</text><text x="456" y="118" text-anchor="middle" fill="#9e302d">2:00 · Playtest</text><text x="656" y="118" text-anchor="end">2:10</text></g>
+<path d="M56 133H656 M56 128v10 M656 128v10" fill="none" stroke="#75838a" stroke-width="2"/>
+<rect x="56" y="152" width="360" height="50" fill="url(#wait)"/><rect x="416" y="152" width="240" height="50" fill="#175e67"/>
+<rect x="56" y="234" width="40" height="50" fill="url(#wait)"/><rect x="96" y="234" width="560" height="50" fill="#175e67"/>
+<g font-size="22" font-weight="bold"><text x="23" y="185">A</text><text x="23" y="267">B</text><text x="236" y="185" text-anchor="middle">18 min waiting</text><text x="76" y="267" text-anchor="middle">2</text><text x="556" y="185" text-anchor="middle" fill="white">12 min running</text><text x="265" y="267" text-anchor="middle" fill="white">28 min running</text></g>
+<path d="M456 128V298" stroke="#fbfaf6" stroke-width="7"/><path d="M456 128V298" stroke="#9e302d" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="56" y="330" font-size="23" font-weight="bold">What if neither build had to wait?</text>
+<text x="56" y="367" font-size="22">A finishes at <tspan font-weight="bold">1:52</tspan>, eight minutes early.</text>
+<text x="56" y="397" font-size="22">B finishes at <tspan font-weight="bold">2:08</tspan>, eight minutes late.</text>
+</g></svg>

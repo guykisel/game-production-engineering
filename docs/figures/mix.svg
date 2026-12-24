@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d"><title id="t">The average fell. Both paths got slower.</title><desc id="d">Quick: 5 to 6 minutes. Full: 25 to 26. Increasing the quick share from 20 to 80 percent dropped the mean from 21 to 10.</desc>
+<rect width="720" height="420" rx="12" fill="#fbfaf6"/><g font-family="Segoe UI, Arial, sans-serif">
+<text x="32" y="40" fill="#08675f" font-size="18" font-weight="700" text-anchor="start">ILLUSTRATION  /  SYNTHETIC</text>
+<text x="32" y="83" fill="#193042" font-size="28" font-weight="700" text-anchor="start">The average fell. Both paths got slower.</text>
+<text x="32" y="142" fill="#4b6171" font-size="21" font-weight="600" text-anchor="start">Path</text>
+<text x="345" y="142" fill="#4b6171" font-size="21" font-weight="600" text-anchor="start">Before</text>
+<text x="560" y="142" fill="#4b6171" font-size="21" font-weight="600" text-anchor="start">After</text>
+<rect x="32" y="154" width="650" height="1" fill="#c6d0cd"/>
+<text x="32" y="184" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Quick build</text>
+<text x="345" y="184" fill="#193042" font-size="21" font-weight="600" text-anchor="start">5 min</text>
+<text x="560" y="184" fill="#ad4822" font-size="21" font-weight="700" text-anchor="start">6 min</text>
+<rect x="32" y="204" width="650" height="1" fill="#c6d0cd"/>
+<text x="32" y="234" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Full build</text>
+<text x="345" y="234" fill="#193042" font-size="21" font-weight="600" text-anchor="start">25 min</text>
+<text x="560" y="234" fill="#ad4822" font-size="21" font-weight="700" text-anchor="start">26 min</text>
+<rect x="32" y="254" width="650" height="1" fill="#c6d0cd"/>
+<text x="32" y="284" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Share of quick builds</text>
+<text x="345" y="284" fill="#193042" font-size="21" font-weight="600" text-anchor="start">20%</text>
+<text x="560" y="284" fill="#08675f" font-size="21" font-weight="700" text-anchor="start">80%</text>
+<rect x="32" y="304" width="650" height="1" fill="#c6d0cd"/>
+<text x="32" y="334" fill="#193042" font-size="21" font-weight="500" text-anchor="start">Overall mean</text>
+<text x="345" y="334" fill="#193042" font-size="21" font-weight="600" text-anchor="start">21 min</text>
+<text x="560" y="334" fill="#08675f" font-size="21" font-weight="700" text-anchor="start">10 min</text>
+<text x="32" y="390" fill="#193042" font-size="21" font-weight="600" text-anchor="start">At the original mix the new mean would be 22 minutes.</text>
+</g></svg>
