@@ -19,6 +19,8 @@ A small handoff note can make this easier to check:
 
 Keep the expected behavior in the facilitator’s notes if telling players would bias the result.
 
+For a networked session, record the [connectivity requirements](../terms/connectivity.md) of the mode under test.
+
 ## Foundations
 
 [Distributed traces](../concepts/traces.md) · [Service level objectives](../concepts/slo.md)

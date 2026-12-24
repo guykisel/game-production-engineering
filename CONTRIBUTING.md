@@ -21,7 +21,7 @@ even in comments or review discussions. Label invented examples. Credit sources 
 
 Choose a [layer](GRAPH.md): external reference, game system or worked case. Link to the next layer using ordinary relative Markdown links.
 Add the page to its layer’s index and `zensical.toml`. Label generated prose with a `> [!WARNING]` line followed by `> **Generated draft · needs rewrite**` below the title.
-Choose one page type and the most useful topic tags from the [topic guide](docs/topics.md). Keep that marker on existing drafts when making small fixes. No generated HTML belongs in a pull request.
+Keep that marker on existing drafts when making small fixes. Choose one page type and the most useful topic tags from the [topic guide](docs/topics.md). No generated HTML belongs in a pull request.
 
 See the [preview instructions](README.md#optional-live-preview) if you want to try it locally.
 If a check misreads a term, flag it for review rather than changing a correct spelling.

@@ -13,6 +13,8 @@ Imagine ten workers. Eight can compile desktop code. The remaining two are the o
 
 For a useful capacity chart, start with a waiting job. Count workers eligible to run it. Then separate time spent waiting for one from time spent preparing its workspace.
 
+For sizing a pool, use the [workload](../terms/workload.md) of the jobs it can run rather than [team size](../terms/size.md).
+
 ## Foundations
 
 [Queueing and utilization](../concepts/queueing.md) · [Critical path](../concepts/critical-path.md) · [Build caches](../concepts/cache.md)

@@ -3,6 +3,8 @@
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+For project context such as studio size or production phase, see the [terminology guide](terms/index.md).
+
 Each row follows one subject across the guide. Start wherever the material is useful.
 
 | Topic | Established concept | Game system | Application |

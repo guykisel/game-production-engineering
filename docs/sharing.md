@@ -7,7 +7,7 @@ tags: [Worked example, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Imagine each team needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
+Imagine each team in a [multi-title studio](terms/studio.md) needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
 
 | Teams | Separate tools | Shared tool |
 | --- | ---: | ---: |

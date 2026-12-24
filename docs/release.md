@@ -13,6 +13,8 @@ A syntax check can pass. A test using only the newest client can pass too. For t
 
 Before widening availability, decide what result would stop the rollout. Can you revert the configuration safely after a client has saved progress under it?
 
+A [prototype](terms/phase.md) can test one client. A [release](terms/release.md) has to account for the versions still in use.
+
 ## Background
 
 [Packaging and installing a game](game/packaging.md) · [Integrating game changes](game/integration.md) · [Continuous delivery and deployment](concepts/cd.md)

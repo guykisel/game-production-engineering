@@ -5,7 +5,7 @@
 
 Game production engineering covers the systems people use to make, test and deliver a game. A single change to a menu can pass through version control, a content build, a package and an installer before anyone sees it on a device.
 
-[Browse by topic](topics.md) across definitions, game systems and worked examples.
+[Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 
 ## Game production systems
 
@@ -20,6 +20,10 @@ Game production engineering covers the systems people use to make, test and deli
 | [Integrating game changes](game/integration.md) | Checks across code and content |
 | [Playtest builds](game/playtests.md) | The version and scenario a session needs |
 | [Operating a game pipeline](game/operations.md) | Reliability, ownership and deadlines |
+
+## About this guide
+
+This is an independent working draft. Generated pages are marked for revision. Examples are hypothetical unless a source says otherwise. The guide does not speak for any employer.
 
 ## Reference catalog
 

@@ -7,11 +7,13 @@ tags: [Explainer, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A release team may need to reproduce an older build.
+A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A [release](../terms/release.md) team may need to reproduce an older build.
 
 For the test group, a possible measure is **scheduled sessions with the requested version installed on all required devices by start time, divided by eligible scheduled sessions**. Decide in advance how cancellations and late requests count.
 
 That measure is useful even when different teams own the build, distribution and device setup. It tells them when to investigate together. Agree on who follows a missed session across all three steps. It won’t tell them which component failed.
+
+See also: [operating the game itself](../terms/operations.md) and [describing the workload](../terms/workload.md).
 
 ## Foundations
 

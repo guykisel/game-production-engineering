@@ -30,6 +30,32 @@ flowchart LR
 
 Working backwards is useful too. A question about a missed playtest might uncover a missing definition of worker eligibility. Fill the gap where it belongs and link both ways. No need to invent another article.
 
+## Editorial decisions
+
+A reader should be able to land on any page, learn one useful thing and leave. Put the main fact or distinction near the top. Link prerequisite terms instead of making the reader complete a sequence. Keep drafts short enough to rewrite. Split a page when its parts would be useful independently, not because it hit a word count.
+
+| Proposed material | Where it belongs |
+| --- | --- |
+| General explanation of continuous integration | A short [reference](docs/concepts/ci.md) pointing outwards |
+| Several meanings of “live service” | A [terminology entry](docs/terms/operations.md) defining local usage and its limits |
+| What an editor build can establish about a shipping build | A [game-specific explainer](docs/game/code-builds.md) |
+| A calculation showing when a new worker changes a deadline | A [worked example](docs/workers.md) with stated assumptions |
+| An argument for operating pipelines like services | A viewpoint linking to the mechanisms, alternatives and counterexamples |
+
+A synthesis essay is a route through existing material, not a gate to it. A reader who knows game builds might need service operations explained. A service engineer might need the opposite. Avoid assumptions about either reader’s background.
+
+## Evidence and voice
+
+- Prefer a primary source for a factual claim. Link it where the reader can see it. Say which product, version or population it covers when that changes the answer. A vendor manual shows what a tool can do; it doesn’t establish how common the practice is.
+- Distinguish an observation from a model, a hypothetical example and a judgment. State what would change the answer. A worked example can establish a possibility without estimating how often it happens.
+- For an investment argument, compare the next change with an alternative, including doing nothing. Count maintenance, operation and displaced work. For an engineering change, say what to measure and what could get worse.
+- Prefer a concrete puzzle over a claim about what an entire industry gets wrong. Use plain language, preserve each author’s voice and stop when the point is clear. A figure should explain a distinction the reader might otherwise miss.
+- Use public sources or independently invented examples. Never disguise a workplace incident or imply employer endorsement. The entire repository is public, including comments, pull requests and history.
+
+## Project context
+
+Use the [terminology guide](docs/terms/index.md) for scope. Link the first relevant use of an ambiguous term. A good entry gives the local meaning, alternatives, a boundary case and a public source. Distinguish a different spelling from a different concept. Include project characteristics only when they change the reasoning.
+
 ## Labels
 
 The first tag is the page’s primary purpose. The remaining tags identify topics, independent of its place in the navigation. For example:
@@ -41,3 +67,9 @@ tags: [Worked example, Capacity, Playtesting]
 ```
 
 Use the [topic guide](docs/topics.md) for existing labels. Leave navigation pages untagged. Classify the main contribution, not every paragraph: recommendations in a worked example don’t make it a viewpoint. Mark hypotheses, evidence and recommendations where they appear. Draft status belongs in the separate warning.
+
+## Further reading on organization
+
+- [Diátaxis](https://diataxis.fr/) distinguishes looking something up from trying to understand it. This guide also needs to separate examples from viewpoints.
+- [W3C SKOS Primer](https://www.w3.org/TR/skos-primer/) describes preferred labels, alternative labels, scope notes and related concepts. Plain Markdown links are enough for our purposes.
+- [W3C: linking to definitions](https://www.w3.org/WAI/WCAG22/Techniques/general/G55) gives examples of putting definitions within reach without repeating them everywhere.

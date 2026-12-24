@@ -1,12 +1,25 @@
 # Game Production Engineering
 
-Private working draft. [Open the field guide](docs/index.md). Nothing here is approved for publication.
+[Read the field guide](https://guykisel.github.io/game-production-engineering/) · [Browse Markdown](docs/index.md) · [Terminology](docs/terms/index.md)
+
+Public work in progress. Generated drafts still need human review. This independent guide does not represent an employer.
+
+## What belongs here
+
+Game engineering builds the game. Game production engineering builds, operates and improves the systems people use to make it. That includes artists, designers, QA, production, release teams and anyone else who depends on those systems.
+
+**Link to existing knowledge. Write the part a game team would still have to figure out.** A good reference on queueing already exists. What happens when only two workers can cook for the target needed at today’s playtest? That belongs here.
+
+Start with concrete facts. Explain how they combine in game production, then show how the answer changes with circumstances. Leave room for arguments about what’s worth investing in and why. Readers should be able to disagree with a recommendation and still use the rest of the guide.
+
+## Ways in
 
 - [Reference catalog](docs/concepts/index.md): short definitions, assumptions and external sources.
 - [Game production systems](docs/index.md#game-production-systems): start with [code builds](docs/game/code-builds.md), [content cooks](docs/game/content-builds.md) or [version control](docs/game/version-control.md).
 - [Worked examples](docs/cases.md): decisions illustrated with hypothetical cases.
+- [Browse by topic](docs/topics.md): follow a subject across layers without a required reading order.
 
-See the [knowledge map](GRAPH.md) for how these fit together.
+See the [knowledge map and editorial guide](GRAPH.md) for page types, examples and evidence standards. [Small corrections](CONTRIBUTING.md) don’t require a new article.
 
 ## Write a page
 
@@ -37,7 +50,7 @@ python3 -m venv .venv
 ```
 
 Open <http://127.0.0.1:8000/>. Save to refresh. Stop with Ctrl+C. To restart, repeat just the serve command.
-The preview includes unfinished pages. It is not a release candidate.
+The published site also includes unfinished pages. Comments are public in the repository.
 
 ## Checks
 
@@ -53,4 +66,4 @@ For Mermaid diagrams, use Node.js 22.12+ and run `npm ci --ignore-scripts` once,
 This checks tracked Markdown and diagram files with [mermaid-lint](https://github.com/jasonworden/mermaid-lint) and renders diagrams locally. Add new files to Git first. GitHub may use a different Mermaid version.
 
 [CI](.github/workflows/checks.yml) also checks the built pages and search for the note marker.
-It does not deploy. Before any public release, review source, history, remaining drafts, citations and rights separately.
+Successful pushes to `main` deploy `site/` to GitHub Pages. Pull requests run checks without deploying. Never include private information, even in comments or commit history.

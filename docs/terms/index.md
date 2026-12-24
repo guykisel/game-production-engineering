@@ -1,0 +1,30 @@
+# Describing a game project
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+“An indie game in beta” tells you surprisingly little about the build it needs tomorrow. Start with whichever detail changes the decision. These are conventions for this guide, not an industry standard.
+
+| Dimension | Example description | Where the distinction matters |
+| --- | --- | --- |
+| [Connectivity](connectivity.md) | Offline campaign, online co-op | Can a playtest run without the backend? |
+| [Operating model](operations.md) | Seasonal live service | Who checks a change between client releases? |
+| [Team size](size.md) | 38 regular contributors this quarter | How many people need a working editor? |
+| [Studio and portfolio](studio.md) | Two released games and a prototype | Would a shared build tool pay off? |
+| [Production phase](phase.md) | Expansion in pre-production | Are we testing an idea or repeating a process? |
+| [Release and support](release.md) | Base game released, previous platform in maintenance | Which versions must still work? |
+| [Workload](workload.md) | Four target platforms, one shared cook worker | Which jobs compete for the same resources? |
+
+All seven descriptions could apply to **one hypothetical project at the same time**. For a question about a build queue, the last row may be enough.
+
+## Find a term
+
+- [AAA, AA, indie, team and headcount](size.md)
+- [Live service, GaaS, LiveOps, updates and premium games](operations.md)
+- [Offline, online-only, multiplayer and always-online](connectivity.md)
+- [Studio, publisher, co-development and portfolio](studio.md)
+- [R&D, exploration, prototype, vertical slice and production](phase.md)
+- [Alpha, beta, early access, launch, maintenance and retirement](release.md)
+- [Game size, build size and scale](workload.md)
+
+Related terms appear together so you can see where their meanings overlap. When a source uses a different definition, keep its wording and explain the difference.
