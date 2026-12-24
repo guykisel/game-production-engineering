@@ -68,8 +68,24 @@ tags: [Worked example, Capacity, Playtesting]
 
 Use the [topic guide](docs/topics.md) for existing labels. Leave navigation pages untagged. Classify the main contribution, not every paragraph: recommendations in a worked example don’t make it a viewpoint. Mark hypotheses, evidence and recommendations where they appear. Draft status belongs in the separate warning.
 
+## Resolving conflicting terminology
+
+Start with a sentence two practitioners could read differently. Find public examples of the competing meanings, preferably from the tools or communities that use them. Are these synonyms, different scopes, or different things? Preserve the original meanings, choose the least ambiguous wording for this guide and show one consequence of confusing them. See [build](docs/terms/build.md).
+
+Link the first useful occurrence on each page. A term deserves its own entry when it affects a decision or connects several pages. Otherwise a brief explanation in place will do. Don’t make a reader follow five links to understand a sentence.
+
+## Quick review for a substantive change
+
+- Can a reader from an adjacent discipline understand the main distinction without reading the rest of the guide?
+- Which sentence depends on a source, which follows from an example and which is a recommendation?
+- Would another engine, workload or production phase change the answer? State the condition, narrow the claim or add a counterexample.
+
+A typo fix needs none of this ceremony.
+
 ## Further reading on organization
 
+- [SEBoK’s structure](https://sebokwiki.org/wiki/Structure_of_the_SEBoK) and [glossary](https://sebokwiki.org/wiki/Glossary_of_Terms) are models for connecting established knowledge, adjacent disciplines and competing definitions. This project has no comparable standards mandate or formal review body.
+- [Red Hat’s modular documentation guide](https://redhat-documentation.github.io/modular-docs/) describes self-contained units that can serve multiple reading paths.
 - [Diátaxis](https://diataxis.fr/) distinguishes looking something up from trying to understand it. This guide also needs to separate examples from viewpoints.
 - [W3C SKOS Primer](https://www.w3.org/TR/skos-primer/) describes preferred labels, alternative labels, scope notes and related concepts. Plain Markdown links are enough for our purposes.
 - [W3C: linking to definitions](https://www.w3.org/WAI/WCAG22/Techniques/general/G55) gives examples of putting definitions within reach without repeating them everywhere.

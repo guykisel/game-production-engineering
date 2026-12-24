@@ -7,7 +7,7 @@ tags: [Explainer, Content, Delivery]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A packaged game brings together compatible executables, runtime libraries, configuration and content. Staging collects the files. Packaging arranges them for distribution. Installing puts a particular version on a device.
+A [packaged game](../terms/build.md) brings together compatible executables, runtime libraries, configuration and content. Staging collects the files. Packaging arranges them for distribution. Installing puts a particular version on a device.
 
 A successful package doesn’t guarantee a successful install. Suppose a new package is ready at 1:55. The test device still has yesterday’s install. At 2:00 somebody launches the game and sees a familiar title screen.
 

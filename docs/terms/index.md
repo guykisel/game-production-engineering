@@ -19,6 +19,8 @@ All seven descriptions could apply to **one hypothetical project at the same tim
 
 ## Find a term
 
+- [Build, build run, artifact and package](build.md)
+- [Game DevOps and game production engineering](../scope.md)
 - [AAA, AA, indie, team and headcount](size.md)
 - [Live service, GaaS, LiveOps, updates and premium games](operations.md)
 - [Offline, online-only, multiplayer and always-online](connectivity.md)

@@ -7,7 +7,7 @@ tags: [Explainer, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A native game code build compiles and links code for a particular target, platform and configuration. One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
+A native game [code build](../terms/build.md) compiles and links code for a particular target, platform and configuration. One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
 
 In Unreal, for example, the Editor target extends the editor. The Game target runs against cooked data. Development and Shipping are configurations, a separate choice from the target.
 

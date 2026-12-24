@@ -5,8 +5,9 @@ repo_url = "https://github.com/guykisel/game-production-engineering"
 edit_uri = "edit/main/docs/"
 nav = [
   { "Field guide" = "index.md" },
+  "scope.md",
   "topics.md",
-  { "Terminology" = ["terms/index.md", "terms/connectivity.md", "terms/operations.md", "terms/size.md", "terms/studio.md", "terms/phase.md", "terms/release.md", "terms/workload.md"] },
+  { "Terminology" = ["terms/index.md", "terms/build.md", "terms/connectivity.md", "terms/operations.md", "terms/size.md", "terms/studio.md", "terms/phase.md", "terms/release.md", "terms/workload.md"] },
   { "Game production systems" = ["game/code-builds.md", "game/content-builds.md", "game/version-control.md", "game/workspaces.md", "game/packaging.md", "game/build-farms.md", "game/integration.md", "game/playtests.md", "game/operations.md"] },
   { "Foundations" = ["concepts/index.md", "concepts/version-control.md", "concepts/build-graph.md", "concepts/cache.md", "concepts/ci.md", "concepts/cd.md", "concepts/queueing.md", "concepts/little.md", "concepts/critical-path.md", "concepts/static.md", "concepts/precision.md", "concepts/mix.md", "concepts/traces.md", "concepts/slo.md", "concepts/toil.md", "concepts/marginal.md", "concepts/scale.md"] },
   { "Worked examples" = ["cases.md", { "Playtests and feedback" = ["factory.md", "playtest.md", "loop.md", "flow.md", "queue.md", "batch.md"] }, { "From edit to playable artifact" = ["artifact.md", "workspace.md", "path.md", "workers.md", "cache.md", "onboarding.md"] }, { "Trust and operations" = ["service.md", "flaky.md", "diagnosis.md", "incidents.md", "release.md", "toil.md"] }, { "Measurement and investment" = ["trace.md", "mix.md", "attention.md", "value.md", "margin.md", "sharing.md"] }, { "Verification and agents" = ["preflight.md", "rule.md", "validation.md", "agent-feedback.md", "automation.md", "delivery.md"] }] },

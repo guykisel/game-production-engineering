@@ -6,9 +6,11 @@ Public work in progress. Generated drafts still need human review. This independ
 
 ## What belongs here
 
+This is a field guide to **game DevOps and game production engineering** for practitioners and people in adjacent disciplines. The aim is a broadly useful shared reference. Connect knowledge scattered across manuals, articles, talks and individual experience. Explain conflicting terms and practices without inventing a consensus. See [purpose and scope](docs/scope.md).
+
 Game engineering builds the game. Game production engineering builds, operates and improves the systems people use to make it. That includes artists, designers, QA, production, release teams and anyone else who depends on those systems.
 
-**Link to existing knowledge. Write the part a game team would still have to figure out.** A good reference on queueing already exists. What happens when only two workers can cook for the target needed at today’s playtest? That belongs here.
+**Link to existing knowledge. Write the part a game team would still have to figure out.** A good reference on queueing already exists. What happens when only two workers can cook for the target needed at today’s playtest? That belongs here. So does explaining why a [build](docs/terms/build.md) means different things to the person compiling it and the person distributing it.
 
 Start with concrete facts. Explain how they combine in game production, then show how the answer changes with circumstances. Leave room for arguments about what’s worth investing in and why. Readers should be able to disagree with a recommendation and still use the rest of the guide.
 

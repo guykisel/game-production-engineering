@@ -3,7 +3,9 @@
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Game production engineering covers the systems people use to make, test and deliver a game. A single change to a menu can pass through version control, a content build, a package and an installer before anyone sees it on a device.
+A field guide to **game DevOps and game production engineering** for people who make, test and deliver games, and those who work alongside them.
+
+The goal is to collect what practitioners can broadly agree on, explain where practices differ and untangle terms like [build](terms/build.md) that mean different things across tools and teams. [Purpose and scope](scope.md)
 
 [Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 
@@ -21,10 +23,6 @@ Game production engineering covers the systems people use to make, test and deli
 | [Playtest builds](game/playtests.md) | The version and scenario a session needs |
 | [Operating a game pipeline](game/operations.md) | Reliability, ownership and deadlines |
 
-## About this guide
-
-This is an independent working draft. Generated pages are marked for revision. Examples are hypothetical unless a source says otherwise. The guide does not speak for any employer.
-
 ## Reference catalog
 
 [Definitions and external sources](concepts/index.md) for established concepts such as [continuous integration](concepts/ci.md), [queueing](concepts/queueing.md) and [Little’s law](concepts/little.md).
@@ -32,5 +30,7 @@ This is an independent working draft. Generated pages are marked for revision. E
 ## Worked examples
 
 [Browse the cases](cases.md) for hypothetical situations where the details change the decision. The numbers are illustrative throughout.
+
+Independent working draft. This guide does not speak for any employer.
 
 <!-- AUTHOR NOTES: Keep this a map, not a prerequisite essay. -->
