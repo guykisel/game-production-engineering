@@ -1,3 +1,7 @@
+---
+tags: [Reference, Measurement]
+---
+
 # Simpson’s paradox
 
 > [!WARNING]

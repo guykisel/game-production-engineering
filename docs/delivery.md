@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Capacity, Delivery, AI]
+---
+
 # Do more edits turn into more playable changes?
 
 > [!WARNING]

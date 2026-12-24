@@ -1,3 +1,7 @@
+---
+tags: [Model, Builds]
+---
+
 # Critical path
 
 > [!WARNING]

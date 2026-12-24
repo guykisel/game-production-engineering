@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Economics]
+---
+
 # What would make another week of engineering worthwhile?
 
 > [!WARNING]

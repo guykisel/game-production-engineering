@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Content, Delivery]
+---
+
 # Packaging and installing a game
 
 > [!WARNING]

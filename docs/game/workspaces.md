@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Workspaces]
+---
+
 # Game workspaces and derived data
 
 > [!WARNING]

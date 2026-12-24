@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Verification, AI]
+---
+
 # AI wrote the fix. How does it know it worked?
 
 > [!WARNING]

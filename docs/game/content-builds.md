@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Content]
+---
+
 # Game content builds and cooks
 
 > [!WARNING]

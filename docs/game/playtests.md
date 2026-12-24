@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Playtesting]
+---
+
 # Playtest builds
 
 > [!WARNING]

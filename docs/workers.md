@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Capacity, Playtesting]
+---
+
 # Would another build worker save this playtest?
 
 > [!WARNING]

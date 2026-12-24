@@ -1,3 +1,7 @@
+---
+tags: [Reference, Verification, Measurement]
+---
+
 # Precision and recall
 
 > [!WARNING]

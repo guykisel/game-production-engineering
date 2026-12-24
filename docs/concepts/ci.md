@@ -1,3 +1,7 @@
+---
+tags: [Reference, Verification]
+---
+
 # Continuous integration
 
 > [!WARNING]

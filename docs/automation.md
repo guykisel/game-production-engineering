@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Verification, AI]
+---
+
 # When should an agent’s advice become a rule?
 
 > [!WARNING]

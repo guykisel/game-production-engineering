@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Content, Verification]
+---
+
 # What can we know before the build?
 
 > [!WARNING]

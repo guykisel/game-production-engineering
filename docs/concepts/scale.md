@@ -1,3 +1,7 @@
+---
+tags: [Model, Economics]
+---
+
 # Economies of scale
 
 > [!WARNING]

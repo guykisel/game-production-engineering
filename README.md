@@ -49,5 +49,8 @@ typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md
 zensical build --clean --strict
 ```
 
+For Mermaid diagrams, use Node.js 22.12+ and run `npm ci --ignore-scripts` once, then `npm run lint:mermaid`.
+This checks tracked Markdown and diagram files with [mermaid-lint](https://github.com/jasonworden/mermaid-lint) and renders diagrams locally. Add new files to Git first. GitHub may use a different Mermaid version.
+
 [CI](.github/workflows/checks.yml) also checks the built pages and search for the note marker.
 It does not deploy. Before any public release, review source, history, remaining drafts, citations and rights separately.

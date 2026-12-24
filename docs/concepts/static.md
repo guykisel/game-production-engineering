@@ -1,3 +1,7 @@
+---
+tags: [Reference, Verification]
+---
+
 # Static analysis
 
 > [!WARNING]

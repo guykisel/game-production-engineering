@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Operations]
+---
+
 # When is an internal failure an incident?
 
 > [!WARNING]

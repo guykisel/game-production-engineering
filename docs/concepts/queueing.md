@@ -1,3 +1,7 @@
+---
+tags: [Model, Capacity]
+---
+
 # Queueing and utilization
 
 > [!WARNING]

@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Builds, Content]
+---
+
 # What has to happen before a change is playable?
 
 > [!WARNING]

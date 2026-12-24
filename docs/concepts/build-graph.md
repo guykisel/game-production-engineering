@@ -1,3 +1,7 @@
+---
+tags: [Reference, Builds]
+---
+
 # Build targets and dependency graphs
 
 > [!WARNING]

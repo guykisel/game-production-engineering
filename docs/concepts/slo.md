@@ -1,3 +1,7 @@
+---
+tags: [Reference, Operations]
+---
+
 # Service level objectives
 
 > [!WARNING]

@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Verification, Operations]
+---
+
 # When does a failure become actionable?
 
 > [!WARNING]

@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Verification]
+---
+
 # Who checks the validator?
 
 > [!WARNING]

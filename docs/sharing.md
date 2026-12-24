@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Economics]
+---
+
 # When should teams share the machinery?
 
 > [!WARNING]

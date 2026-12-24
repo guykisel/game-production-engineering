@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Operations, Economics]
+---
+
 # Why does recovery keep displacing prevention?
 
 > [!WARNING]

@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Capacity]
+---
+
 # Why can a build queue grow before the farm is full?
 
 > [!WARNING]

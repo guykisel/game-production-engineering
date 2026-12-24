@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Playtesting]
+---
+
 # What counts as a successful playtest build?
 
 > [!WARNING]

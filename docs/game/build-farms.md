@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Builds, Capacity]
+---
+
 # Game build farms
 
 > [!WARNING]

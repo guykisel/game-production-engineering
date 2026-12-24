@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Builds, Verification]
+---
+
 # When does batching make failures harder to own?
 
 > [!WARNING]

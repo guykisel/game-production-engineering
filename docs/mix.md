@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Measurement]
+---
+
 # Did the pipeline improve, or did the workload change?
 
 > [!WARNING]

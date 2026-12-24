@@ -1,3 +1,7 @@
+---
+tags: [Reference, Operations]
+---
+
 # Operational toil
 
 > [!WARNING]

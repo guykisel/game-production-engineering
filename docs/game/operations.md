@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Operations]
+---
+
 # Operating a game pipeline
 
 > [!WARNING]

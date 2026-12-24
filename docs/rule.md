@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Content, Verification]
+---
+
 # Can this icon ship on the target?
 
 > [!WARNING]

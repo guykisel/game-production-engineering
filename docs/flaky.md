@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Verification, Operations]
+---
+
 # What did the green retry prove?
 
 > [!WARNING]

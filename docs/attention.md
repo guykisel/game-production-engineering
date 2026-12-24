@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Measurement, Economics]
+---
+
 # When is waiting actually expensive?
 
 > [!WARNING]

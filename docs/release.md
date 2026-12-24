@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Delivery, Operations]
+---
+
 # What changes between a prototype and a dependable release?
 
 > [!WARNING]

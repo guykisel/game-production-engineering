@@ -1,3 +1,7 @@
+---
+tags: [Reference, Delivery]
+---
+
 # Continuous delivery and deployment
 
 > [!WARNING]

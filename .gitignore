@@ -6,3 +6,4 @@ site/
 .DS_Store
 Thumbs.db
 .rumdl_cache/
+node_modules/

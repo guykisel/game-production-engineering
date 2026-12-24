@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Workspaces]
+---
+
 # When can someone new make their first verified change?
 
 > [!WARNING]

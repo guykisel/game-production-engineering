@@ -1,3 +1,7 @@
+---
+tags: [Model, Capacity, Measurement]
+---
+
 # Little’s law
 
 > [!WARNING]

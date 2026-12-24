@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Content, Workspaces]
+---
+
 # Game version control
 
 > [!WARNING]

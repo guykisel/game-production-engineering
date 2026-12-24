@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Economics]
+---
+
 # When should we stop optimizing?
 
 > [!WARNING]

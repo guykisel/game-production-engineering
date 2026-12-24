@@ -23,6 +23,11 @@ jobs:
       - name: Typos
         if: ${{ !cancelled() }}
         run: typos docs ./*.md
+      - name: Parse and render Mermaid diagrams
+        if: ${{ !cancelled() }}
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run lint:mermaid
       - name: Check links and build
         if: ${{ !cancelled() }}
         run: zensical build --clean --strict

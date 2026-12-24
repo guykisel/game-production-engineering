@@ -1,3 +1,7 @@
+---
+tags: [Reference, Workspaces]
+---
+
 # Version control
 
 > [!WARNING]

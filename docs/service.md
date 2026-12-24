@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Capacity, Operations]
+---
+
 # What keeps a working pipeline working?
 
 > [!WARNING]

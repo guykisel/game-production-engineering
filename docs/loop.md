@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Playtesting, Measurement]
+---
+
 # Where does the feedback loop actually end?
 
 > [!WARNING]

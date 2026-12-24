@@ -1,3 +1,7 @@
+---
+tags: [Model, Economics]
+---
+
 # Marginal analysis
 
 > [!WARNING]

@@ -1,3 +1,7 @@
+---
+tags: [Explainer, Verification]
+---
+
 # Integrating game changes
 
 > [!WARNING]

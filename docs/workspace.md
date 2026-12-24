@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Workspaces, Capacity]
+---
+
 # When is a worker actually ready?
 
 > [!WARNING]

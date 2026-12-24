@@ -1,3 +1,7 @@
+---
+tags: [Reference, Measurement]
+---
+
 # Distributed traces
 
 > [!WARNING]

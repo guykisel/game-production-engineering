@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Builds, Content]
+---
+
 # When is it safe to reuse an artifact?
 
 > [!WARNING]

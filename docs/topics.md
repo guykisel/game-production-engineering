@@ -1,0 +1,30 @@
+# Browse by topic
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Each row follows one subject across the guide. Start wherever the material is useful.
+
+| Topic | Established concept | Game system | Application |
+| --- | --- | --- | --- |
+| Builds | [Dependencies](concepts/build-graph.md) | [Code builds](game/code-builds.md) | [Shortening the critical path](path.md) |
+| Content | [Caching](concepts/cache.md) | [Content cooks](game/content-builds.md) | [A missing icon](rule.md) |
+| Workspaces | [Version control](concepts/version-control.md) | [Derived data](game/workspaces.md) | [First verified change](onboarding.md) |
+| Capacity | [Queueing](concepts/queueing.md) | [Build farms](game/build-farms.md) | [A playtest deadline](workers.md) |
+| Verification | [Precision and recall](concepts/precision.md) | [Integration](game/integration.md) | [False alarms](validation.md) |
+| Playtesting | [Traces](concepts/traces.md) | [Playtest builds](game/playtests.md) | [Testing the wrong version](playtest.md) |
+| Delivery | [Continuous delivery](concepts/cd.md) | [Packaging](game/packaging.md) | [Older clients](release.md) |
+| Operations | [Service objectives](concepts/slo.md) | [Pipeline operations](game/operations.md) | [Incident response](incidents.md) |
+| Measurement | [Simpson’s paradox](concepts/mix.md) | [Build farms](game/build-farms.md) | [A misleading average](mix.md) |
+| Economics | [Marginal analysis](concepts/marginal.md) | [Pipeline operations](game/operations.md) | [Break-even analysis](value.md) |
+| AI | [Static analysis](concepts/static.md) | [Integration](game/integration.md) | [Agent feedback](agent-feedback.md) |
+
+## Page types
+
+- **Reference:** a brief definition with sources for further reading.
+- **Model:** a relationship that depends on stated assumptions.
+- **Explainer:** how a particular game production system works.
+- **Worked example:** a hypothetical case showing what follows from a set of facts.
+- **Viewpoint:** an argument or analogy you can disagree with, such as [the factory metaphor](factory.md).
+
+These labels describe the purpose of a page. They don’t certify that its claims have been reviewed.

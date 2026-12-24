@@ -1,3 +1,7 @@
+---
+tags: [Viewpoint, Playtesting, Economics]
+---
+
 # The Game Studio as a Factory
 
 > [!WARNING]

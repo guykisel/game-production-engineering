@@ -1,3 +1,7 @@
+---
+tags: [Worked example, Capacity, Measurement]
+---
+
 # Can a faster build leave throughput unchanged?
 
 > [!WARNING]
