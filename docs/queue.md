@@ -1,5 +1,26 @@
 # Why can a build queue grow before the farm is full?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Imagine a single cook worker. Jobs take 30 minutes on average. Under the single-server model below, increasing utilization from 75% to 90% raises mean time from submission to completion from **two hours to five**. The worker hasn’t slowed down.
+
+Jobs sometimes arrive together. Idle time yesterday can’t help with a burst today. As spare capacity shrinks, the worker takes longer to catch up.
+
+For contrast, a fixed 27-minute job arriving exactly every 30 minutes also gives 90% utilization. Nobody waits. Check the arrival pattern before turning the curve into a staffing target.
+
+![Mean time including waiting is 60, 120 and 300 minutes at 50%, 75% and 90% utilization in this model.](figures/queue.svg)
+
+## Background
+
+[Game build farms](game/build-farms.md) · [Queueing and utilization](concepts/queueing.md)
+
+## Related questions
+
+- [Can a faster build leave throughput unchanged?](flow.md)
+- [Would another build worker save this playtest?](workers.md)
+- [Why does recovery keep displacing prevention?](toil.md)
+
 <!-- AUTHOR NOTES · Model · proposed, not copy
 When is unused capacity worth paying for?
 
@@ -15,11 +36,3 @@ Source leads (verify before citing):
 - Google SRE · Addressing Cascading Failures (2016): Overload, retries and feedback. Apply to build queues by analogy.
   https://sre.google/sre-book/addressing-cascading-failures/
 -->
-
-![Mean time including waiting is 60, 120 and 300 minutes at 50%, 75% and 90% utilization in this model.](figures/queue.svg)
-
-## Related questions
-
-- [Can a faster build leave throughput unchanged?](flow.md)
-- [Would another build worker save this playtest?](workers.md)
-- [Why does recovery keep displacing prevention?](toil.md)

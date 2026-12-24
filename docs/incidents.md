@@ -1,5 +1,24 @@
 # When is an internal failure an incident?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+The distribution service is down. On Tuesday the test group already has the right package. On Wednesday the group is waiting for a fix to a crash that blocks the entire session.
+
+Same fault, different urgency. Ask which decision is blocked, when the delay becomes costly and whether a tested alternative can get the right version there in time.
+
+If somebody can restore the session with a fallback, track that separately from repairing the service. Those clocks can stop hours apart.
+
+## Background
+
+[Operating a game pipeline](game/operations.md) · [Packaging and installing a game](game/packaging.md) · [Service level objectives](concepts/slo.md)
+
+## Related questions
+
+- [What changes between a prototype and a dependable release?](release.md)
+- [What keeps a working pipeline working?](service.md)
+- [When does a failure become actionable?](diagnosis.md)
+
 <!-- AUTHOR NOTES · Decision · proposed, not copy
 What consequence changes the urgency of restoring an internal path?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - SRE Workbook · Implementing SLOs (2018): Using service objectives to prioritize work, not universal targets.
   https://sre.google/workbook/implementing-slos/
 -->
-
-## Related questions
-
-- [What changes between a prototype and a dependable release?](release.md)
-- [What keeps a working pipeline working?](service.md)
-- [When does a failure become actionable?](diagnosis.md)

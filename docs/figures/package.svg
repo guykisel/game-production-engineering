@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" role="img" aria-labelledby="title desc">
+  <title id="title">From source to a running game</title>
+  <desc id="desc">Code and content are built separately. The package combines both. Installing it and launching it are separate steps.</desc>
+  <rect width="720" height="262" rx="12" fill="#fbfaf6"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" text-anchor="middle">
+    <g fill="#193042" font-weight="600">
+      <text x="104" y="52">Source code</text><text x="104" y="219">Source assets</text>
+    </g>
+    <g stroke="#4b6171" stroke-width="2.5" fill="none">
+      <path d="M104 62v18m-6-6 6 6 6-6M104 198v-18m-6 6 6-6 6 6M180 105h28v25h34m-8-6 8 6-8 6M180 155h28v-25M382 130h29m-8-6 8 6-8 6M536 130h30m-8-6 8 6-8 6"/>
+    </g>
+    <g fill="#08675f"><rect x="28" y="85" width="152" height="40" rx="6"/><rect x="28" y="135" width="152" height="40" rx="6"/></g>
+    <g fill="#193042"><rect x="246" y="105" width="136" height="50" rx="6"/><rect x="415" y="105" width="121" height="50" rx="6"/></g>
+    <rect x="570" y="105" width="122" height="50" rx="6" fill="#ad4822"/>
+    <g fill="white"><text x="104" y="112">Compile + link</text><text x="104" y="162">Cook</text><text x="314" y="137">Package</text><text x="475" y="137">Install</text><text x="631" y="137">Launch</text></g>
+    <text x="467" y="219" fill="#4b6171">Check the version here, on the device.</text>
+    <path d="M631 194v-28m-6 6 6-6 6 6" stroke="#ad4822" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>

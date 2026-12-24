@@ -1,0 +1,17 @@
+# Distributed traces
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A trace records related operations as spans. A span describes an operation over time. Links can connect spans when work has several causes, such as a batch containing multiple requests.
+
+## References
+
+- [OpenTelemetry, Traces](https://opentelemetry.io/docs/concepts/signals/traces/)
+- [Google SRE Workbook, Data Processing Pipelines](https://sre.google/workbook/data-processing/)
+
+## Used in
+
+[Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Where does the feedback loop actually end?](../loop.md) · [When can someone new make their first verified change?](../onboarding.md) · [How do you follow a change across tools?](../trace.md)
+
+<!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

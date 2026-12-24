@@ -1,5 +1,26 @@
 # Which work actually controls the finish time?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Suppose preparation takes four minutes. Code then compiles in eight while content cooks in fifteen. Packaging needs both and takes another five.
+
+Halve compile time and the package still finishes at minute 24. The compile already finished seven minutes before the cook. You’ve freed four minutes of worker time, which might help a different build.
+
+There’s one assumption worth checking: does the compile compete with the cook for the same disk? If so, shortening one can change the duration of the other.
+
+![Prepare for 4 minutes. Compile for 8 and cook for 15 in parallel. Package for 5. Total: 24 minutes.](figures/path.svg)
+
+## Background
+
+[Game code builds](game/code-builds.md) · [Game content builds and cooks](game/content-builds.md) · [Critical path](concepts/critical-path.md)
+
+## Related questions
+
+- [Would another build worker save this playtest?](workers.md)
+- [When is it safe to reuse an artifact?](cache.md)
+- [Can a faster build leave throughput unchanged?](flow.md)
+
 <!-- AUTHOR NOTES · Model · proposed, not copy
 Is the most expensive step the first one to accelerate?
 
@@ -15,11 +36,3 @@ Source leads (verify before citing):
 - Epic · Horde build automation (UE 5.9): Graphs, pools, workspaces and artifact transfers; describes capabilities, not results.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-for-unreal-engine
 -->
-
-![Prepare for 4 minutes. Compile for 8 and cook for 15 in parallel. Package for 5. Total: 24 minutes.](figures/path.svg)
-
-## Related questions
-
-- [Would another build worker save this playtest?](workers.md)
-- [When is it safe to reuse an artifact?](cache.md)
-- [Can a faster build leave throughput unchanged?](flow.md)

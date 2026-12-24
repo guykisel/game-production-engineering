@@ -1,5 +1,24 @@
 # What keeps a working pipeline working?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A build takes twelve minutes. Next month it still takes twelve minutes. The difference is that five teams now request one at the same time before a shared session.
+
+With two eligible workers, equal job lengths and no setup, the last build finishes 36 minutes after submission. A benchmark of the build script will keep passing.
+
+If the teams can stagger requests, the cheapest change may be to the schedule. If they all need the latest shared revision, earlier builds might defeat the purpose.
+
+## Background
+
+[Operating a game pipeline](game/operations.md) · [Game build farms](game/build-farms.md) · [Service level objectives](concepts/slo.md)
+
+## Related questions
+
+- [Would another build worker save this playtest?](workers.md)
+- [When is an internal failure an incident?](incidents.md)
+- [Why does recovery keep displacing prevention?](toil.md)
+
 <!-- AUTHOR NOTES · Bridge · proposed, not copy
 Why can the same executable deliver worse service tomorrow?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - SRE Workbook · Data Processing Pipelines (2018): End-to-end measurement; a data record is not a creative experiment.
   https://sre.google/workbook/data-processing/
 -->
-
-## Related questions
-
-- [Would another build worker save this playtest?](workers.md)
-- [When is an internal failure an incident?](incidents.md)
-- [Why does recovery keep displacing prevention?](toil.md)

@@ -1,5 +1,24 @@
 # Do more edits turn into more playable changes?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Imagine an agent helps a team submit twelve verification jobs an hour to a pool that finishes ten. While those rates hold, two more jobs are waiting or running at the end of each hour.
+
+If two submissions are redundant retries, removing them stops the backlog growing at those average rates. It doesn’t clear the existing backlog. If all twelve represent useful experiments, dropping two would mean giving something up.
+
+Follow a sample of changes through to the playable version. Count attempts separately from the changes they verify.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Game build farms](game/build-farms.md) · [Little’s law](concepts/little.md)
+
+## Related questions
+
+- [AI wrote the fix. How does it know it worked?](agent-feedback.md)
+- [Can a faster build leave throughput unchanged?](flow.md)
+- [When should we stop optimizing?](margin.md)
+
 <!-- AUTHOR NOTES · Synthesis · proposed, not copy
 What changes when the cost of drafting falls?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - METR · Follow-up and caveats (Feb 2026): Who participates and overlapping agent work complicate comparisons.
   https://metr.org/blog/2026-02-24-uplift-update/
 -->
-
-## Related questions
-
-- [AI wrote the fix. How does it know it worked?](agent-feedback.md)
-- [Can a faster build leave throughput unchanged?](flow.md)
-- [When should we stop optimizing?](margin.md)

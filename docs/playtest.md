@@ -1,5 +1,24 @@
 # What counts as a successful playtest build?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Imagine a playtest starts on time. Everyone gets through the bridge encounter. Nobody mentions the new warning cue.
+
+Before shortening the cue, check the installed version. If the group played yesterday’s build, you’ve learned something about yesterday’s encounter. You still don’t know whether the change helped.
+
+Record two outcomes separately: **the session ran** and **the group encountered the intended change**. Falling back to a known good build can save the first while giving up the second.
+
+## Background
+
+[Playtest builds](game/playtests.md) · [Packaging and installing a game](game/packaging.md) · [Service level objectives](concepts/slo.md)
+
+## Related questions
+
+- [Where does the feedback loop actually end?](loop.md)
+- [What keeps a working pipeline working?](service.md)
+- [Would another build worker save this playtest?](workers.md)
+
 <!-- AUTHOR NOTES · Outcome · proposed, not copy
 What did the team need in its hands by the deadline?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Forsgren et al. · SPACE (2021): Multiple dimensions of developer productivity, not a single score.
   https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/
 -->
-
-## Related questions
-
-- [Where does the feedback loop actually end?](loop.md)
-- [What keeps a working pipeline working?](service.md)
-- [Would another build worker save this playtest?](workers.md)

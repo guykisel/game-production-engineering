@@ -1,5 +1,24 @@
 # What changes between a prototype and a dependable release?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A new event configuration loads on the current client. Yesterday’s client doesn’t recognize one of its fields. Both clients are still in use.
+
+A syntax check can pass. A test using only the newest client can pass too. For this release, the useful test is to load the proposed configuration on the oldest supported client and check the resulting behavior.
+
+Before widening availability, decide what result would stop the rollout. Can you revert the configuration safely after a client has saved progress under it?
+
+## Background
+
+[Packaging and installing a game](game/packaging.md) · [Integrating game changes](game/integration.md) · [Continuous delivery and deployment](concepts/cd.md)
+
+## Related questions
+
+- [When is an internal failure an incident?](incidents.md)
+- [What can we know before the build?](preflight.md)
+- [When should teams share the machinery?](sharing.md)
+
 <!-- AUTHOR NOTES · Domain · proposed, not copy
 Which assumptions stop being safe when players depend on the result?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - SRE Workbook · Canarying Releases (2018): Limited exposure and evaluation before a broader rollout.
   https://sre.google/workbook/canarying-releases/
 -->
-
-## Related questions
-
-- [When is an internal failure an incident?](incidents.md)
-- [What can we know before the build?](preflight.md)
-- [When should teams share the machinery?](sharing.md)

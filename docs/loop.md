@@ -1,5 +1,24 @@
 # Where does the feedback loop actually end?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Suppose a check fails at 10:04. The person who can fix it sees the alert at 10:21. They learn which target failed at 10:33.
+
+That’s 29 minutes **after** the check finished. Seventeen went into getting the result to the right person and twelve into working out what it meant.
+
+Try putting the target and failing asset in the notification. Then ask when the recipient knew what to do next. A timestamp for opening the message can’t tell you that.
+
+## Background
+
+[Playtest builds](game/playtests.md) · [Operating a game pipeline](game/operations.md) · [Distributed traces](concepts/traces.md)
+
+## Related questions
+
+- [How do you follow a change across tools?](trace.md)
+- [When does a failure become actionable?](diagnosis.md)
+- [When is waiting actually expensive?](attention.md)
+
 <!-- AUTHOR NOTES · Mechanism · proposed, not copy
 When did someone learn enough to change course?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - SRE Workbook · Data Processing Pipelines (2018): End-to-end measurement; a data record is not a creative experiment.
   https://sre.google/workbook/data-processing/
 -->
-
-## Related questions
-
-- [How do you follow a change across tools?](trace.md)
-- [When does a failure become actionable?](diagnosis.md)
-- [When is waiting actually expensive?](attention.md)

@@ -1,5 +1,28 @@
 # When should teams share the machinery?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Imagine each team needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
+
+| Teams | Separate tools | Shared tool |
+| --- | ---: | ---: |
+| 1 | 2 days | 5 days |
+| 3 | 6 days | 6 days |
+| 5 | 10 days | 7 days |
+
+At five teams, three days of extra coordination would use up the savings. One option is to share the package reader and let each team decide which contents are required.
+
+## Background
+
+[Operating a game pipeline](game/operations.md) · [Integrating game changes](game/integration.md) · [Economies of scale](concepts/scale.md)
+
+## Related questions
+
+- [What changes between a prototype and a dependable release?](release.md)
+- [Why does recovery keep displacing prevention?](toil.md)
+- [When should we stop optimizing?](margin.md)
+
 <!-- AUTHOR NOTES · Decision · proposed, not copy
 Does the team paying for reuse receive enough of its benefit?
 
@@ -22,9 +45,3 @@ Source leads (verify before citing):
 - DORA · Platform engineering (2026): Productivity and delivery outcomes can diverge; not a causal staffing study.
   https://dora.dev/capabilities/platform-engineering/
 -->
-
-## Related questions
-
-- [What changes between a prototype and a dependable release?](release.md)
-- [Why does recovery keep displacing prevention?](toil.md)
-- [When should we stop optimizing?](margin.md)

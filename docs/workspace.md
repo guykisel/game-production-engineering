@@ -1,5 +1,24 @@
 # When is a worker actually ready?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A fresh worker can take a job immediately. It needs 16 minutes to prepare the workspace and 12 to run the job. A compatible worker with the inputs already present will be free in six minutes.
+
+With no overlap, **starting now finishes in 28 minutes; waiting finishes in 18**.
+
+The second estimate depends on those inputs still being usable. If the new job changes the toolchain and invalidates them, the advantage may disappear. Compare time to result before rewarding a scheduler for short queues.
+
+## Background
+
+[Game workspaces and derived data](game/workspaces.md) · [Game build farms](game/build-farms.md) · [Build caches](concepts/cache.md)
+
+## Related questions
+
+- [Would another build worker save this playtest?](workers.md)
+- [When is it safe to reuse an artifact?](cache.md)
+- [When can someone new make their first verified change?](onboarding.md)
+
 <!-- AUTHOR NOTES · Domain · proposed, not copy
 Why might an idle machine not shorten the queue?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Bazel · Remote caching: Action inputs, outputs and environment; sharing limitations.
   https://bazel.build/remote/caching
 -->
-
-## Related questions
-
-- [Would another build worker save this playtest?](workers.md)
-- [When is it safe to reuse an artifact?](cache.md)
-- [When can someone new make their first verified change?](onboarding.md)

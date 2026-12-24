@@ -1,5 +1,30 @@
 # Can this icon ship on the target?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Assume the pause menu must always have a resume icon. The target excludes the original asset. Here are three tests for a proposed rule:
+
+| Replacement information | Expected result |
+| --- | --- |
+| Complete list, no replacement | Report a conflict. |
+| Valid target-specific icon | Allow the substitution. |
+| Variant generated later | Defer the decision. |
+
+Now change only the exclusion list. Does the checker revisit the menu even though nobody edited it?
+
+One more test belongs elsewhere: a perfectly loadable icon that says “Quit” instead of “Resume.”
+
+## Background
+
+[Game content builds and cooks](game/content-builds.md) · [Static analysis](concepts/static.md)
+
+## Related questions
+
+- [What has to happen before a change is playable?](artifact.md)
+- [What can we know before the build?](preflight.md)
+- [Who checks the validator?](validation.md)
+
 <!-- AUTHOR NOTES · Worked example · proposed, not copy
 How would a precise asset rule avoid blocking a legitimate change?
 
@@ -18,9 +43,3 @@ Source leads (verify before citing):
 - Epic · Data Validation (UE 5.9): Save-time and command-line paths; verify enabled rule sets.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/data-validation-in-unreal-engine
 -->
-
-## Related questions
-
-- [What has to happen before a change is playable?](artifact.md)
-- [What can we know before the build?](preflight.md)
-- [Who checks the validator?](validation.md)

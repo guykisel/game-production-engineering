@@ -19,9 +19,9 @@ even in comments or review discussions. Label invented examples. Credit sources 
 
 ## Add a page
 
-Start with one question as a level-one heading. Give a concrete case and a reason the answer could change.
-Link to nearby questions using ordinary relative Markdown links. Add the page to `docs/index.md` and
-`zensical.toml`. An author note is optional. No generated HTML belongs in a pull request.
+Choose a [layer](GRAPH.md): external reference, game system or worked case. Link to the next layer using ordinary relative Markdown links.
+Add the page to its layer’s index and `zensical.toml`. Label generated prose with a `> [!WARNING]` line followed by `> **Generated draft · needs rewrite**` below the title.
+Keep that marker on existing drafts when making small fixes. No generated HTML belongs in a pull request.
 
 See the [preview instructions](README.md#optional-live-preview) if you want to try it locally.
 If a check misreads a term, flag it for review rather than changing a correct spelling.

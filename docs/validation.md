@@ -1,5 +1,24 @@
 # Who checks the validator?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Try a new validator without blocking anyone. Suppose you check 1,000 changes and later establish that ten contain the defect. The validator caught nine of those and flagged ten clean changes.
+
+It found **90% of the defects**, yet **only nine of its nineteen warnings were right**. A blocking rule would have stopped more clean changes than faulty ones.
+
+Review the false alarms with the people who would have been blocked. You might find a narrower rule worth enforcing and a broader one worth keeping as advice.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Precision and recall](concepts/precision.md)
+
+## Related questions
+
+- [Can this icon ship on the target?](rule.md)
+- [Did the pipeline improve, or did the workload change?](mix.md)
+- [When should an agent’s advice become a rule?](automation.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 What evidence would justify moving from advice to a blocking gate?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - SRE Workbook · Canarying Releases (2018): Limited exposure and evaluation before a broader rollout.
   https://sre.google/workbook/canarying-releases/
 -->
-
-## Related questions
-
-- [Can this icon ship on the target?](rule.md)
-- [Did the pipeline improve, or did the workload change?](mix.md)
-- [When should an agent’s advice become a rule?](automation.md)

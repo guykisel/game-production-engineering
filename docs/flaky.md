@@ -1,5 +1,24 @@
 # What did the green retry prove?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A test passes on retry. You know it passed on the second attempt. You don’t yet know what changed.
+
+Imagine a mission test that leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
+
+Keep the first failure. Try both orders on fresh fixtures, then repeat with shared state. If only one ordering fails, you have a more specific lead than “flaky.”
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Continuous integration](concepts/ci.md)
+
+## Related questions
+
+- [When does a failure become actionable?](diagnosis.md)
+- [When does batching make failures harder to own?](batch.md)
+- [Who checks the validator?](validation.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 How can a team distinguish an intermittent product defect from an unreliable test?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Meta Engineering · Probabilistic flakiness (2020): Test histories and a statistical approach to unreliable signals.
   https://engineering.fb.com/2020/12/10/developer-tools/probabilistic-flakiness/
 -->
-
-## Related questions
-
-- [When does a failure become actionable?](diagnosis.md)
-- [When does batching make failures harder to own?](batch.md)
-- [Who checks the validator?](validation.md)

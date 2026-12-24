@@ -1,5 +1,24 @@
 # What would make another week of engineering worthwhile?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Suppose a better diagnostic costs twelve engineer-hours to build and maintain this quarter. Each time it helps, somebody spends fifteen fewer minutes investigating.
+
+**It takes 48 useful diagnoses to break even** on equally valued hours. At 24 you’re six hours behind. At 72 you’re six hours ahead.
+
+Count investigations, not log messages. A thousand copies of one error might represent one person debugging one issue. And if an earlier answer rescues a scheduled session, the value of that session is missing from this calculation.
+
+## Background
+
+[Operating a game pipeline](game/operations.md) · [Integrating game changes](game/integration.md) · [Marginal analysis](concepts/marginal.md)
+
+## Related questions
+
+- [When should we stop optimizing?](margin.md)
+- [When is waiting actually expensive?](attention.md)
+- [How do you follow a change across tools?](trace.md)
+
 <!-- AUTHOR NOTES · Decision · proposed, not copy
 Which assumption changes the next investment decision?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - Jaspan · Measuring Engineering Productivity (2020): Triage: which decisions can change, and who can act?
   https://abseil.io/resources/swe-book/html/ch07.html
 -->
-
-## Related questions
-
-- [When should we stop optimizing?](margin.md)
-- [When is waiting actually expensive?](attention.md)
-- [How do you follow a change across tools?](trace.md)

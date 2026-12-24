@@ -1,5 +1,28 @@
 # When does a failure become actionable?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Compare two messages for the same hypothetical failure:
+
+> Packaging failed. See log.
+>
+> The pause menu requires `ResumeIcon`. The handheld profile excludes its folder. No replacement is configured.
+
+The second message gives someone a place to look and a decision to make. Should that asset ship, or should this target use a replacement?
+
+Only say “no replacement” if the checker can actually see every applicable substitution. Otherwise name the rule it found and say what remains unresolved.
+
+## Background
+
+[Game content builds and cooks](game/content-builds.md) · [Integrating game changes](game/integration.md) · [Static analysis](concepts/static.md)
+
+## Related questions
+
+- [Where does the feedback loop actually end?](loop.md)
+- [What did the green retry prove?](flaky.md)
+- [When is an internal failure an incident?](incidents.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 What would let the recipient take the next valid step?
 
@@ -18,9 +41,3 @@ Source leads (verify before citing):
 - Sadowski · Static Analysis (2020): Review advice vs gates, actionability and effective false positives.
   https://abseil.io/resources/swe-book/html/ch20.html
 -->
-
-## Related questions
-
-- [Where does the feedback loop actually end?](loop.md)
-- [What did the green retry prove?](flaky.md)
-- [When is an internal failure an incident?](incidents.md)

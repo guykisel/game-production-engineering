@@ -1,5 +1,24 @@
 # Why does recovery keep displacing prevention?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Ten manual recoveries at six minutes each take the same hour as three at twenty minutes each. The first pattern interrupts someone seven more times.
+
+A faster reset can still be worth building. It can also leave the same person doing resets every afternoon. Keep a count of repeats by cause alongside the time to recover.
+
+If one bad input accounts for most resets, compare a better reset button with rejecting that input before it reaches the worker. Count the work the rejection creates for the person submitting it.
+
+## Background
+
+[Operating a game pipeline](game/operations.md) · [Operational toil](concepts/toil.md)
+
+## Related questions
+
+- [When is an internal failure an incident?](incidents.md)
+- [What would make another week of engineering worthwhile?](value.md)
+- [When should teams share the machinery?](sharing.md)
+
 <!-- AUTHOR NOTES · Mechanism · proposed, not copy
 Is the next hour better spent on restoration, diagnosis or removing recurrence?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Google SRE · Postmortem Culture (2016): Action items and discoverability across teams.
   https://sre.google/sre-book/postmortem-culture/
 -->
-
-## Related questions
-
-- [When is an internal failure an incident?](incidents.md)
-- [What would make another week of engineering worthwhile?](value.md)
-- [When should teams share the machinery?](sharing.md)

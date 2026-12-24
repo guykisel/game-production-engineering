@@ -1,5 +1,26 @@
 # When should we stop optimizing?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+The first week of optimization removed a redundant cook. The next proposal saves a few seconds on a compile that already finishes before the cook. The first week’s payoff tells you very little about the second.
+
+Compare the next week with the best other use of that week. Suppose the compile improvement only pays for itself if it also frees enough capacity to shorten other builds’ queues. That’s a specific claim you can check.
+
+The two curves below represent different estimates of that benefit. Neither is a measurement.
+
+![Two hypothetical estimates of marginal benefit decline at different rates. At the same current investment the narrow estimate is below the cost of the next week, while the wider estimate is above it. Neither is an observation.](figures/investment.svg)
+
+## Background
+
+[Game build farms](game/build-farms.md) · [Operating a game pipeline](game/operations.md) · [Marginal analysis](concepts/marginal.md)
+
+## Related questions
+
+- [What would make another week of engineering worthwhile?](value.md)
+- [When should teams share the machinery?](sharing.md)
+- [Which work actually controls the finish time?](path.md)
+
 <!-- AUTHOR NOTES · Model · proposed, not copy
 Can a worthwhile project have a poor next increment?
 
@@ -15,11 +36,3 @@ Source leads (verify before citing):
 - HM Treasury · The Green Book (2026): Sensitivity analysis and switching values, not studio-specific weights.
   https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026
 -->
-
-![Two hypothetical estimates of marginal benefit decline at different rates. At the same current investment the narrow estimate is below the cost of the next week, while the wider estimate is above it. Neither is an observation.](figures/investment.svg)
-
-## Related questions
-
-- [What would make another week of engineering worthwhile?](value.md)
-- [When should teams share the machinery?](sharing.md)
-- [Which work actually controls the finish time?](path.md)

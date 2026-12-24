@@ -1,5 +1,26 @@
 # How do you follow a change across tools?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Two edits go into one build. The build produces two packages. One package fails a check and gets rebuilt. A device launches one of the three outputs.
+
+A build number alone can’t tell you what the group played. Keep enough information to follow the chain backwards:
+
+**Launch → package → target and attempt → input revision → included edits.**
+
+Try answering one question from existing records before adding more events. Can you tell whether the device ran the retry? If that link is missing, report the version as unknown.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Playtest builds](game/playtests.md) · [Distributed traces](concepts/traces.md)
+
+## Related questions
+
+- [Where does the feedback loop actually end?](loop.md)
+- [Did the pipeline improve, or did the workload change?](mix.md)
+- [What would make another week of engineering worthwhile?](value.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 What is the smallest trace that can distinguish two competing explanations?
 
@@ -18,9 +39,3 @@ Source leads (verify before citing):
 - Jaspan · Measuring Engineering Productivity (2020): Triage: which decisions can change, and who can act?
   https://abseil.io/resources/swe-book/html/ch07.html
 -->
-
-## Related questions
-
-- [Where does the feedback loop actually end?](loop.md)
-- [Did the pipeline improve, or did the workload change?](mix.md)
-- [What would make another week of engineering worthwhile?](value.md)

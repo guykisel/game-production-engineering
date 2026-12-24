@@ -1,5 +1,28 @@
 # What has to happen before a change is playable?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Suppose an icon looks right in the editor and wrong on one device. Rebuilding everything might fix it. It might also erase the evidence.
+
+Start at the device and work backwards:
+
+1. Which package and content version did the game load?
+2. Which variant of the icon was in that package?
+3. Which source image and target settings produced it?
+
+Stop at the first mismatch. If the device loaded the wrong package, another cook of the right image won’t help.
+
+## Background
+
+[Game code builds](game/code-builds.md) · [Game content builds and cooks](game/content-builds.md) · [Packaging and installing a game](game/packaging.md) · [Build targets and dependency graphs](concepts/build-graph.md)
+
+## Related questions
+
+- [When is a worker actually ready?](workspace.md)
+- [Which work actually controls the finish time?](path.md)
+- [What can we know before the build?](preflight.md)
+
 <!-- AUTHOR NOTES · Domain · proposed, not copy
 What does the recipient actually need beyond compiled code?
 
@@ -16,9 +39,3 @@ Source leads (verify before citing):
 - Epic · Horde build automation (UE 5.9): Graphs, pools, workspaces and artifact transfers; describes capabilities, not results.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-for-unreal-engine
 -->
-
-## Related questions
-
-- [When is a worker actually ready?](workspace.md)
-- [Which work actually controls the finish time?](path.md)
-- [What can we know before the build?](preflight.md)

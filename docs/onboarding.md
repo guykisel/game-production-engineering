@@ -1,5 +1,24 @@
 # When can someone new make their first verified change?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Ask someone new to change the color of a sign, build the level and show the change in a running copy. Give them a safe place to do it.
+
+A 40-minute download looks like an obvious target. But suppose it runs unattended while three separate five-minute setup tasks each require help from someone in a different time zone. Which step determines when the sign changes?
+
+Write down where the person had to stop and who could unblock them. Keep the exercise about the setup, not the new hire.
+
+## Background
+
+[Game version control](game/version-control.md) · [Game workspaces and derived data](game/workspaces.md) · [Distributed traces](concepts/traces.md)
+
+## Related questions
+
+- [When is waiting actually expensive?](attention.md)
+- [How do you follow a change across tools?](trace.md)
+- [When should teams share the machinery?](sharing.md)
+
 <!-- AUTHOR NOTES · Decision · proposed, not copy
 What does a successful setup script leave untested?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Epic · Horde build automation (UE 5.9): Graphs, pools, workspaces and artifact transfers; describes capabilities, not results.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-for-unreal-engine
 -->
-
-## Related questions
-
-- [When is waiting actually expensive?](attention.md)
-- [How do you follow a change across tools?](trace.md)
-- [When should teams share the machinery?](sharing.md)

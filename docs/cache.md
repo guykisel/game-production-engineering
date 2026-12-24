@@ -1,5 +1,24 @@
 # When is it safe to reuse an artifact?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Try two edits to a texture build. First change an unrelated sound. Then leave the pixels alone and change the target’s compression settings.
+
+If the sound doesn’t affect the texture, you’d like a cache hit on the first edit. If the new settings change the required output, you need a different result on the second. A cache keyed only on image bytes gets the second case wrong.
+
+Compare against a clean conversion. A high hit rate by itself can’t distinguish useful reuse from stale output.
+
+## Background
+
+[Game workspaces and derived data](game/workspaces.md) · [Game content builds and cooks](game/content-builds.md) · [Build caches](concepts/cache.md)
+
+## Related questions
+
+- [Which work actually controls the finish time?](path.md)
+- [When is a worker actually ready?](workspace.md)
+- [Who checks the validator?](validation.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 What has to be equivalent for the previous answer to remain valid?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - Epic · Packaging your project (UE 5.9): Build, cook, stage, package and optional deployment; example vocabulary, not universal.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project
 -->
-
-## Related questions
-
-- [Which work actually controls the finish time?](path.md)
-- [When is a worker actually ready?](workspace.md)
-- [Who checks the validator?](validation.md)

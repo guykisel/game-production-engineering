@@ -1,5 +1,24 @@
 # The Game Studio as a Factory
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A designer wants to try three versions of an encounter. Every version needs the same sequence of exports, builds, installs and resets. That’s the part of a game studio that looks like a factory.
+
+The analogy breaks down when you count what came out. Three builds might let the designer rule out two ideas. Or they might be three attempts to get the first idea onto a device. Only the first group got to compare anything.
+
+Pick one repeated handoff. If it took half as long, what else could someone try?
+
+## Background
+
+[Playtest builds](game/playtests.md) · [Operating a game pipeline](game/operations.md) · [Marginal analysis](concepts/marginal.md)
+
+## Related questions
+
+- [What counts as a successful playtest build?](playtest.md)
+- [What keeps a working pipeline working?](service.md)
+- [When should teams share the machinery?](sharing.md)
+
 <!-- AUTHOR NOTES · Optional introduction · proposed, not copy
 Which parts of creative work benefit from repeatable production machinery?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - Keating et al. · Overcoming the Improvement Paradox (1999, abstract): System feedback can erase apparent improvement. Non-game settings.
   https://web.mit.edu/jsterman/www/EMJPaper.html
 -->
-
-## Related questions
-
-- [What counts as a successful playtest build?](playtest.md)
-- [What keeps a working pipeline working?](service.md)
-- [When should teams share the machinery?](sharing.md)

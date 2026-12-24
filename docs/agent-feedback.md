@@ -1,5 +1,26 @@
 # AI wrote the fix. How does it know it worked?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+“Run the tests” leaves a lot unspecified. Suppose an agent changes the warning icon on a bridge. Which question did its check answer?
+
+- A reference check: does the saved scene point to an existing asset?
+- A target run: did the packaged game load the intended icon?
+- A playtest: did anyone notice it in time to turn back?
+
+Give the agent the cheapest check that can answer the question at hand. Ask it to report the target, result and what it couldn’t verify. A local pass leaves the last two questions open.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Playtest builds](game/playtests.md) · [Static analysis](concepts/static.md)
+
+## Related questions
+
+- [What can we know before the build?](preflight.md)
+- [When should an agent’s advice become a rule?](automation.md)
+- [Do more edits turn into more playable changes?](delivery.md)
+
 <!-- AUTHOR NOTES · Bridge · proposed, not copy
 What question can the agent ask the tools it already has?
 
@@ -18,9 +39,3 @@ Source leads (verify before citing):
 - Anthropic · Effective harnesses (2025): Browser verification exposed missed end-to-end failures; not game evidence.
   https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
 -->
-
-## Related questions
-
-- [What can we know before the build?](preflight.md)
-- [When should an agent’s advice become a rule?](automation.md)
-- [Do more edits turn into more playable changes?](delivery.md)

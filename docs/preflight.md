@@ -1,5 +1,24 @@
 # What can we know before the build?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A menu requires an icon. A target rule excludes its folder. Can you reject the change before starting a cook?
+
+Only if you can also rule out a valid replacement. A checker that sees both the effective rules and the complete set of substitutions might be able to do that. A checker that only sees a file path can’t.
+
+Keep **known conflict**, **no conflict found** and **missing evidence** distinct. The last result can route the change to a stronger check without asking an artist to fix something that might be valid.
+
+## Background
+
+[Game content builds and cooks](game/content-builds.md) · [Integrating game changes](game/integration.md) · [Static analysis](concepts/static.md)
+
+## Related questions
+
+- [Can this icon ship on the target?](rule.md)
+- [Who checks the validator?](validation.md)
+- [AI wrote the fix. How does it know it worked?](agent-feedback.md)
+
 <!-- AUTHOR NOTES · Decision · proposed, not copy
 Can an early check safely reject a candidate without reproducing the whole pipeline?
 
@@ -20,9 +39,3 @@ Source leads (verify before citing):
 - Hines · TestMonkey (GDC 2023, abstract): Local vs remote tests and presenting results; no independent outcomes.
   https://gdcvault.com/play/1029379/Tools-Summit-TestMonkey-Automated-Testing
 -->
-
-## Related questions
-
-- [Can this icon ship on the target?](rule.md)
-- [Who checks the validator?](validation.md)
-- [AI wrote the fix. How does it know it worked?](agent-feedback.md)

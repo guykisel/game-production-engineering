@@ -1,5 +1,24 @@
 # When should an agent’s advice become a rule?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+An agent keeps pointing out that shipping menus reference assets in a development-only folder. Before adding another paragraph to its instructions, see whether the engine already exposes a check for that rule.
+
+If you write one, give it a counterexample: a menu that legitimately replaces the asset on the shipping target. Keep the example with the test so a later simplification doesn’t quietly outlaw the exception.
+
+“Is this icon readable over moving water?” needs different evidence. Counting references won’t settle it.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Game content builds and cooks](game/content-builds.md) · [Static analysis](concepts/static.md) · [Precision and recall](concepts/precision.md)
+
+## Related questions
+
+- [Who checks the validator?](validation.md)
+- [Can this icon ship on the target?](rule.md)
+- [What would make another week of engineering worthwhile?](value.md)
+
 <!-- AUTHOR NOTES · Trade-off · proposed, not copy
 Should we repeat a judgment on each change or invest in a reusable check?
 
@@ -18,9 +37,3 @@ Source leads (verify before citing):
 - Sadowski · Static Analysis (2020): Review advice vs gates, actionability and effective false positives.
   https://abseil.io/resources/swe-book/html/ch20.html
 -->
-
-## Related questions
-
-- [Who checks the validator?](validation.md)
-- [Can this icon ship on the target?](rule.md)
-- [What would make another week of engineering worthwhile?](value.md)

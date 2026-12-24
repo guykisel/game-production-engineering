@@ -1,5 +1,24 @@
 # When does batching make failures harder to own?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Four changes each need six minutes of setup. Run them together and you pay once, saving 18 machine-minutes.
+
+Now the shared run fails to load a level. One change renamed a door. Another changed the mission that opens it. Both pass against the old version of the other. Rerunning each change in isolation won’t reproduce the failure.
+
+Keep the exact combined revision and the last passing one. They’re useful even if you eventually decide to shrink the batch.
+
+## Background
+
+[Integrating game changes](game/integration.md) · [Game build farms](game/build-farms.md) · [Continuous integration](concepts/ci.md)
+
+## Related questions
+
+- [When does a failure become actionable?](diagnosis.md)
+- [Why can a build queue grow before the farm is full?](queue.md)
+- [How do you follow a change across tools?](trace.md)
+
 <!-- AUTHOR NOTES · Trade-off · proposed, not copy
 Should the service combine more changes in each run?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - Epic · Horde build health (UE 5.9): Fingerprints, spans and attribution; grouping remains an inference.
   https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-health-for-unreal-engine
 -->
-
-## Related questions
-
-- [When does a failure become actionable?](diagnosis.md)
-- [Why can a build queue grow before the farm is full?](queue.md)
-- [How do you follow a change across tools?](trace.md)

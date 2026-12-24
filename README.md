@@ -1,12 +1,19 @@
 # Game Production Engineering
 
-Local working draft. Start with the [question index](docs/index.md) or [a playtest deadline](docs/workers.md).
-The titles, diagrams and links are a proposed structure, not finished articles.
+Private working draft. [Open the field guide](docs/index.md). Nothing here is approved for publication.
+
+- [Reference catalog](docs/concepts/index.md): short definitions, assumptions and external sources.
+- [Game production systems](docs/index.md#game-production-systems): start with [code builds](docs/game/code-builds.md), [content cooks](docs/game/content-builds.md) or [version control](docs/game/version-control.md).
+- [Worked examples](docs/cases.md): decisions illustrated with hypothetical cases.
+
+See the [knowledge map](GRAPH.md) for how these fit together.
 
 ## Write a page
 
-Open the `.md` file in a text editor. Write below the title, above the `<!-- AUTHOR NOTES` block.
-Use or discard the prompts. Remove the block when done. Keep relevant citations in the visible text.
+[Find drafts on GitHub](https://github.com/guykisel/game-production-engineering/search?q=%22Generated+draft%22+path%3Adocs&type=code) or search `docs/` locally for `Generated draft`.
+The two-line warning below each title marks the whole page, including figures, as unreviewed. A typo fix does not change its status.
+Rewrite the visible text in place. Check citations and examples, then remove the marker when you take responsibility for the page.
+Use or discard the `<!-- AUTHOR NOTES` block at the end. Keep citations in the visible text.
 Comments are readable in source and history. Never put anything confidential there.
 
 For small fixes, see [Contributing](CONTRIBUTING.md). No installation is needed to edit Markdown.
@@ -37,8 +44,8 @@ The preview includes unfinished pages. It is not a release candidate.
 With the environment active, run these commands from the repository root:
 
 ```sh
-rumdl check docs README.md CONTRIBUTING.md AGENTS.md
-typos docs README.md CONTRIBUTING.md AGENTS.md
+rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md
+typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md
 zensical build --clean --strict
 ```
 

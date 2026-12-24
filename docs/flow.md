@@ -1,5 +1,24 @@
 # Can a faster build leave throughput unchanged?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A farm finishes four changes an hour. Each change spends an hour and a half in the system on average. In steady state that puts six changes in flight on average.
+
+Now suppose a faster compile cuts the average time to one hour, but the team still submits four changes an hour and all four pass. Throughput stays flat. Average work in flight falls to four.
+
+The improvement is real. People get answers earlier. Count changes consistently, though: splitting one build into twenty jobs can make a jobs-per-hour graph look spectacular.
+
+## Background
+
+[Game build farms](game/build-farms.md) · [Integrating game changes](game/integration.md) · [Little’s law](concepts/little.md)
+
+## Related questions
+
+- [Why can a build queue grow before the farm is full?](queue.md)
+- [When does batching make failures harder to own?](batch.md)
+- [Did the pipeline improve, or did the workload change?](mix.md)
+
 <!-- AUTHOR NOTES · Model · proposed, not copy
 Which quantity improved: a job, a response time, or verified work per day?
 
@@ -16,9 +35,3 @@ Source leads (verify before citing):
 - Forsgren et al. · SPACE (2021): Multiple dimensions of developer productivity, not a single score.
   https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/
 -->
-
-## Related questions
-
-- [Why can a build queue grow before the farm is full?](queue.md)
-- [When does batching make failures harder to own?](batch.md)
-- [Did the pipeline improve, or did the workload change?](mix.md)

@@ -1,0 +1,25 @@
+# Game build farms
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A build farm assigns jobs to machines called workers. A job might need a particular toolchain, target SDK, operating system or amount of memory. Only a subset of the farm can run it.
+
+Imagine ten workers. Eight can compile desktop code. The remaining two are the only ones set up to cook for a second target. When those two are busy, another cook waits even if all eight desktop workers are idle.
+
+For a useful capacity chart, start with a waiting job. Count workers eligible to run it. Then separate time spent waiting for one from time spent preparing its workspace.
+
+## Foundations
+
+[Queueing and utilization](../concepts/queueing.md) · [Critical path](../concepts/critical-path.md) · [Build caches](../concepts/cache.md)
+
+## Further reading
+
+- [Epic Horde build automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/horde-build-automation-for-unreal-engine)
+- [Bazel trace profiles](https://bazel.build/advanced/performance/json-trace-profile)
+
+## Worked examples
+
+[Would another build worker save this playtest?](../workers.md) · [Why can a build queue grow before the farm is full?](../queue.md) · [Which work actually controls the finish time?](../path.md)
+
+<!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

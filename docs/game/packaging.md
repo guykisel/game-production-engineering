@@ -1,0 +1,27 @@
+# Packaging and installing a game
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A packaged game brings together compatible executables, runtime libraries, configuration and content. Staging collects the files. Packaging arranges them for distribution. Installing puts a particular version on a device.
+
+A successful package doesn’t guarantee a successful install. Suppose a new package is ready at 1:55. The test device still has yesterday’s install. At 2:00 somebody launches the game and sees a familiar title screen.
+
+![Code and content follow separate paths into one package. The launched version depends on the installation.](../figures/package.svg)
+
+Which version did they run? A package identifier recorded at launch answers a different question from the latest successful upload. If content updates separately, record the loaded content version too.
+
+## Foundations
+
+[Build targets and dependency graphs](../concepts/build-graph.md) · [Continuous delivery and deployment](../concepts/cd.md)
+
+## Further reading
+
+- [Unreal build, cook, stage, package and deploy](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project)
+- [Release engineering](https://sre.google/sre-book/release-engineering/)
+
+## Worked examples
+
+[What has to happen before a change is playable?](../artifact.md) · [What changes between a prototype and a dependable release?](../release.md)
+
+<!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

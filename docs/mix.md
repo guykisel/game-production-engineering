@@ -1,5 +1,26 @@
 # Did the pipeline improve, or did the workload change?
 
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Suppose the dashboard says mean build time fell from 21 minutes to ten. The people running quick builds say theirs got slower. The people running full builds agree. All three observations can be right.
+
+Out of 100 builds, the number taking the quick path went from 20 to 80. Hold the original proportions fixed and the new times give **0.2 × 6 + 0.8 × 26 = 22 minutes**.
+
+Did a change safely move more work onto the quick path? Or did full builds stop finishing and drop out of the report? Those call for very different responses.
+
+![Quick: 5 to 6 minutes. Full: 25 to 26. Increasing the quick share from 20 to 80 percent dropped the mean from 21 to 10.](figures/mix.svg)
+
+## Background
+
+[Game build farms](game/build-farms.md) · [Simpson’s paradox](concepts/mix.md)
+
+## Related questions
+
+- [How do you follow a change across tools?](trace.md)
+- [What can we know before the build?](preflight.md)
+- [Can a faster build leave throughput unchanged?](flow.md)
+
 <!-- AUTHOR NOTES · Worked example · proposed, not copy
 Could the dashboard be improving while every like-for-like path regresses?
 
@@ -15,11 +36,3 @@ Source leads (verify before citing):
 - Jaspan · Measuring Engineering Productivity (2020): Triage: which decisions can change, and who can act?
   https://abseil.io/resources/swe-book/html/ch07.html
 -->
-
-![Quick: 5 to 6 minutes. Full: 25 to 26. Increasing the quick share from 20 to 80 percent dropped the mean from 21 to 10.](figures/mix.svg)
-
-## Related questions
-
-- [How do you follow a change across tools?](trace.md)
-- [What can we know before the build?](preflight.md)
-- [Can a faster build leave throughput unchanged?](flow.md)
