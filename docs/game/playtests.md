@@ -21,7 +21,7 @@ Keep the expected behavior in the facilitator’s notes if telling players would
 
 For a networked session, record the [connectivity requirements](../terms/connectivity.md) of the mode under test.
 
-[New Player Experience: getting a fresh account](new-player.md)
+[A scheduled QA shift](../qa-shift.md) · [New Player Experience: getting a fresh account](new-player.md)
 
 ## Foundations
 

@@ -172,6 +172,7 @@ nav = [
     { "Cost transfers" = [
       "cost-cutting.md",
       "cost-transfer.md",
+      "qa-shift.md",
     ] },
     { "Reaching the player" = [
       "crossplay.md",

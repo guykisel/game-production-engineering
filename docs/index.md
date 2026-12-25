@@ -61,6 +61,7 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 - [Why is the build so slow after lunch?](capacity-ceiling.md)
 - [We’re Just Moving the Bottleneck](bottleneck.md)
 - [How to eliminate build failures](shutdown.md)
+- [The QA shift started. Where’s the build?](qa-shift.md)
 - [What’s the return on cutting the build farm budget?](cost-cutting.md)
 
 ## Viewpoints

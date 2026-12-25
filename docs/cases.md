@@ -70,6 +70,7 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 
 - [What’s the return on cutting the build farm budget?](cost-cutting.md)
 - [Who paid for the faster package?](cost-transfer.md)
+- [The QA shift started. Where’s the build?](qa-shift.md)
 
 ## Reaching the player
 

@@ -15,7 +15,7 @@ Count investigations, not log messages. A thousand copies of one error might rep
 
 ## Background
 
-[The return on cutting costs](cost-cutting.md)
+[A paid QA shift without a working build](qa-shift.md) · [The return on cutting costs](cost-cutting.md)
 
 [Operating a game pipeline](game/operations.md) · [Integrating game changes](game/integration.md) · [Marginal analysis](concepts/marginal.md)
 
