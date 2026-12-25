@@ -132,6 +132,7 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 
 - [Lint](../sources/lint.md): find examples of checks that can catch content problems before packaging.
 - [Test observations](../sources/tests.md): compare what a client and server can see before trusting a pass.
+- [Test reports and retries](../sources/test-reports.md): distinguish a missing result from a passing retry.
 - [Accounts](../sources/accounts.md): distinguish a new login from a fresh player profile.
 - [Matchmaking](../sources/matchmaking.md): locate the gap between selecting players and joining a game.
 - [Multiplayer tests](../sources/multiplayer.md): decide when the extra cost of a second client buys useful evidence.

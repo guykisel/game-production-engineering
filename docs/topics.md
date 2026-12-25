@@ -45,6 +45,7 @@
 
 ## Testing and delivery
 
+- **Test reports:** [Missing results after a retry](game/test-reports.md) · [Report formats and duplicate results](sources/test-reports.md)
 - **Automated tests:** [Which tests to run first](game/test-selection.md) and [keeping coverage current](game/verification-maintenance.md).
 - **Shared capacity:** [Farm scheduling](game/farm-scheduling.md) and [release planning](game/release-capacity.md).
 - **Conference recordings:** [GDC and other events](sources/live-games.md#gdc-and-other-conference-recordings) · [Unreal Fest](sources/unreal-fest.md).

@@ -59,6 +59,7 @@ Start with the question that’s hard to answer at the planning meeting:
 
 - [From a CI job to a missing game asset](lint.md)
 - [Observations available to automated tests](tests.md)
+- [Test reports, retries and duplicate results](test-reports.md)
 - [Test accounts and first-time player state](accounts.md)
 - [A match, an allocation and a connection](matchmaking.md)
 - [Paying for the right kind of test](multiplayer.md)

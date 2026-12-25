@@ -100,6 +100,7 @@ The questions below link to individual examples and diagnostic procedures. These
 
 - [Enough test kits, but a missed deadline](game/release-capacity.md)
 - [When to leave a worker idle](game/farm-scheduling.md)
+- [Two passes but no result for the handheld retry](game/test-reports.md)
 - [The returning player test starts a new game](game/verification-maintenance.md)
 - [Choosing tests for a changed icon](game/test-selection.md)
 - [A fix that might miss the release train](game/release-trains.md)

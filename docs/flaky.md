@@ -23,7 +23,7 @@ Keep the first failure. Try both orders on fresh fixtures, then repeat with shar
 
 ## Background
 
-[Suite size and false alarms](suite.md)
+[Suite size and false alarms](suite.md) · [Missing test results after a retry](game/test-reports.md)
 
 [Integrating game changes](game/integration.md) · [Continuous integration](concepts/ci.md)
 

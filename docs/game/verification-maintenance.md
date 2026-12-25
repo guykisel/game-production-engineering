@@ -19,6 +19,8 @@ Suppose a nightly test loads an [old save](../terms/serialization.md), starts a 
 
 If the supported upgrade path changes, update the expectation with the team responsible for save compatibility. Keep the old case while a supported player can still arrive in that state.
 
+[Tracing a missing result from the test plan to the report viewer](test-reports.md)
+
 ## Revisit the suite after an escape
 
 For a [defect that escaped](../terms/failure.md), replay the old checks against a known affected build when feasible. Did the test exist? Was it [selected](test-selection.md)? Did it run on the right device? Did it reach the affected state? Would its result have stopped the release in time?
