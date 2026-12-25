@@ -12,7 +12,10 @@ The questions below link to individual examples and diagnostic procedures. These
 | A playtest is about to start on a fallback build | [Can this version answer today’s question?](playtest.md#before-the-session) |
 | The C++ build looks slow | [Would a faster compile get anyone an answer sooner?](game/profiling-builds.md) Compare step timings and overlap. |
 | A job is waiting while machines sit idle | [Which workers can actually run it?](game/build-farms.md) |
+| The hit rate rose but builds got slower | [Check whether all the workers still query the cache](cache-coverage.md). |
 | A cache hit takes longer than rebuilding | [Compare transfer and unpacking time with local work](slow-hit.md). |
+| Packaging failed with a missing file | [Check which output the job requested](practice/build-failure.md) before rebuilding it. |
+| The build failed but Sentry has no event | [Check which tool started and what it could report](game/failure-events.md#a-failed-job-with-no-event). |
 | A test passes on retry | [What changed between attempts?](flaky.md) Keep the first failure. |
 | A fresh install skips the tutorial | [Check the account and saved profile](game/new-player.md), not just the device. |
 | Two players see different things | [Check what the second client observed](game/multiplayer-tests.md), not just server state. |
@@ -43,7 +46,10 @@ The questions below link to individual examples and diagnostic procedures. These
 - [The tool merged cleanly. Why is the animation a hundred times too small?](tool-merge.md)
 - [The rollback job needs the build server that just broke](rollback.md)
 - [What did the green retry prove?](flaky.md)
+- [What can an agent infer from the failure records?](agent-triage.md)
+- [How much time went into a failure that never became a ticket?](hidden-work.md)
 - [When does a failure become actionable?](diagnosis.md)
+- [Should a bot revert the suspected change?](game/backout.md)
 - [When is an internal failure an incident?](incidents.md)
 - [What changes between a prototype and a dependable release?](release.md)
 - [Why does recovery keep displacing prevention?](toil.md)

@@ -145,9 +145,83 @@ function addWorksheet() {
   if (topic.value) document.querySelector('#decision-record').scrollIntoView();
 }
 
+// Each station takes the next change only when both are available.
+function pipeline(stages) {
+  const free = stages.map(() => 0);
+  return ['A', 'B', 'C'].map(change => {
+    let ready = 0;
+    const steps = stages.map((minutes, i) => {
+      const start = Math.max(ready, free[i]);
+      ready = start + minutes;
+      free[i] = ready;
+      return {start, end: ready};
+    });
+    return {change, steps, finish: ready};
+  });
+}
+
+function addPipeline() {
+  const example = document.querySelector('article #try-different-stage-times + p + .highlight');
+  if (!example) return;
+  const panel = element('fieldset');
+  panel.className = 'pipeline';
+  panel.append(element('legend', 'Minutes per change'));
+  const controls = element('div');
+  controls.className = 'pipeline-controls';
+  const names = ['Build', 'Test', 'Install'];
+  const inputs = names.map(name => {
+    const label = element('label', name);
+    const select = element('select');
+    for (const minutes of [1, 2, 3]) select.append(new Option(minutes, minutes));
+    select.value = '2';
+    select.addEventListener('change', draw);
+    label.append(select);
+    controls.append(label);
+    return select;
+  });
+  const reset = element('button', 'Reset');
+  reset.type = 'button';
+  reset.addEventListener('click', () => {
+    for (const select of inputs) select.value = '2';
+    draw();
+  });
+  controls.append(reset);
+  const chart = element('div');
+  chart.className = 'pipeline-chart';
+  const result = element('output');
+  function draw() {
+    const stages = inputs.map(input => Number(input.value));
+    const rows = pipeline(stages);
+    const length = rows[2].finish;
+    chart.style.gridTemplateColumns = `auto repeat(${length}, minmax(0, 1fr))`;
+    chart.replaceChildren(element('small', 'Min'));
+    for (let i = 1; i <= length; i++) chart.append(element('small', i));
+    for (const row of rows) {
+      chart.append(element('strong', row.change));
+      for (let minute = 0; minute < length; minute++) {
+        const stage = row.steps.findIndex(step => minute >= step.start && minute < step.end);
+        const idle = minute < row.steps[0].start || minute >= row.finish;
+        const cell = element('span', idle ? '' : stage < 0 ? '·' : names[stage][0]);
+        if (!idle) cell.className = stage < 0 ? 'wait' : names[stage].toLowerCase();
+        chart.append(cell);
+      }
+    }
+    const spacing = Math.max(...stages);
+    const ends = rows.map(row => row.finish).join(', ');
+    const waits = rows.map(row => row.finish - row.steps[0].start - rows[0].finish);
+    result.textContent = `Finish at minutes ${ends}. Waiting between steps: ${waits.join(', ')} min for A, B, C. ` +
+      `At this pace: ${60 / spacing} installs per hour with continuous work.`;
+  }
+  draw();
+  chart.setAttribute('aria-hidden', 'true'); // The output gives the times in reading order.
+  panel.append(controls, chart, element('small', 'B = Build · T = Test · I = Install. Dots in a row mean waiting between steps.'), result);
+  example.replaceWith(panel);
+}
+
 if (typeof document !== 'undefined') {
   addMatrixLinks();
   addWorksheet();
+  addPipeline();
 } else if (typeof module !== 'undefined') {
-  module.exports = {estimate, record};
+  module.exports = {estimate, record, pipeline};
 }

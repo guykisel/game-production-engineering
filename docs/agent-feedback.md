@@ -14,6 +14,8 @@ A passing test only covers the behavior it checks. For a change to a warning ico
 
 Give the agent the cheapest check that can answer the question at hand. Ask it to report the target, result and what it couldn’t verify. A local pass leaves the last two questions open.
 
+[Checking an agent’s diagnosis of a failed build](agent-triage.md)
+
 ## Background
 
 [Verification and validation](concepts/verification.md)

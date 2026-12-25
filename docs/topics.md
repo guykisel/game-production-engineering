@@ -15,21 +15,26 @@
 
 - **Capacity:** [Build farms](game/build-farms.md), [queues](concepts/queueing.md), [bottlenecks](bottleneck.md) and [critical paths](path.md).
 - **Cache operation:** [Reuse conditions](cache.md), [shared cache operation](game/cache-operations.md) and [interpreting hit rates](cache-coverage.md).
-- **Operations:** [Service objectives](concepts/slo.md), [incident response](practice/incident.md) and [recovery](rollback.md).
+- **[Team Topologies](concepts/team-topologies.md):** platform teams, project responsibilities and how teams interact.
+- **[Informal support and shadow IT](role/informal-support.md):** teammates, project specialists, central teams and local tools.
+- **[Pipeline usability](game/pipeline-usability.md):** [Interpreting errors](diagnosis.md) and [work that isn’t recorded](hidden-work.md), including [troubleshooting before a ticket](practice/before-support.md).
+- **Build failures:** [Diagnosis](practice/build-failure.md), [failure events](game/failure-events.md) and [assistance from agents](agent-triage.md).
+- **Operations:** [Running an internal service](service-behind.md), [service objectives](concepts/slo.md), [proactive alerting](game/alerting.md), [automated backouts](game/backout.md), [incident response](practice/incident.md) and [recovery](rollback.md).
 
 ## Testing and delivery
 
-- **Verification:** [Integration](game/integration.md), [false alarms](validation.md), [multiplayer tests](game/multiplayer-tests.md) and [network conditions](game/network-tests.md).
+- **Verification:** [Integration](game/integration.md), [false alarms](validation.md), [crash symbols](game/crash-symbols.md), [multiplayer tests](game/multiplayer-tests.md) and [network conditions](game/network-tests.md).
 - **Playtesting:** [Session preparation](playtest.md#before-the-session), [version tracking](trace.md) and [testing deadlines](workers.md).
 - **Delivery:** [Packaging](game/packaging.md), [patch sizes](patch-size.md), [older clients](release.md) and [access to live systems](game/live-access.md).
 
 ## Working together
 
+- **[Raising a problem with leadership](practice/raise.md):** [Planning an investigation](role/mandate.md) and [taking over from automation](practice/takeover.md).
 - **Collaboration:** [Production engineering roles](role/index.md), [stakeholders](practice/stakeholders.md), [cross-team communication](practice/talk.md) and [emergency authority](role/authority.md).
-- **Systems:** [The factory analogy](factory.md), [handoffs](arrows.md), [pipeline operations](game/operations.md) and [capability assessment](maturity.md).
-- **Measurement:** [Build farm indicators](game/indicators.md), [workload mix](mix.md) and [interpreting evidence](practice/evidence.md).
+- **Systems:** [Software evolution](concepts/software-evolution.md), [the factory analogy](factory.md), [handoffs](arrows.md), [pipeline operations](game/operations.md) and [capability assessment](maturity.md).
+- **Measurement:** [Build pipeline timeline](flow.md#try-different-stage-times), [workflow observability](game/observability.md), [build farm indicators](game/indicators.md), [telemetry cardinality](game/telemetry-cardinality.md), [workload mix](mix.md) and [interpreting evidence](practice/evidence.md).
 - **Economics:** [Break-even analysis](value.md), [cost transfers](cost-transfer.md) and [the decision worksheet](decision.md).
-- **AI:** [Agent feedback](agent-feedback.md), [coding time and playtests](agent-impact.md) and [research on developer outcomes](sources/agents.md).
+- **AI:** [Effects across the workflow](ai-workflow.md), [agent feedback](agent-feedback.md), [coding time and playtests](agent-impact.md) and [research on developer outcomes](sources/agents.md).
 
 ## Page types
 

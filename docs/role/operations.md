@@ -11,6 +11,8 @@ Capacity planning for project work includes the time needed for support and smal
 
 A [CI](../concepts/ci.md) service can have users around the clock even if the game runs entirely offline. Overnight [cooks](../game/content-builds.md), remote teams and scheduled tests can all depend on it. **A service that needs to run at 3 a.m. and a fault that needs to wake someone at 3 a.m. are different commitments.**
 
+Include [the help people give before a request reaches the central queue](informal-support.md). A tools engineer who resolves a project’s daily installation problems has less time to develop tools, even if the project has no open support tickets.
+
 ## The request that changes while you’re answering it
 
 “Can you help me install this package?” sounds like support. The instructions are correct. A second tester has the same problem. Both packages came from the same worker. Six more packages are going out before tomorrow’s test.

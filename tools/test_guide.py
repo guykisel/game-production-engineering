@@ -35,6 +35,60 @@ class EditorialReports(unittest.TestCase):
         items = guide.Article('- Read [the details](details.md).\n- [Links](index.md)')
         self.assertEqual(items.prose, ['Read the details.'])
 
+    def test_passage_review_separates_sentences_paragraphs_and_labels(self):
+        article = guide.Article('# TITLE\n\nUse [CI](ci.md) on CI and P4. `HIDDEN`\n\n'
+                                'Longer. A sentence with seven words in it.\n\n'
+                                '| SDK |\n| --- |\n| EXCLUDED |\n\n<!-- SECRET -->')
+        report = capture(guide.report_passages, {Path('a.md'): article}, 1)
+        self.assertIn('7 docs/a.md (prose 2)\n     A sentence', report)
+        self.assertIn('8 docs/a.md (prose 2)\n     Longer.', report)
+        self.assertIn('2 docs/a.md (prose 1)\n     CI, P4:', report)
+        for ignored in ('TITLE', 'HIDDEN', 'SDK', 'EXCLUDED', 'SECRET'):
+            self.assertNotIn(ignored, report)
+
+    def test_labels_only_count_on_first_use_per_article(self):
+        page = guide.Article('CI checks.\n\nCI needs an SDK.')
+        report = capture(guide.report_passages, {Path('a.md'): page, Path('b.md'): page}, 10)
+        self.assertEqual(report.count('CI: CI checks.'), 2)
+        self.assertEqual(report.count('SDK: CI needs'), 2)
+        self.assertNotIn('CI, SDK:', report)
+
+    def test_ari_cannot_check_action_order(self):
+        a = guide.Article('Save the diagnostic logs before you reset the worker.')
+        b = guide.Article('Reset the worker before you save the diagnostic logs.')
+        self.assertEqual(guide.readability(a), guide.readability(b))
+
+    def test_graph_exports_links_and_declared_terms_only(self):
+        a, b, c, d = map(Path, ['a.md', 'game/b.md', 'c.md', 'd.md'])
+        corpus = {a: guide.Article('# A & B\n\n[B](game/b.md) [Again](game/b.md#x)'),
+                  b: guide.Article('---\ndefines: [C++, C++]\n---\n# B\n\n[C](../c.md) [Self](b.md)'),
+                  c: guide.Article('# C\n\n[D](d.md) [missing](unknown.md)'),
+                  d: guide.Article('# D\n\nMention C++ without defining it.')}
+        root = guide.ET.fromstring(guide.graph(corpus, b))
+        nodes = {n.get('id'): n.get('label') for n in root.findall('.//{*}node')}
+        self.assertEqual(nodes, {'a.md': 'A & B', 'game/b.md': 'B', 'c.md': 'C', 'term:C%2B%2B': 'C++'})
+        edges = [(e.get('source'), e.get('label'), e.get('target')) for e in root.findall('.//{*}edge')]
+        self.assertCountEqual(edges, [('a.md', 'links', 'game/b.md'), ('game/b.md', 'links', 'c.md'),
+                                      ('game/b.md', 'defines', 'term:C%2B%2B')])
+        self.assertEqual(len(guide.ET.fromstring(guide.graph(corpus)).findall('.//{*}node')), 5)
+        with self.assertRaises(ValueError):
+            guide.graph(corpus, Path('missing.md'))
+
+    def test_external_graph_preserves_exact_urls_without_fetching(self):
+        url = 'https://example.org/p?a=1&b=2'
+        a, b, c = map(Path, ['a.md', 'b.md', 'c.md'])
+        corpus = {a: guide.Article(f'[B](b.md) [X]({url}) [again]({url}) <!-- [note](https://private.invalid) -->'),
+                  b: guide.Article(f'[Y]({url}) [section]({url}#results)'),
+                  c: guide.Article('[Other](https://other.invalid)')}
+        with patch('guide.urlopen', side_effect=AssertionError('unexpected network call')):
+            self.assertNotIn('example.org', guide.graph(corpus))
+            root = guide.ET.fromstring(guide.graph(corpus, a, external=True))
+        self.assertCountEqual([n.get('id') for n in root.findall('.//{*}node')],
+                              ['a.md', 'b.md', url, url + '#results'])
+        self.assertCountEqual([(e.get('source'), e.get('target')) for e in root.findall('.//{*}edge')
+                               if e.get('label') == 'references'],
+                              [('a.md', url), ('b.md', url), ('b.md', url + '#results')])
+
     def test_catalog_suggestions(self):
         corpus = {Path('concepts/index.md'): guide.Article('[Term](../terms/a.md#use)'),
                   Path('terms/a.md'): guide.Article('Listed.'),

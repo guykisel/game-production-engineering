@@ -10,6 +10,8 @@ An investigation can have an agreed time limit and expected result before the ca
 
 A manager needs to know what will ship. An engineer needs room to find out why an artist spends half an hour checking a lighting change. They can agree to investigate without committing to a fix.
 
+If the same urgent request keeps taking that time, [trace what displaced the investigation](../concepts/capability-trap.md). Completing the recovery doesn’t complete the investigation.
+
 ## An agreement for one planning cycle
 
 | Agree on | Example |
@@ -29,4 +31,4 @@ That’s a useful result even if nobody wrote code. It also doesn’t justify a 
 
 At the review, compare the value of what you learned with the work you deferred. If you can name neither, narrow the question next time. If the same investigation keeps recurring, give it an owner and a place in the plan.
 
-[Follow the original observation](../practice/investigate.md) · [When the team absorbs a failure](friction.md) · [Plan the support load](operations.md) · [Record a decision](../decision.md)
+[Raise a recurring problem](../practice/raise.md) · [Follow the original observation](../practice/investigate.md) · [When the team absorbs a failure](friction.md) · [Plan the support load](operations.md) · [Record a decision](../decision.md)

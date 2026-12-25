@@ -8,6 +8,8 @@ tags: [Worked example, AI, Measurement, Playtesting]
 
 Faster coding can bring a change forward to an earlier playtest. If both versions meet the same cutoff, the team saves preparation time but receives player feedback at the same time.
 
+If the team uses the time to try more alternatives, check [how many versions the team can playtest](ai-workflow.md).
+
 ## Same improvement, three outcomes
 
 Suppose an agent cuts the time to prepare a change from 40 minutes to 10. Review, build and installation take another 30 minutes in sequence. The team runs a playtest at 2 p.m. and another at 4 p.m. A candidate has to be installed by the start.

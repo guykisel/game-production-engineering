@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 449" width="540" height="449" role="img" aria-labelledby="t d">
+  <title id="t">More jobs, same number of results</title>
+  <desc id="d">Six jobs finish in each of the first two scenarios. Raising test capacity lets ten finish in the third.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#fbfaf6"] { fill: #202631; }
+      [fill="#193042"] { fill: #edf2fa; }
+      [fill="#08675f"] { fill: #80ded0; }
+      [stroke="#08675f"] { stroke: #80ded0; }
+      [fill="#ad4822"] { fill: #ffaf83; }
+      [stroke="#ad4822"] { stroke: #ffaf83; }
+      [stroke="#bbc8c6"] { stroke: #697789; }
+    }
+  </style>
+  <rect width="540" height="449" rx="12" fill="#fbfaf6"/>
+  <g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="20">
+    <text x="24" y="37" fill="#193042" font-size="26" font-weight="700" text-anchor="start">One hour of build checks</text>
+    <text x="24" y="69" fill="#193042" font-size="20" font-weight="400" text-anchor="start">Each square represents one job.</text>
+    <text x="24" y="115" fill="#193042" font-size="20" font-weight="600" text-anchor="start">Before</text>
+    <text x="515" y="115" fill="#08675f" font-size="20" font-weight="700" text-anchor="end">6 done</text>
+    <rect x="26" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="67" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="108" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="149" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="190" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="231" y="130" width="32" height="32" rx="4" fill="#08675f"/>
+    <text x="24" y="219" fill="#193042" font-size="20" font-weight="600" text-anchor="start">Twice as many jobs submitted</text>
+    <text x="515" y="219" fill="#08675f" font-size="20" font-weight="700" text-anchor="end">6 done</text>
+    <rect x="26" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="67" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="108" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="149" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="190" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="231" y="234" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="272" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="313" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="354" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="395" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="436" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="477" y="234" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <text x="24" y="323" fill="#193042" font-size="20" font-weight="600" text-anchor="start">More test capacity too</text>
+    <text x="515" y="323" fill="#08675f" font-size="20" font-weight="700" text-anchor="end">10 done</text>
+    <rect x="26" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="67" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="108" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="149" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="190" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="231" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="272" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="313" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="354" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="395" y="338" width="32" height="32" rx="4" fill="#08675f"/>
+    <rect x="436" y="338" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="477" y="338" width="32" height="32" rx="4" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <rect x="26" y="402" width="21" height="21" rx="3" fill="#08675f"/>
+    <text x="57" y="420" fill="#193042" font-size="20" font-weight="400" text-anchor="start">Finished</text>
+    <rect x="188" y="402" width="21" height="21" rx="3" fill="none" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 3"/>
+    <text x="220" y="420" fill="#193042" font-size="20" font-weight="400" text-anchor="start">Waiting or running</text>
+  </g>
+</svg>

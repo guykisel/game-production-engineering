@@ -29,3 +29,32 @@
 /* Embedded SVG media queries follow the selected palette, even on manual override. */
 [data-md-color-scheme="default"] article img { color-scheme: light; }
 [data-md-color-scheme="slate"] article img { color-scheme: dark; }
+
+.pipeline {
+  min-width: 0;
+  padding: .7em;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: .4em;
+}
+.pipeline legend { font-weight: bold; }
+.pipeline-controls { display: flex; flex-wrap: wrap; gap: .65em; align-items: end; }
+.pipeline-controls select, .pipeline-controls button {
+  display: block;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+  border: 1px solid var(--md-default-fg-color--light);
+  padding: .3em .55em;
+  border-radius: .25em;
+  cursor: pointer;
+  min-width: 3em;
+}
+.pipeline :focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.pipeline-chart { display: grid; gap: 2px; margin: 1em 0 .4em; align-items: center; text-align: center; }
+.pipeline-chart small { font-size: .77em; }
+.pipeline-chart span { font-weight: bold; line-height: 2; border-radius: .16em; }
+.pipeline-chart .build { color: white; background: #08675f; }
+.pipeline-chart .test { color: white; background: #435997; }
+.pipeline-chart .install { color: white; background: #994021; }
+.pipeline-chart .wait { background: var(--md-default-fg-color--lightest); }
+.pipeline output { display: block; margin-top: .7em; }

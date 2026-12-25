@@ -18,6 +18,10 @@ The second message gives someone a place to look and a decision to make. Should 
 
 Only say “no replacement” if the checker can actually see every applicable substitution. Otherwise name the rule it found and say what remains unresolved.
 
+[Diagnosing a missing package input](practice/build-failure.md) · [Recording failure events](game/failure-events.md)
+
+[Test the message with its recipient](game/pipeline-usability.md) · [Count the time spent interpreting it](hidden-work.md)
+
 ## Background
 
 [Game content builds and cooks](game/content-builds.md) · [Integrating game changes](game/integration.md) · [Static analysis](concepts/static.md)

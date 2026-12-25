@@ -6,6 +6,10 @@ tags: [Explainer, Operations]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/operations.md)</span>
 
+Start with [what people depend on](../service-behind.md). “QA can install the right build by nine” gives the team something to check even on days when the scheduler reports no errors.
+
+Check what the pipeline delivers, whether people can [use the result](pipeline-usability.md) and [how much work keeps it running](../hidden-work.md). Compare that effort over time. A team can meet every deadline by spending progressively more of each week on recovery.
+
 A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A [release](../terms/release.md) team may need to reproduce an older build.
 
 For the test group, a possible measure is **scheduled sessions with the requested version installed on all required devices by start time, divided by eligible scheduled sessions**. Decide in advance how cancellations and late requests count.

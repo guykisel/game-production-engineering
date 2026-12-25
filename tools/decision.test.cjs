@@ -24,3 +24,27 @@ test('exports partial notes as literal Markdown and estimates only on request', 
   assert.doesNotMatch(note, /## Estimates/);
   assert.match(record([], ['- A: 6 h ahead']), /## Estimates[^]*6 h ahead/);
 });
+
+const {pipeline} = require('../docs/assets/decision.js');
+test('faster builds bring the first result forward but tests can still set the pace', () => {
+  const finishes = stages => pipeline(stages).map(row => row.finish);
+  assert.deepEqual(finishes([2, 2, 2]), [6, 8, 10]);
+  assert.deepEqual(finishes([1, 2, 2]), [5, 7, 9]);
+  assert.deepEqual(finishes([1, 1, 1]), [3, 4, 5]);
+});
+
+test('all stage settings respect station capacity and allow independent work to overlap', () => {
+  const times = [1, 2, 3];
+  for (const build of times) for (const check of times) for (const install of times) {
+    const stages = [build, check, install];
+    const rows = pipeline(stages);
+    rows.forEach(({steps, finish}, i) => {
+      assert.equal(finish, build + check + install + i * Math.max(...stages));
+      steps.forEach(({start, end}, j) => {
+        assert.equal(end - start, stages[j]);
+        if (i) assert.ok(start >= rows[i - 1].steps[j].end);
+        if (j) assert.ok(start >= steps[j - 1].end);
+      });
+    });
+  }
+});

@@ -9,8 +9,15 @@ These links group common questions by the work involved. The [glossary](glossary
 | Reader’s situation | Entry point |
 | --- | --- |
 | Someone wants me to make an urgent release change. | [Verify the request](game/trusted-requests.md) |
+| Users keep reporting problems before we notice. | [Check the alert path and the last useful warning time](game/alerting.md) |
 | Something broke. Everyone’s upset. | [Coordinate the response and send a first update](practice/incident.md) |
+| Why does every project have its own workaround? | [Trace informal support and local tools](role/informal-support.md) |
+| People lose hours before asking for help. | [Find slow self-service fixes and abandoned work](practice/before-support.md) |
+| The build failed and I can’t understand the error message. | [Trace the diagnostic back to the source](game/pipeline-usability.md) |
+| We hit every deadline. Why are we spending more time on support? | [Look for work missing from the dashboard](hidden-work.md) |
+| Why did my build fail? | [Compare the expected output with what the next step requested](practice/build-failure.md) |
 | The build passed but the game crashes on launch. | [Check whether the job tested the installer](role/index.md#example-successful-package-launch-failure) |
+| The crash report shows addresses instead of function names. | [Check symbols for the exact library](game/crash-symbols.md) |
 | Why is my build waiting when machines are idle? | [Check which workers can run it](game/build-farms.md) |
 | The console shows the wrong texture. | [Compare the installed version with the editor](game/stale-content.md) |
 | A test failed, then passed without a code change. | [Compare the two attempts](flaky.md) |
@@ -39,12 +46,17 @@ These links group common questions by the work involved. The [glossary](glossary
 
 | Reader’s situation | Entry point |
 | --- | --- |
+| How do I get management to take a recurring problem seriously? | [Bring a decision and test the assumptions on both sides](practice/raise.md) |
+| The bot stopped. Is it safe to retry? | [Check what finished and what can still happen](practice/takeover.md) |
 | I found a problem. Who needs to hear about it? | [Identify the people affected and the decision owner](practice/stakeholders.md) |
 | I know who to ask. How do I explain it? | [Try a concrete message for that conversation](practice/talk.md) |
 | We’ve spent the whole meeting on one small detail. | [Check which decision the detail changes](concepts/traps.md#where-did-the-meeting-go) |
 | Is the data enough to make the call? | [Separate evidence from a judgment about risk](practice/evidence.md#is-data-enough) |
 | Our R&D project is going to real players. Are we ready? | [Rehearse the first release and the next one](practice/launch.md) |
+| We can make more versions with AI. Can we test them all? | [Work out what fits before the playtest](ai-workflow.md#one-change-or-three-experiments) |
+| What changes when more people use AI? | [Follow one design change through testing, support and maintenance](ai-workflow.md) |
 | Our agents write code faster. Does it change when we can play? | [Check what happened to the next playtest](agent-impact.md) |
+| The build is automated. Why does it still need someone to look after it? | [See what changes after the first successful build](service-behind.md) |
 | We keep meeting deadlines, but it’s taking more effort. | [Look at the work behind the result](role/friction.md) |
 | I want to know where we stand. | [Assess one production capability](maturity.md) |
 | I need to choose what to improve next. | [Compare options and record a decision](decision.md) |

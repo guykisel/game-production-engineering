@@ -73,6 +73,10 @@ Use a neutral reference or runbook style. Prefer simple, specific verbs: “Chec
 
 Explain technical terms briefly. Link the first meaningful use on each page to the applicable definition, even if the term appears in a reading list below. Prefer the exact sense or API section to a general dictionary. Avoid self-links. Keep related pages, primary documentation and useful audio or video easy to find. Label an episode listing as such if the recording hasn’t been checked.
 
+Use the words readers use for the task. If “evaluate more ideas” means “playtest more ideas,” say “playtest.” Keep the broader term when the distinction matters. Familiar wording doesn’t require a detailed game scenario or a separate explanation for each role.
+
+When a technical term is unfamiliar, describe the event first. “A retry should not create a second account” gives a reason to learn [idempotence](docs/role/retries.md). Use the same name for the same thing throughout the explanation. If a job is waiting despite idle workers, explain which requirement rules those workers out. A glossary link alone won’t supply that connection.
+
 Leave out inspection dates, “at the time of writing” and “as of” by default. Keep a date when the reader needs it to interpret a claim, such as a support deadline, a study period or a change in behavior. Preserve dates that identify a source. Put research housekeeping in working notes.
 
 Cut chat residue, inflated claims of importance, generic openings, unnamed “experts” and conclusions that only repeat the introduction. Don’t manufacture a three-part list or a “not X but Y” contrast for rhythm. Keep a contrast that changes a decision. No banned punctuation or automatic rewrites.
@@ -145,6 +149,8 @@ From the repository root with the [preview environment](README.md) activated:
 python -X utf8 tools/guide.py suggest docs/game/incremental.md
 python -X utf8 tools/guide.py terms --min-pages 3
 python -X utf8 tools/guide.py readability --limit 20
+python -X utf8 tools/guide.py readability --passages --limit 5
+python -X utf8 tools/guide.py readability docs/game/build-farms.md --passages
 python -X utf8 tools/guide.py catalog
 python -X utf8 tools/guide.py review
 python -X utf8 tools/guide.py review --since HEAD
@@ -156,6 +162,8 @@ rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.c
 ```
 
 `readability` reports an approximate English [Automated Readability Index](https://en.wikipedia.org/wiki/Automated_readability_index), highest first. It uses 4.71 × letters and digits per word + 0.5 × words per sentence − 21.43. It samples paragraphs and list items with sentence punctuation, not headings, tables, code or draft notices. A paragraph boundary ends a sentence. Abbreviations, fragments, technical names and short samples can distort the result. Check sample sizes. A score is a prompt to inspect wording, not a grade requirement, a comprehension test or a publication gate. See the [comparison of prose checks](docs/sources/writing.md#local-prose-checks).
+
+`--passages` shows the longest sentences and paragraphs by word count and the paragraphs introducing the most uppercase labels on a page. The number after “prose” counts extracted blocks, not source lines. Check the original Markdown: code is omitted and punctuation can split sentences incorrectly. `SDK` might need an explanation. `CD PROJEKT RED` is one name, not three terms to define. Use `suggest` to look for existing definitions. Don’t shorten a passage by removing conditions, units or the reason for an action.
 
 `catalog` lists concept, term, source and Reference pages missing from the [catalog](docs/concepts/index.md). It doesn’t require every term in the selective glossary. For first-use links, `suggest` finds possible destinations, but an existing link anywhere on the page can suppress a suggestion. Check the first use in context.
 
@@ -200,6 +208,14 @@ After a substantial expansion or a change to an important source, run `review` a
 
 Try a reader journey from the home page and another from a search result. Before merging or moving, check inbound links, public URLs, fragments, navigation, citations, credits and draft status. Keep a useful entry point at an old published path. Propose structural changes separately from wording edits so the author can review each decision.
 
+## Follow a research trail
+
+Keep a useful paper discoverable even before full review. Link its title and stable identifier from the relevant source trail. State the question it addresses and whether you checked a record, abstract or full text. Check for a later revision or a published version before counting two results as independent.
+
+Follow references backwards and later citations forwards. Check other work by the authors, verifying identity with affiliations, coauthors or author identifiers. Search unfamiliar terms and dataset names in public repository READMEs. Follow implementation links, dependencies, issue discussions and replication packages back to papers, manuals or industry talks. Repeat when a new term, counterexample or different population could change the answer. Keep a note of the connection and stop when leads repeat or stop bearing on the question.
+
+For example, [brown builds](docs/sources/failures.md#brown-builds-and-game-engines) led to a public detector and game engine instrumentation research. A repository and its accompanying paper are one trail, not two independent evaluations. Inspect before running anything and keep private queries out of external services.
+
 ## Playtest the guide
 
 Give a likely reader a realistic question without telling them the name of the article. Watch where they look, what they would do first and what would make them change course. Start once at the home page and once with a search result. A well-written answer nobody can find and a popular page that leads to a bad decision need different fixes.
@@ -213,6 +229,20 @@ Try one of these tabletop exercises. Give the reader only the situation at first
 | The new build won’t launch and players are arriving. Should we cancel? | Yesterday’s build works but lacks the new cue. | Did they [change the question](docs/playtest.md) if they chose the fallback? |
 
 Accept other defensible approaches. Record the first wrong turn and the smallest change that would help. If the reader already knew the answer, ask what, if anything, they would take back to the team. Use synthetic situations, not private incidents.
+
+### Check what survives a rewrite
+
+Before editing, write down one decision the reader should be able to make and the evidence that could change it. Check that a reader can still find both in the revision. “Save the diagnostic logs before you reset the worker” and “Reset the worker before you save the diagnostic logs” score identically. If the reset deletes local logs, only one order preserves them.
+
+For a direct article test, give the reader the page and the situation, not the expected answer. Ask what they would do, why and what they still don’t know. Change one fact. Ask about ease separately. These examples are prompts, not required sections in every article.
+
+| Page | First situation | Change one fact | What to check |
+| --- | --- | --- | --- |
+| [Reporting retries](docs/role/retries.md) | Request A fails, then passes on retry. What should the report count? | The second run was a new request B after a code fix. | One request and two attempts become two requests. The original failure still counts. A passing retry alone does not establish the cause. |
+| [Build farms](docs/game/build-farms.md) | Ten workers are idle. None has the required SDK. Would ten more identical workers help? | All ten now have the SDK. | More ineligible workers won’t run the job. Meeting one requirement doesn’t establish that all the others are met. |
+| [Queueing](docs/concepts/queueing.md) | At 90% utilization, mean service time is ten minutes. How much of the model’s 100 minutes is waiting? | The workload now runs on a shared pool of workers. | Distinguish 90 minutes waiting from ten running. Don’t transfer a single-worker formula to the pool without checking the model. |
+
+[Research notes and limits](https://github.com/guykisel/game-production-engineering/issues/1#issuecomment-8057710217) distinguish comprehension, perceived ease and prior knowledge.
 
 ### Separate retrieval from comprehension
 

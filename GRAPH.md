@@ -27,6 +27,26 @@ flowchart LR
     farm --> bottleneck[Moving the bottleneck]
 ```
 
+## Explore actual links
+
+For a small map, start with a page and its incoming and outgoing neighbors. From the repository root with the [preview environment](README.md) active, redirect the report to a disposable file outside `docs/`:
+
+```sh
+python -X utf8 tools/guide.py graph docs/game/build-farms.md > farm.gexf
+python -X utf8 tools/guide.py graph > guide.gexf
+python -X utf8 tools/guide.py graph --external > references.gexf
+```
+
+Open the file in [Gephi Desktop](https://docs.gephi.org/desktop/User_Manual/Import/GEXF_File_Format/) or read it with [NetworkX](https://networkx.org/documentation/stable/reference/readwrite/generated/networkx.readwrite.gexf.read_gexf.html). Neither is needed to generate the file or build the site. The export uses GEXF 1.2 for compatibility with both readers.
+
+- `links` runs from an article to another article it links to. Repeated links to different sections count once. The small map retains links between the selected neighbors.
+- `defines` runs from a page to an exact term in its [definition metadata](EDITING.md). Two labels defined on the same page need not be synonyms. A page may explain a term without declaring it.
+- With `--external`, `references` runs from a page to each distinct HTTP or HTTPS link in its rendered Markdown, excluding draft notices. The exporter keeps fragments and query strings and makes no requests. Use `sources` for the same external pairs as tab-separated text across the guide.
+
+If two articles point to one study, follow the links to see which results they use. Two URLs might also describe the same study. The graph doesn’t establish independence, support for a claim or whether a link still works.
+
+A link can lead to an example, a contrast or a reference. It doesn't establish a prerequisite. To investigate a possible gap, run `python -X utf8 tools/guide.py suggest docs/game/build-farms.md` and check the wording before adding a link. The export excludes guesses and review status. Delete generated files after inspection. Rebuild from Markdown rather than editing the graph.
+
 ## Adding material
 
 1. **Could an existing reference explain the whole thing?** Link it from a short [concept entry](docs/concepts/queueing.md). Keep the assumptions that change the answer.

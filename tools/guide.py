@@ -11,7 +11,8 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
+from xml.etree import ElementTree as ET
 from urllib.request import urlopen
 
 import markdown
@@ -215,6 +216,46 @@ def backlinks(corpus):
     return incoming
 
 
+def graph(corpus, focus=None, external=False):
+    """GEXF 1.2 for Gephi and NetworkX. Export assertions, never inferred edges."""
+    incoming = backlinks(corpus)
+    selected = set(corpus)
+    if focus is not None:
+        if focus not in corpus:
+            raise ValueError('Expected a guide Markdown file under docs/')
+        selected = {focus} | incoming[focus] | {p for p in corpus if focus in incoming[p]}
+    root = ET.Element('gexf', xmlns='http://www.gexf.net/1.2draft', version='1.2')
+    network = ET.SubElement(root, 'graph', mode='static', defaultedgetype='directed')
+    nodes = ET.SubElement(network, 'nodes')
+    edges = ET.SubElement(network, 'edges')
+    terms, urls = set(), set()
+    definitions(corpus)  # Validate declared aliases, but don't infer any from headings.
+    for path in sorted(selected):
+        page = corpus[path]
+        target = path.as_posix()
+        title = page.paragraphs[0] if page.paragraphs else target
+        ET.SubElement(nodes, 'node', id=target, label=title)
+        for source in sorted(incoming[path] & selected):
+            ET.SubElement(edges, 'edge', id=str(len(edges)), source=source.as_posix(),
+                          target=target, label='links')
+        for term in sorted(set(page.meta.get('defines', []))):
+            identifier = 'term:' + quote(term, safe='')
+            if term not in terms:
+                ET.SubElement(nodes, 'node', id=identifier, label=term)
+                terms.add(term)
+            ET.SubElement(edges, 'edge', id=str(len(edges)), source=target,
+                          target=identifier, label='defines')
+        if external:
+            for url in sorted(page.sources):
+                if url not in urls:
+                    ET.SubElement(nodes, 'node', id=url, label=url)
+                    urls.add(url)
+                ET.SubElement(edges, 'edge', id=str(len(edges)), source=target,
+                              target=url, label='references')
+    ET.indent(root)
+    return ET.tostring(root, encoding='unicode')
+
+
 def changed_since(revision):
     def git(*args):
         return subprocess.check_output(['git', *args], cwd=DOCS.parent, encoding='utf-8')
@@ -281,9 +322,38 @@ def review(corpus, limit, changed=None):
             print(path.as_posix())
 
 
+def split_sentences(paragraph):
+    return re.split(r'[.!?]+(?:[”’"\')]*\s+|$)', paragraph)
+
+
+def report_passages(corpus, limit):
+    """Rank review leads, without assigning grades or diagnosing errors."""
+    sentences, paragraphs, introductions = [], [], []
+    for path, page in corpus.items():
+        seen = set()
+        for index, paragraph in enumerate(page.prose, 1):
+            where = f'docs/{path.as_posix()} (prose {index})'
+            paragraphs.append((len(words(paragraph)), where, paragraph))
+            for sentence in split_sentences(paragraph):
+                if count := len(words(sentence)):
+                    sentences.append((count, where, sentence))
+            # Keep case. A technical label is not necessarily unexplained.
+            labels = set(re.findall(r'\b[A-Z][A-Z0-9]+\b', paragraph)) - seen
+            if labels:
+                seen.update(labels)
+                text = ', '.join(sorted(labels)) + ': ' + paragraph
+                introductions.append((len(labels), where, text))
+    print('Review prompts only. Excerpts omit code; verify the Markdown before editing.')
+    for title, rows in [('Sentence words', sentences), ('Paragraph words', paragraphs),
+                        ('New uppercase labels within a page', introductions)]:
+        print(title)
+        for count, where, text in sorted(rows, key=lambda row: -row[0])[:limit]:
+            print(f'{count:4} {where}\n     {text}')
+
+
 def readability(page):
     """ARI estimate for prose, with counts to show small samples. No cutoffs."""
-    sentences = [words(s) for p in page.prose for s in re.split(r'[.!?]+(?:[”’"\')]*\s+|$)', p)]
+    sentences = [words(s) for p in page.prose for s in split_sentences(p)]
     count = sum(map(len, sentences))
     if not count:
         return None
@@ -313,7 +383,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
     scores = commands.add_parser('readability', help='approximate English ARI for prose paragraphs')
-    scores.add_argument('--limit', type=int, default=15, help='maximum pages, highest scores first')
+    scores.add_argument('--limit', type=int, default=15, help='maximum rows per group')
+    scores.add_argument('--passages', action='store_true', help='show long passages and first uses of uppercase labels instead of ARI')
+    scores.add_argument('page', nargs='?', type=Path, help='optionally restrict to a guide file under docs/')
+    network = commands.add_parser('graph', help='print links and explicit definitions as GEXF')
+    network.add_argument('--external', action='store_true', help='include linked URLs without fetching them')
+    network.add_argument('page', nargs='?', type=Path, help='restrict to a page and its direct neighbors')
     commands.add_parser('catalog', help='suggest unlisted references for the concept catalog')
     terms = commands.add_parser('terms', help='rank possible gaps by distinct pages')
     terms.add_argument('--min-pages', type=int, default=3)
@@ -334,7 +409,18 @@ def main():
     try:
         corpus = pages()
         if args.command == 'readability':
-            report_readability(corpus, args.limit)
+            if args.page:
+                path = args.page.resolve().relative_to(DOCS)
+                if path not in corpus:
+                    parser.error('Expected a guide Markdown file under docs/')
+                corpus = {path: corpus[path]}
+            if args.passages:
+                report_passages(corpus, args.limit)
+            else:
+                report_readability(corpus, args.limit)
+        elif args.command == 'graph':
+            focus = args.page.resolve().relative_to(DOCS) if args.page else None
+            print(graph(corpus, focus, args.external))
         elif args.command == 'catalog':
             for path in catalog_gaps(corpus):
                 print('Consider adding to docs/concepts/index.md:', 'docs/' + path.as_posix())

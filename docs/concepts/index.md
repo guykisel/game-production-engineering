@@ -11,6 +11,7 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 - **[Preparedness paradox](preparedness.md).** Good preparation can make a risk look exaggerated. Use a rehearsal to show what protection you bought.
 - **[Conway’s law](conways-law.md).** Software boundaries can reflect who talks to whom. Look here when a change keeps getting stuck between teams.
 - **[Brooks’s law](brooks-law.md).** Adding people to a late software project can delay it further. Check who will teach them and what work they can take over.
+- **[Lehman’s laws of software evolution](software-evolution.md).** Keeping software useful can require changing it. Check whether the next upgrade is actually harder.
 - **[No Silver Bullet](no-silver-bullet.md).** Some difficulty belongs to the problem itself. Ask what decisions will remain after a new tool automates the work.
 
 ## Time and capacity
@@ -45,8 +46,10 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 
 ## Operations and economics
 
+- **[Team Topologies](team-topologies.md).** Distinguish joint design work, temporary help and routine use of a shared service. Check which tasks still depend on a conversation.
 - **[Enabling systems](enabling-systems.md).** The tools used to make and support a game need maintenance too. Ask who keeps them working after launch.
 - **[Service level objectives](slo.md).** Define a target for a result users care about. Decide which sessions count before measuring playtest readiness.
+- **[Capability traps and the Ops death spiral](capability-trap.md).** Investigate why the same emergency keeps displacing the work that might prevent it.
 - **[Operational toil](toil.md).** Repeated manual recovery can consume time without improving the service. Identify which calls keep coming back.
 - **[Marginal analysis](marginal.md).** Compare the benefit and cost of the next change. Past savings don’t tell you whether another week is worthwhile.
 - **[Economies of scale](scale.md).** More volume can lower average cost. Include coordination and support when deciding whether to share infrastructure.
@@ -95,6 +98,7 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 
 - [Capacity](../sources/capacity.md): locate a wait that doesn’t appear in the job log.
 - [Measurement](../sources/measurement.md): check what would justify investing in a faster workflow.
+- [Build failures](../sources/failures.md): distinguish matching symptoms from evidence of a common cause.
 - [Agents](../sources/agents.md): distinguish a benchmark pass from a change someone could use.
 - [Tools](../sources/tools.md): look for evidence that a tool works for its intended users.
 - [Judgment and incidents](../sources/people.md): separate studied effects from useful metaphors when explaining a failure.

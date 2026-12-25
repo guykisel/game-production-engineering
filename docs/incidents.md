@@ -18,7 +18,7 @@ If somebody can restore the session with a fallback, track that separately from 
 
 ## Background
 
-[Operating a game pipeline](game/operations.md) · [Packaging and installing a game](game/packaging.md) · [Service level objectives](concepts/slo.md)
+[Proactive alerting](game/alerting.md) · [Operating a game pipeline](game/operations.md) · [Packaging and installing a game](game/packaging.md) · [Service level objectives](concepts/slo.md)
 
 ## Related questions
 

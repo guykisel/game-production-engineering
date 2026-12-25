@@ -20,7 +20,7 @@ At five teams, three days of extra coordination would use up the savings. One op
 
 ## Background
 
-[Operating a game pipeline](game/operations.md) · [Integrating game changes](game/integration.md) · [Economies of scale](concepts/scale.md)
+[Operating a game pipeline](game/operations.md) · [Integrating game changes](game/integration.md) · [Economies of scale](concepts/scale.md) · [Team Topologies](concepts/team-topologies.md)
 
 ## Related questions
 

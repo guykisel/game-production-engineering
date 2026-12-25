@@ -15,6 +15,6 @@ A trace records related operations as spans. A span describes an operation over 
 
 ## Used in
 
-[Profiling a game build](../game/profiling-builds.md) · [Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Time to useful feedback](../loop.md) · [Time to the first verified change](../onboarding.md) · [Tracing a change across production tools](../trace.md)
+[Failure events across build tools](../game/failure-events.md) · [Profiling a game build](../game/profiling-builds.md) · [Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Time to useful feedback](../loop.md) · [Time to the first verified change](../onboarding.md) · [Tracing a change across production tools](../trace.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

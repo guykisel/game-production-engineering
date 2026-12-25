@@ -8,9 +8,25 @@ tags: [Worked example, Capacity, Delivery, AI]
 
 More submitted edits can increase the verification backlog without increasing the number of playable changes. One change can trigger several jobs or retries.
 
-For example, an agent helps a team submit twelve verification jobs an hour to a pool that finishes ten. While those rates hold, two more jobs are waiting or running at the end of each hour.
+## Pipeline throughput in one hour
 
-If two submissions are redundant retries, removing them stops the backlog growing at those average rates. It doesn’t clear the existing backlog. If all twelve represent useful experiments, dropping two would mean giving something up.
+Suppose a team sends six jobs an hour to a test pool that can finish six. With AI assistance, the team submits twelve. Each row below starts with no unfinished work. Assume the jobs arrive in time to keep the test machines busy. Each job needs the same amount of machine time.
+
+![Six submitted and six finished. Twelve submitted and six finished. With more test capacity, twelve submitted and ten finished.](figures/throughput.svg)
+
+Doubling submissions alone produced **no extra test results**. Expanding the test pool produced four more. Two jobs still need a result.
+
+## What happens over a shift?
+
+Continue the third row for four hours: twelve jobs arrive each hour and ten finish. While those rates hold, two more jobs are waiting or running at the end of each hour.
+
+![Hourly totals rise from zero to 48 jobs submitted and 40 finished. The gap grows by two jobs each hour.](figures/job-flow.svg)
+
+Read the chart in two directions. Along the finished line, the increase each hour gives [throughput](flow.md#try-different-stage-times). At a particular hour, the **vertical gap** between the lines counts unfinished jobs. At hour four that’s eight, including jobs still running. These are hourly snapshots, not exact arrival times.
+
+Traffic engineers draw similar [cumulative input and output diagrams](sources/capacity.md#diagrams-for-pipeline-throughput) for vehicles entering and leaving a queue. Here we start empty and assume no cancellations. If a newer build replaces an old one, account for the cancelled job separately so it doesn’t look like unfinished work or a completed test.
+
+If two submissions each hour are redundant retries, removing them stops the backlog growing. It doesn’t clear the existing backlog. If all twelve represent useful experiments, dropping two would mean giving something up.
 
 Follow a sample of changes through to the playable version. Count attempts separately from the changes they verify.
 

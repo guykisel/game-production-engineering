@@ -37,4 +37,4 @@ Now suppose the team wants to switch Friday’s session to another platform. It 
 
 Report the work that remains, not just the time already spent. If both platforms answer the design question, the difference in preparation may decide it. If only one does, it may be worth moving the session.
 
-[Observe one real attempt](../practice/investigate.md) · [Agree on room for discovery](mandate.md) · [Work pressure](../practice/pressure.md) · [Cook on adaptation and degraded operation](https://how.complexsystems.fail/)
+[Bringing evidence to leadership](../practice/raise.md) · [Troubleshooting before a ticket](../practice/before-support.md) · [Observe one real attempt](../practice/investigate.md) · [Agree on room for discovery](mandate.md) · [Work pressure](../practice/pressure.md) · [Cook on adaptation and degraded operation](https://how.complexsystems.fail/)

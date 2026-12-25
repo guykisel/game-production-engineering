@@ -8,7 +8,7 @@ tags: [Worked example, Capacity, Measurement]
 
 Increasing capacity at one stage can raise output until a different stage limits it.
 
-Probably. How many more changes will we have tested by then?
+For a [throughput diagram](delivery.md#pipeline-throughput-in-one-hour), count how many changes finish the last required check in an hour.
 
 For example, every candidate needs one cook and one device test. The stages use different machines and can work on different candidates at the same time. There’s plenty of work and no retries.
 

@@ -3,3 +3,5 @@
 UE = "UE"
 # Exact P4 client Type value in the server manual.
 writeable = "writeable"
+# Matthew Skelton, coauthor of Team Topologies.
+Skelton = "Skelton"

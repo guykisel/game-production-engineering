@@ -14,6 +14,25 @@ With two eligible workers, equal job lengths and no setup, the last build finish
 
 If the teams can stagger requests, the cheapest change may be to the schedule. If they all need the latest shared revision, earlier builds might defeat the purpose.
 
+## Software entropy and configuration drift
+
+A build machine can keep working long after the team has lost the ability to [make another one](game/worker-images.md#can-we-still-make-the-machine). Someone installed a missing tool by hand during a release. Later, the supplier removed an older installer. The nightly build still passes. The next replacement machine is missing both tools.
+
+[Software entropy](concepts/software-evolution.md) is a useful metaphor for the upkeep this calls for. To choose a fix, separate two ways the machine and the setup instructions fell out of step:
+
+- **Configuration drift:** The running machine changed without a matching update to the setup instructions. Check whether the manual fix is still needed before keeping or removing it.
+- **A dependency became unavailable:** The instructions didn’t change, but following them no longer works. Check whether the team can still obtain a compatible version and has the right to retain it.
+
+Try setting up a spare machine from scratch and running a representative build. The result can reveal a loss of capability months before it affects the nightly build.
+
+## What keeps the service working?
+
+For a particular workflow, record the result people can obtain today and what they have to do to get it. Include [time interpreting failures](game/pipeline-usability.md) and [manual recovery on successful days](hidden-work.md). Compare similar periods, not just total support hours as the studio grows.
+
+Identify the next change that could invalidate the arrangement. If the platform requires a new SDK in six months, try a representative package on a replacement worker now. If only one person knows how to repair the signing step, rehearse the [handoff](practice/cover.md). These checks reveal specific dependencies. They don’t predict how many months the pipeline will last.
+
+[Research on maintenance and software evolution](sources/tools.md#maintenance-and-software-evolution)
+
 ## Background
 
 [Operating a game pipeline](game/operations.md) · [Game build farms](game/build-farms.md) · [Service level objectives](concepts/slo.md)

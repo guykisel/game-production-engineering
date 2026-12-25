@@ -4,11 +4,36 @@
 
 These pages group source material by subject. Each entry explains what a source establishes, its limitations and where it applies in the guide.
 
+## Introductions to share
+
+Choose one example that starts with a decision the reader recognizes. These are teaching materials, not studies of how well people learn from them.
+
+| Starting point | What to share | What to look for |
+| --- | --- | --- |
+| Someone who plays games but doesn’t work on build systems | Factorio’s [Marathon testing](https://factorio.com/blog/post/fff-186) | A single short development update puts playtesting a new recipe balance beside automated checks. Which changes did the team need to play to judge? |
+| A lead considering AI coding tools | [Humans and Agents in Software Engineering Loops](https://martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html) | Use the opening diagrams to compare “Did we build it?” with “Did it help?” Try [planning a playtest](../ai-workflow.md). |
+| A manager wondering where the week went | [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) | A fictional IT manager has to deliver a project while other demands compete for the same people. Publisher description checked. For a shorter account, try [Cutler on operational overload](tools.md#operations-overload-and-capability-traps). |
+| A group ready to investigate one delay | [DORA’s value stream mapping guide](https://dora.dev/guides/value-stream-management/) | Use the group exercise to follow a single change. For games, extend the map to the first useful observation on a device. |
+| Someone who prefers to draw or experiment | [LOOPY](https://ncase.me/loopy/) and [Causal Loop Construction: The Basics](https://thesystemsthinker.com/causal-loop-construction-the-basics/) | Sketch what happens when urgent fixes take time away from prevention. The tool’s introduction describes drawing and changing simulations. Arrows express assumptions, not measured effects. |
+| A facilitator looking for a group activity | [MIT Sloan’s Beer Game](https://mitsloan.mit.edu/teaching-resources-library/mit-sloan-beer-game-online) | The teaching description introduces delays and coordination through a multiplayer supply chain simulation. Check access terms. Unlike orders for inventory, a superseded build request may be worth cancelling. |
+
 ## The discipline and the job
 
+- [Issue selling, employee voice and management response](people.md#how-concerns-reach-leadership)
+- [Ironies of automation and human oversight](agents.md#when-people-have-to-take-over)
 - [Build, CI, DevOps, tools and release jobs across companies](jobs.md)
 - [Read public job descriptions alongside operational guidance](discipline.md)
+- [Teaching managers about operational work: cases, simulations and training research](discipline.md#teaching-managers-about-operational-work)
 - [Essays on engineering judgment](judgment.md)
+
+## How production teams sustain a service
+
+Start with the question that’s hard to answer at the planning meeting:
+
+- **Who actually keeps this working?** [Richard Cook on adaptation](judgment.md) and [research on invisible work](tools.md#invisible-work). Look for routine corrections missing from the job history.
+- **Why did five teams solve the same problem separately?** [Tucker and Edmondson on learning from failures](tools.md#when-recovery-hides-the-problem) and [Team Topologies](tools.md#team-topologies-and-platforms). Trace where knowledge stops moving between teams.
+- **Why is the preventive fix always next?** [Cutler on the Ops death spiral and Repenning and Sterman on capability traps](tools.md#operations-overload-and-capability-traps). Compare what displaced the fix with what the next emergency required.
+- **Which change would break the cycle?** [Meadows on leverage points and Google SRE on risk](tools.md#when-recovery-hides-the-problem). Check who receives evidence of a problem and who can act on it.
 
 ## Building and shipping
 
@@ -31,8 +56,9 @@ These pages group source material by subject. Each entry explains what a source 
 
 - [Build farm capacity and waiting time](capacity.md)
 - [Evidence for engineering investments](measurement.md)
-- [Evidence for AI-assisted software development](agents.md)
-- [Testing and adoption of development tools](tools.md)
+- [Evidence for build failure diagnosis](failures.md) · [Papers for further research](failures.md#papers-for-further-research) · [Game studio research and replication tools](failures.md#following-the-research-into-tools-and-other-fields)
+- [Evidence for AI-assisted software development](agents.md) · [Learning, collaboration and task volume](agents.md#effects-beyond-code-generation)
+- [Testing and adoption of development tools](tools.md) · [Ops death spiral](tools.md#operations-overload-and-capability-traps) · [Team Topologies](tools.md#team-topologies-and-platforms) · [Diagnostic usability](tools.md#diagnostic-usability) · [Invisible work](tools.md#invisible-work) · [Software evolution](tools.md#maintenance-and-software-evolution)
 - [Problem framing, human judgment and incident response](people.md)
 - [Evidence behind the maturity matrix](maturity.md)
 

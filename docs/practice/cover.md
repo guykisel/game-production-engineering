@@ -12,6 +12,8 @@ Confirm that the person covering the work has the necessary access, approval rou
 
 If you have to explain a step, improve the instructions. If you have to press a button for them, check the access or approval path. Don’t share credentials or remove a required second approval to make the rehearsal pass.
 
+If a bot normally handles the work, [rehearse an incomplete handoff](takeover.md). Can the person covering tell which actions the bot might still take?
+
 ## A handoff you can copy
 
 ```text

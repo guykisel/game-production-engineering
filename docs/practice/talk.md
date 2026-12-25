@@ -15,6 +15,8 @@ Suppose the warning before a bridge collapses changed. The playtest starts at 2 
 
 That’s the idea behind [Don’t Ask to Ask](https://dontasktoask.com/): in a shared help channel, give people enough to start rather than waiting for someone to answer “Any build experts around?” It’s still reasonable to ask for a private conversation or a safe place to share sensitive evidence.
 
+If you’ve already spent two hours trying to get unstuck, say when the problem first appeared and what you tried. If you’re answering, ask about [the time before the ticket](before-support.md) before suggesting another rebuild. A complete diagnosis isn’t a prerequisite for asking for help.
+
 ## Same observation, different conversations
 
 These are opening lines, not assumptions about job titles. Ask what the other person is working on and adapt.
@@ -31,6 +33,6 @@ These are opening lines, not assumptions about job titles. Ask what the other pe
 | A services engineer | Could these accounts be getting different event configurations? Can we compare the effective versions? |
 | An infrastructure or release engineer | Can we follow the intended package from upload to installation on B? Where does the record stop? |
 
-Don’t send all nine messages. Pick the next question that could change what you do. Close the loop with the person who reported the problem: “B had an older content pack. We updated it and saw the new cue. Can you confirm it’s the one you wanted to test?”
+Don’t send all nine messages. Pick the next question that could change what you do. Tell the person who reported the problem what you found or when you’ll have another update. If the same problem keeps returning, [bring the next decision to planning](raise.md). “B had an older content pack. We updated it and saw the new cue. Can you confirm it’s the one you wanted to test?”
 
 [Where the communication advice comes from](../sources/people.md) · [Find the right person](stakeholders.md) · [Trace stale content](../game/stale-content.md) · [Playtest build readiness](../playtest.md)
