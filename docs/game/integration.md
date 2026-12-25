@@ -21,6 +21,8 @@ A cheap check before submission can catch the rename. A later run on the integra
 
 [Multiplayer tests](multiplayer-tests.md) · [Testing client performance](client-performance.md)
 
+[A tool update that merges cleanly and breaks an animation](../tool-merge.md)
+
 ## Foundations
 
 [Continuous integration](../concepts/ci.md) · [Continuous delivery and deployment](../concepts/cd.md) · [Static analysis](../concepts/static.md)

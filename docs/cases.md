@@ -27,6 +27,7 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 ## Trust and operations
 
 - [What keeps a working pipeline working?](service.md)
+- [The tool merged cleanly. Why is the animation a hundred times too small?](tool-merge.md)
 - [The rollback job needs the build server that just broke](rollback.md)
 - [What did the green retry prove?](flaky.md)
 - [When does a failure become actionable?](diagnosis.md)

@@ -138,6 +138,7 @@ nav = [
     { "Trust and operations" = [
       "service.md",
       "rollback.md",
+      "tool-merge.md",
       "flaky.md",
       "diagnosis.md",
       "incidents.md",

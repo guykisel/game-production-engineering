@@ -19,6 +19,10 @@ On Friday, someone reports the same crash. Did the fix work?
 
 All three projects synced successfully. Only one ran the new exporter. Even there, the tools team needs to know whether it tested that configuration.
 
+## What if the tool ships as source?
+
+The tools team publishes a revision. The game team merges it with its customizations, builds a project-specific version and decides when to roll it out. Two projects can adopt the same upstream revision and run different code. [A clean merge can even apply a conversion twice](../tool-merge.md).
+
 ## What should be consistent?
 
 The exporter might ship in Perforce, a command-line tool through a package manager and a launcher through its own updater. [UnrealGameSync](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-game-sync-reference-guide-for-unreal-engine) even combines an installer with updates from Perforce.
