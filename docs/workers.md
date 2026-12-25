@@ -7,7 +7,7 @@ tags: [Worked example, Capacity, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-It’s 1:40. The playtest starts at 2:00. Two builds each take 30 minutes end to end. Would an idle worker save the session?
+It’s 1:40. The playtest starts at 2:00. Two builds each take 30 minutes end to end. How much of each half hour could an idle worker actually eliminate? Separate time waiting for a worker from time running on it. Then leave room to get the result onto the devices.
 
 - **A** waits 18 minutes and runs for 12. Starting immediately gets it there at 1:52.
 - **B** waits two minutes and runs for 28. Starting immediately gets it there at 2:08.

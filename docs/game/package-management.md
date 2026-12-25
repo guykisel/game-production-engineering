@@ -7,6 +7,8 @@ tags: [Explainer, Supply chain, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Does keeping a copy tell you which version actually ships? Check for a local patch under the old version number and a second copy bundled with a plugin.
+
 A library used by an image importer gets a security update. You have a copy in Perforce. Which version? Did someone patch it locally? Which editors, build workers and supported game branches still use it?
 
 Keeping a copy can save every developer a download from an external registry. It also means the copy you have today will still be there tomorrow, fix or no fix.

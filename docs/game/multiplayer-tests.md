@@ -7,9 +7,9 @@ tags: [Explainer, Verification, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A player pulls a lever. A door opens for everyone. The automated test passes. Another player walks straight into a closed door.
+A player pulls a lever. The server marks a door open. The automated test passes. Another player walks straight into a closed door.
 
-Where did the test look?
+Did the change reach a client already in the room? Would someone joining later receive the current state if they missed the original event?
 
 | Test setup | Evidence you can collect |
 | --- | --- |

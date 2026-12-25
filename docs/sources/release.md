@@ -7,6 +7,8 @@ tags: [Reference, Delivery, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are you rebuilding the old release or making a patch for someone who still has it installed? Check which earlier versions players still have and whether you kept the build metadata needed to patch each one.
+
 A clean build can be reproducible and still leave you unable to make the update your players need.
 
 ## Work backward from an installed version

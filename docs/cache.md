@@ -7,6 +7,8 @@ tags: [Worked example, Builds, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+What could make yesterday’s result wrong today, even if the source file hasn’t changed? Look for a tool upgrade or a different target profile before trusting a key based on source bytes alone.
+
 Try two edits to a texture build. First change an unrelated sound. Then leave the pixels alone and change the target’s compression settings.
 
 If the sound doesn’t affect the texture, you’d like a cache hit on the first edit. If the new settings change the required output, you need a different result on the second. A cache keyed only on image bytes gets the second case wrong.

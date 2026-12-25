@@ -7,7 +7,7 @@ tags: [Reference, Economics, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A proposal saves money but makes some builds slower. Which observation would tell you the saving wasn’t worth it?
+Is a lower bill the goal, or do we want the same useful work at a lower total cost? Look for work shifted onto developers and time lost during a fixed test window. Neither has to appear on the cloud invoice.
 
 ## Start with the switching point
 

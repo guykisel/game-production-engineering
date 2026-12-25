@@ -7,6 +7,8 @@ tags: [Reference, AI, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Does the draft save time once someone has checked the evidence? A citation can support half a sentence. A second citation can turn out to be another account of the same incident.
+
 Suppose an agent writes, “Studios run multiplayer tests on real clients.” A talk shows a test checking the view from a second client. Did it use a separate device? Did the speaker say how common that practice is?
 
 There’s a narrower sentence worth keeping: [Rare’s presentation](https://gdcvault.com/play/1026366/Automated-Testing-of-Gameplay-Features) (PDF pages 44–49) shows a test switching to the second client to check the angle of a ship’s wheel. That tells us [what was observed](multiplayer.md) without guessing how the lab was set up.

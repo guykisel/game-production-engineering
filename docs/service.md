@@ -7,6 +7,8 @@ tags: [Worked example, Capacity, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+What if the build script never gets slower, but the studio outgrows the service running it? Check whether requests have bunched up and whether the teams now compete for the same small set of eligible workers.
+
 A build takes twelve minutes. Next month it still takes twelve minutes. The difference is that five teams now request one at the same time before a shared session.
 
 With two eligible workers, equal job lengths and no setup, the last build finishes 36 minutes after submission. A benchmark of the build script will keep passing.

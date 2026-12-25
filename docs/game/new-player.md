@@ -8,6 +8,8 @@ defines: [NPE, new player experience]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Do you need a person who’s never seen the tutorial, or an account the game has never seen? Reinstalling can leave the server profile intact. Creating another profile won’t make a returning tester forget where to go.
+
 Suppose you want to run an automated **New Player Experience (NPE)** test on every build. The game has no way to generate test accounts. Someone gives you one unused account.
 
 The first run signs in, creates a player profile and crashes before the tutorial. You fix the crash and retry. This time the game finds an existing profile.

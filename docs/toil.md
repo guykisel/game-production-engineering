@@ -7,6 +7,8 @@ tags: [Worked example, Operations, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Would you rather reduce the minutes spent recovering or the number of times someone has to drop everything? Count interruptions as well as minutes, then check how often the same failure sent someone back to the queue.
+
 Ten manual recoveries at six minutes each take the same hour as three at twenty minutes each. The first pattern interrupts someone seven more times.
 
 A faster reset can still be worth building. It can also leave the same person doing resets every afternoon. Keep a count of repeats by cause alongside the time to recover.

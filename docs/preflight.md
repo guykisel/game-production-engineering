@@ -7,6 +7,8 @@ tags: [Worked example, Content, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Would a failed cook tell us anything we couldn’t learn from the project files? An exclusion rule may already prove an asset is absent. A later generation step or a platform-specific replacement could make that absence harmless.
+
 A menu requires an icon. A target rule excludes its folder. Can you reject the change before starting a cook?
 
 Only if you can also rule out a valid replacement. A checker that sees both the effective rules and the complete set of substitutions might be able to do that. A checker that only sees a file path can’t.

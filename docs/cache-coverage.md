@@ -7,6 +7,8 @@ tags: [Worked example, Measurement, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Did more requests get hits, or did some machines stop asking? Check whether the new workers still send requests and whether warm local caches are answering them first.
+
 A shared cache reports a jump from 80% hits to 90%. The build team says the new worker image made every clean cook slower.
 
 Suppose the new image omitted the shared cache configuration. Workers still finish their jobs by regenerating the missing data. The cache server never hears from them.

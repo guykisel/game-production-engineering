@@ -7,6 +7,8 @@ tags: [Worked example, Builds, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Would you still batch these changes if the first failure meant asking four people to stop what they were doing? A batch can hide which edit broke the build. It can also break only when two otherwise valid edits land together.
+
 Four changes each need six minutes of setup. Run them together and you pay once, saving 18 machine-minutes.
 
 Now the shared run fails to load a level. One change renamed a door. Another changed the mission that opens it. Both pass against the old version of the other. Rerunning each change in isolation won’t reproduce the failure.

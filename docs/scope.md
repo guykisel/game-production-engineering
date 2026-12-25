@@ -13,6 +13,12 @@ Some of this knowledge lives in engine manuals. Some turns up in talks, articles
 
 Start with what practitioners using different tools can broadly agree on. Where practices differ, describe the conditions that make each one reasonable. A [local definition](terms/index.md) is a reading aid, not a proposed industry standard.
 
+## Why start with another question?
+
+“How do I speed up C++ compilation?” might mean “I want to try my edit sooner” or “QA needs a playable build before lunch.” A compiler improvement could help with one and make no difference to the other.
+
+That’s the [XY problem](concepts/xy-problem.md) when the proposed fix hides the original goal. We try to name a couple of things the question might be overlooking, then answer it. You might already have [the measurements that point to compilation](game/profiling-builds.md).
+
 ## Why pick a definition?
 
 If one person times “the build” until compilation finishes and another stops the clock when QA can play, they can spend an hour disagreeing about a number that both measured correctly.

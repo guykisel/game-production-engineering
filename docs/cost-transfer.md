@@ -7,6 +7,8 @@ tags: [Worked example, Economics, Collaboration]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Did we get rid of the work, or did we give it to someone else? Look for a new manual step and count how many people now have to repeat it.
+
 Suppose removing a step saves five machine-minutes per package. The step used to select the right content set. Now six testers each spend two minutes selecting it by hand.
 
 - The farm records **five fewer machine-minutes**.

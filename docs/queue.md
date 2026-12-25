@@ -7,6 +7,8 @@ tags: [Worked example, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Was the farm full *when the job arrived*, or are you looking at a daily average? Could the idle workers even run this target?
+
 Imagine a single cook worker. Jobs take 30 minutes on average. Under the single-server model below, increasing utilization from 75% to 90% raises mean time from submission to completion from **two hours to five**. The worker hasn’t slowed down.
 
 Jobs sometimes arrive together. Idle time yesterday can’t help with a burst today. As spare capacity shrinks, the worker takes longer to catch up.

@@ -7,6 +7,8 @@ tags: [Explainer, Workspaces, Delivery, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Do you want to know who received the files or which version ran when the artist clicked Export? One team may not have synced the update. Another may have both versions installed and a shortcut pointing at the old one.
+
 Imagine a tools team fixes a crash in an animation exporter. Version 2.4 passes its tests. To release it, someone copies the new files into each game team’s Perforce depot and submits a changelist. That’s **re-vendoring** the tool.
 
 On Friday, someone reports the same crash. Did the fix work?

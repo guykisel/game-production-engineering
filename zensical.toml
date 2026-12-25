@@ -7,6 +7,7 @@ edit_uri = "edit/main/docs/"
 nav = [
   { "Field guide" = "index.md" },
   "scope.md",
+  "maturity.md",
   "topics.md",
   { "Source trails" = [
     "sources/index.md",
@@ -22,6 +23,7 @@ nav = [
     "sources/multiplayer.md",
     "sources/visual.md",
     "sources/capacity.md",
+    "sources/maturity.md",
     "sources/measurement.md",
     "sources/agents.md",
     "sources/tools.md",
@@ -50,6 +52,7 @@ nav = [
   { "Game production systems" = [
     { "From edit to play" = [
       "game/code-builds.md",
+      "game/profiling-builds.md",
       "game/fan-out.md",
       "game/incremental.md",
       "game/parallel-builds.md",
@@ -74,6 +77,8 @@ nav = [
     ] },
     { "Operating the pipeline" = [
       "game/customers.md",
+      "game/assessment.md",
+      "game/live-access.md",
       "game/operations.md",
       "game/build-system-sdlc.md",
       "game/worker-images.md",
@@ -126,6 +131,7 @@ nav = [
       "concepts/traces.md",
       "concepts/verification.md",
       "concepts/testability.md",
+      "concepts/xy-problem.md",
       "concepts/measurement.md",
       "concepts/goodharts-law.md",
     ] },

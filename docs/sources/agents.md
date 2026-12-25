@@ -7,7 +7,7 @@ tags: [Reference, AI, Verification, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A passing patch, a developer finishing earlier and a playable change reaching QA are three different outcomes. Which one did the study measure?
+A passing patch, a developer finishing earlier and a playable change reaching QA are three different outcomes. Which one did the study measure? Look for time spent reviewing the patch and checks the benchmark never runs.
 
 ## Follow a score back to its tests
 

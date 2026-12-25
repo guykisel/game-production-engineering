@@ -7,6 +7,8 @@ tags: [Worked example, Economics, Collaboration]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+While someone tracks down the build, what can the testers still verify without it? Check whether the package is missing or simply won’t launch. Then find out which checks need the new version and which can use yesterday’s.
+
 Suppose a studio books twelve testers from a QA vendor for an eight-hour shift. Under this agreement, the studio pays for the whole shift whether the build arrives or not.
 
 At 9:00 the testers are ready. The package won’t launch. At 10:30 a replacement is installed and working.

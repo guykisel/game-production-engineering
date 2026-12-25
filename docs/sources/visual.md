@@ -7,7 +7,7 @@ tags: [Reference, Verification, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A screenshot comparison finds a difference. Is the image wrong, or did the test capture a different moment?
+A screenshot comparison finds a difference. Is the image wrong, or did the test capture a different moment? Compare the simulation step and the camera position before changing the pixel tolerance.
 
 ## Follow a tool from a game to the paper
 

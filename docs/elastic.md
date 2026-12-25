@@ -7,6 +7,8 @@ tags: [Worked example, Capacity, Workspaces]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Do you need a hundred machines to start, or a hundred jobs to finish before a deadline? Time the first workspace sync and check whether the new machines all pull through the same network link.
+
 A studio has 100 persistent workers and can start 100 more in the cloud. Suppose each new worker needs a complete 300 GB workspace. That’s **30 TB of workspace contents** to make available, using decimal units.
 
 It needn’t mean 30 TB across the office connection. A prepared image or shared cache might already supply most of it. A newly changed toolchain might be absent from both.

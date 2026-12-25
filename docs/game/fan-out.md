@@ -8,6 +8,8 @@ defines: [fan-out, fan-in]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are we estimating how long the job will take or how much of the farm it will occupy? A hundred simultaneous compiles look expensive in CPU-hours. One serial link at the end can still decide when you get the result.
+
 The CI dashboard says one job is running. The worker pool says a hundred cores are busy. Both can be right.
 
 If you’ve operated a service where one request calls many backends, you’ve seen **fan-out**. When the caller needs every response, it waits for the last one. That’s the **fan-in**. A native build can do this inside a single CI job.

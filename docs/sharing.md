@@ -7,6 +7,8 @@ tags: [Worked example, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Do the teams need to agree on what a valid package contains, or do they also need to run the same tool? Check which rules differ by title and whether one team would have to wait for another team’s release to change them.
+
 Imagine each team in a [multi-title studio](terms/studio.md) needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
 
 | Teams | Separate tools | Shared tool |

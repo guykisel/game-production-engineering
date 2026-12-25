@@ -7,7 +7,9 @@ tags: [Explainer, Supply chain, Delivery, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A clean worker syncs the game, compiler, SDK and plugins from internal storage. It builds a package without contacting the public internet. Can the studio produce a **signed release** during an outage?
+What happens on the first request for a package the mirror doesn’t have? And if every dependency is available, can the studio still sign the result?
+
+A clean worker syncs the game, compiler, SDK and plugins from internal storage. It builds a package without contacting the public internet. The next step is signing.
 
 What does the signing service need? If the answer is “another team runs it,” you’ve found the next person to ask, not the end of the dependency list.
 

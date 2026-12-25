@@ -7,7 +7,7 @@ tags: [Explainer, Verification, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“Put these two players on that server” can mean three different tests. The shortcut that makes one possible can invalidate another.
+Do we want to know whether the matchmaker would pair these players, or what happens once they’re together? Forcing a session can bypass both the skill rule and the search for a server with room.
 
 ## Should these players match?
 

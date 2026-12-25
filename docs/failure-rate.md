@@ -7,6 +7,8 @@ tags: [Worked example, Measurement, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are people introducing more defects, or are we finally catching the ones we used to ship? Compare the checks that ran and the defects that got past them. A new preflight can also keep faulty changes out of CI altogether.
+
 Take the same 1,000 proposed changes through three hypothetical workflows. Each starts with 100 faulty changes. Every change reaches CI once, after any local correction. Assume checks never flag good changes.
 
 | Outcome | Original | Stronger CI | Stronger CI plus local checks |

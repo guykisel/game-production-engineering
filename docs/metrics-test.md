@@ -7,7 +7,7 @@ tags: [Worked example, Measurement, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Before adopting a key performance indicator (KPI), try to improve it on paper while making the customer’s day worse. Then ask which observation would reveal the difference.
+Before adopting a key performance indicator (KPI), try to improve it on paper while making the customer’s day worse. Then ask which observation would reveal the difference. Could the number improve by dropping slow requests or skipping a check that catches real defects?
 
 | Indicator improves | One possible explanation | Check alongside it |
 | --- | --- | --- |

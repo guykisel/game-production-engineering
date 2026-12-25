@@ -11,6 +11,7 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 | --- | --- |
 | The console still shows yesterday’s art | [Compare the launched package and mounted content](game/stale-content.md) before clearing a cache. |
 | A playtest is about to start on a fallback build | [Can this version answer today’s question?](playtest.md#before-the-session) |
+| The C++ build looks slow | [Would a faster compile get anyone an answer sooner?](game/profiling-builds.md) Compare step timings and overlap. |
 | A job is waiting while machines sit idle | [Which workers can actually run it?](game/build-farms.md) |
 | A cache hit takes longer than rebuilding | [Compare transfer and unpacking time with local work](slow-hit.md). |
 | A test passes on retry | [What changed between attempts?](flaky.md) Keep the first failure. |

@@ -7,6 +7,8 @@ tags: [Worked example, Playtesting, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+If you had every log line from every job, could you tell which package the player launched? A batch can contain several edits. A retry can produce a second package from exactly the same edits.
+
 Two edits go into one build. The build produces two packages. One package fails a check and gets rebuilt. A device launches one of the three outputs.
 
 A [build number](terms/build.md) alone can’t tell you what the group played. Keep enough information to follow the chain backwards:

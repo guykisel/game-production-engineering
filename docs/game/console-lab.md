@@ -7,6 +7,8 @@ tags: [Explainer, Verification, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Which part of the test actually needs a kit? Reserving one for the whole job might leave it idle while the game builds. Before adding another kit, check for time lost installing packages and reservations left behind by cancelled jobs.
+
 Suppose a release test has to run on a particular console kit. You can start a hundred more cloud workers and still be one console short.
 
 There are three different jobs here:

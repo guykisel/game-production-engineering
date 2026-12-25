@@ -8,6 +8,8 @@ defines: [worker image, worker images]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Is the goal to have a new compiler installed, or to get a working game build out of the new image? Check the host OS requirement and try compiling a shader. A version check can pass even when a required component is missing.
+
 “Install the new compiler” sounds like a change to one program. What if the new compiler won’t run on the operating system in your worker image?
 
 Take a historical example from [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements). Xcode 16.3 supported macOS Sequoia 15.2. Xcode 16.4 required at least 15.3. Even that small change in the tool version could put a working machine outside the supported range.

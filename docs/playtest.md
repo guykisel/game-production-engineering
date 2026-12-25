@@ -7,6 +7,8 @@ tags: [Worked example, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Did everyone get to play, or did they get to try the change you wanted feedback on? Check both the installed version and whether the starting checkpoint skips the part you changed.
+
 Imagine a playtest starts on time. Everyone gets through the bridge encounter. Nobody mentions the new warning cue.
 
 Before shortening the cue, check the installed version. If the group played yesterday’s build, you’ve learned something about yesterday’s encounter. You still don’t know whether the change helped.

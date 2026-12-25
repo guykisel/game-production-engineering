@@ -7,6 +7,8 @@ tags: [Worked example, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+If you could make compilation instantaneous, how much earlier could packaging start? Check what else packaging waits for and whether that work competes with compilation for the same disk.
+
 Suppose preparation takes four minutes. Code then compiles in eight while content cooks in fifteen. Packaging needs both and takes another five.
 
 Halve compile time and the package still finishes at minute 24. The compile already finished seven minutes before the cook. You’ve freed four minutes of worker time, which might help a different build.
@@ -23,6 +25,7 @@ There’s one assumption worth checking: does the compile compete with the cook 
 
 ## Related questions
 
+- [Should we spend a week speeding up C++ builds?](game/profiling-builds.md)
 - [Would another build worker save this playtest?](workers.md)
 - [When is it safe to reuse an artifact?](cache.md)
 - [Can a faster build leave throughput unchanged?](flow.md)

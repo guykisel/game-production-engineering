@@ -7,7 +7,7 @@ tags: [Reference, Verification, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-The test calls `SignInAnonymouslyAsync()` on every run. Does it get a new player every time?
+The test calls `SignInAnonymouslyAsync()` on every run. Does it get a new player every time? Check whether the device retained a sign-in token and whether the backend loaded a profile created by the previous attempt.
 
 ## Read the return path
 

@@ -7,6 +7,8 @@ tags: [Worked example, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Would you spend the next week on the same problem if you hadn’t already spent a week on it? Check what now finishes last and whether freeing a worker earlier would shorten anyone else’s queue.
+
 The first week of optimization removed a redundant cook. The next proposal saves a few seconds on a compile that already finishes before the cook. The first week’s payoff tells you very little about the second.
 
 Compare the next week with the best other use of that week. Suppose the compile improvement only pays for itself if it also frees enough capacity to shorten other builds’ queues. That’s a specific claim you can check.
@@ -21,6 +23,7 @@ The two curves below represent different estimates of that benefit. Neither is a
 
 ## Related questions
 
+- [Is C++ compilation worth optimizing?](game/profiling-builds.md)
 - [What would make another week of engineering worthwhile?](value.md)
 - [When should teams share the machinery?](sharing.md)
 - [Which work actually controls the finish time?](path.md)

@@ -7,7 +7,7 @@ tags: [Reference, Workspaces, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-The image build passed, but a fresh worker couldn’t run the project. What did the image pipeline actually test?
+The image build passed, but a fresh worker couldn’t run the project. Did qualification build a representative target or only check the compiler version? Did the job actually use the image you just qualified?
 
 ## A public image build
 

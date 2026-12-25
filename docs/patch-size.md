@@ -7,6 +7,8 @@ tags: [Worked example, Delivery, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Where did you measure that megabyte: in the source file, in the package or on the player’s connection? Check how much data shares the changed bundle and which prior version the updater is patching.
+
 Imagine changing one megabyte of texture data. The updater replaces the entire 200 MB bundle containing it. A different layout would require a 5 MB download for the same edit.
 
 | Updating devices | Whole bundle | Smaller transfer |

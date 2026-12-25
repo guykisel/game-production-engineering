@@ -7,6 +7,8 @@ tags: [Explainer, Systems, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Can the game start without a connection? Now ask two different questions: can a submission trigger a build, and can QA download it if the identity service is down?
+
 A level designer submits a change. An hour later, QA is still playing yesterday’s version. The build dashboard shows no failures. In fact, it shows no new build.
 
 Before looking at the compiler, check whether anyone asked it to run.

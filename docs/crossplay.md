@@ -7,6 +7,8 @@ tags: [Worked example, Delivery, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Is it enough for the party to connect, or do all the clients need to agree on what just happened? Check both the invitation and the first action that only the newer client understands.
+
 Suppose PC players can install B today. Another platform still offers only A. Both clients can join the same server, but B adds a new action that A can’t represent.
 
 | Players in the session | Safe choice under these assumptions |

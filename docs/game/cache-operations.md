@@ -8,7 +8,7 @@ defines: [DDC, Derived Data Cache]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-[Which one?](../terms/caches.md)
+Are we repeating expensive conversions, or waiting for results that already exist? Check whether the client queried the shared store and how long the transfer took. If the wait is in the transfer, a closer copy might help more than [another kind of cache](../terms/caches.md).
 
 Opening a level might involve a [Perforce proxy](perforce.md) serving source files, a [build cache](../concepts/cache.md) supplying compiler outputs and Unreal’s **Derived Data Cache (DDC)** supplying processed textures. Getting a hit in the first says nothing about the other two.
 

@@ -7,6 +7,8 @@ tags: [Worked example, Verification, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+If you sent the same alert five minutes earlier, would the recipient know what to do with it? A log can name the missing file but omit the target that excluded it. It can also suggest restoring a file that was supposed to have a replacement.
+
 Compare two messages for the same hypothetical failure:
 
 > Packaging failed. See log.

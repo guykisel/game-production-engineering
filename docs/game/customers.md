@@ -7,6 +7,8 @@ tags: [Explainer, Collaboration, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Who’s missing from the list if you count only people who press the Build button? A designer may trigger a cook without ever opening CI. A tester can spend the morning waiting for it without submitting anything.
+
 A designer changes the warning before a bridge collapses. Several people need an answer about that same change.
 
 | Person | Decision | Useful evidence |

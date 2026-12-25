@@ -7,6 +7,8 @@ tags: [Worked example, Delivery, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are you trying to limit the harm if something goes wrong, or find out whether the change helped? Look at who got the update first and whether people in the two groups can affect each other in a match.
+
 A staged rollout limits exposure. An A/B test compares treatments to learn their effects. A blue-green deployment switches traffic between environments. Each can change what runs, but they answer different questions.
 
 [Apple’s phased release](https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/) staggers eligible automatic updates while allowing manual downloads. [Google Play](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en) says halting a staged rollout leaves existing recipients on the new version. Stopping distribution won’t reconstruct yesterday’s population.

@@ -7,6 +7,8 @@ tags: [Worked example, Workspaces]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Does “set up” mean the editor opens, or that the new team member can tell whether their work made it into the game? A prebuilt editor can hide a missing SDK. An empty project can open without the content permissions needed to load a real level.
+
 Ask someone new to change the color of a sign, build the level and show the change in a running copy. Give them a safe place to do it.
 
 A 40-minute download looks like an obvious target. But suppose it runs unattended while three separate five-minute setup tasks each require help from someone in a different time zone. Which step determines when the sign changes?

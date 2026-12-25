@@ -7,6 +7,8 @@ tags: [Worked example, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+How often would the new diagnostic have to help someone to pay for itself? Check how many failures it explains and how many of those would otherwise have needed a person to investigate.
+
 Suppose a better diagnostic costs twelve engineer-hours to build and maintain this quarter. Each time it helps, somebody spends fifteen fewer minutes investigating.
 
 **It takes 48 useful diagnoses to break even** on equally valued hours. At 24 you’re six hours behind. At 72 you’re six hours ahead.

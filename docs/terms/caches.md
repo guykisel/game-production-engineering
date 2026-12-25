@@ -8,7 +8,7 @@ defines: [cache, caches, compiler cache, build cache, dependency cache]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“We cleared the cache” isn’t enough information to reproduce a build problem. Start with what was reused and which work that avoided.
+“We cleared the cache” isn’t enough information to reproduce a build problem. What was reused, and which work did that avoid? A proxy hit can save a download without saving a compile. A restored CI archive can contain results for a different target.
 
 A **cache** can mean the place storing results, the mechanism deciding whether to reuse one, or the copy itself. “The cache is down” might mean the service is unreachable. “The cache is wrong” might mean the lookup chose a perfectly good result for the wrong inputs.
 

@@ -7,6 +7,8 @@ tags: [Explainer, Verification, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Do you need a corrected test on the next build, or new evidence about the one you already shipped? Check where the assertions live and whether the existing client exposes the state the new assertion needs. Moving the script outside the game only solves the first problem.
+
 A late-join test checks the door on the server. It should check the door on the joining client. Can you fix that mistake and rerun the test against **the exact package that failed yesterday**?
 
 It depends on where the test lives.

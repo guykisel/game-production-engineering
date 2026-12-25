@@ -7,6 +7,8 @@ tags: [Worked example, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Did the same kinds of jobs get faster, or did we run more of the quick ones? Break the average down by build type and check whether failed or cancelled runs disappeared from the sample.
+
 Suppose the dashboard says mean build time fell from 21 minutes to ten. The people running quick builds say theirs got slower. The people running full builds agree. All three observations can be right.
 
 Out of 100 builds, the number taking the quick path went from 20 to 80. Hold the original proportions fixed and the new times give **0.2 × 6 + 0.8 × 26 = 22 minutes**.

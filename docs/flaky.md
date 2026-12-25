@@ -7,7 +7,7 @@ tags: [Worked example, Verification, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A test passes on retry. You know it passed on the second attempt. You don’t yet know what changed.
+Did the game recover, or did the retry remove the conditions that exposed the bug? Check whether the retry ran alone and whether it inherited a save from the first attempt.
 
 Imagine a mission test that leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
 

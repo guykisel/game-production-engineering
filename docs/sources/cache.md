@@ -7,7 +7,7 @@ tags: [Reference, Builds, Operations, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-The CI cache restored successfully. Did that save a single compilation?
+The CI cache restored successfully. Did that save a single compilation? An archive can restore to a directory the compiler never reads. Even in the right place, the entries may have been built with different flags.
 
 ## Three caches in one game
 

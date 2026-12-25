@@ -7,7 +7,7 @@ tags: [Reference, Builds, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A texture didn’t change, but the importer did. Who knows the texture needs rebuilding? If the new output is identical, who knows it’s safe to stop?
+A texture didn’t change, but the importer did. A different target can also require different compression settings. Who knows the texture needs rebuilding? If the new output is identical, who knows it’s safe to stop?
 
 ## Separate two decisions
 

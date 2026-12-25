@@ -28,6 +28,7 @@ Start with a question. Follow it into a paper, a game team’s account, a disagr
 - [What would change the investment decision?](measurement.md)
 - [Did the agent solve the task, or pass the test?](agents.md)
 - [Who tests the tools, and who uses them?](tools.md)
+- [Evidence behind the maturity matrix](maturity.md)
 
 ## About the guide
 

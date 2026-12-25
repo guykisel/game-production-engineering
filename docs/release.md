@@ -7,6 +7,8 @@ tags: [Worked example, Delivery, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+What happens if the new version works perfectly but some players are still on the old one? Check whether older clients can read the new data and whether turning off the event also removes the data they can’t parse.
+
 A new event configuration loads on the current client. Yesterday’s client doesn’t recognize one of its fields. Both clients are still in use.
 
 A syntax check can pass. A test using only the newest client can pass too. For this release, the useful test is to load the proposed configuration on the oldest supported client and check the resulting behavior.

@@ -7,6 +7,8 @@ tags: [Worked example, Content, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+What are we trying to maximize: the number of hits or the time they save? Time the transfer and the unpack separately. A fast lookup can hide either cost.
+
 A texture takes four seconds to generate locally. A shared cache has the correct result. It’s 60 MB on the wire.
 
 Suppose lookup and unpacking together take half a second. Nothing overlaps. Both sites get a hit.

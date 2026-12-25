@@ -7,7 +7,7 @@ tags: [Reference, Capacity, Measurement, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A developer waited an hour. The average CPU chart never reached 80%. Before buying capacity, find the queue that person joined.
+A developer waited an hour. The average CPU chart never reached 80%. Was the work waiting for CPU time, a particular device or even a chance to enter the queue?
 
 ## Look at the resource, then the time window
 

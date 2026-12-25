@@ -7,6 +7,8 @@ tags: [Worked example, Capacity, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Is the build taking longer to run, or longer to start? Check when the lunch rush arrived and how many of the idle machines could build this target.
+
 At 2 p.m. someone checks in a change. The PC package is ready five minutes later. The iOS build takes ten minutes. So why is it **3:10 p.m.** before both are ready?
 
 ![A 2 p.m. check-in finishes on PC at 2:05. The iOS job waits for a Mac until 3, then runs for ten minutes.](figures/after-lunch.svg)

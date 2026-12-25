@@ -7,6 +7,8 @@ tags: [Worked example, Verification, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Did any individual test get less reliable, or are there more chances for one to go wrong? Compare the number of checks per run and look for shared failures, such as several tests losing the same backend.
+
 Imagine every test has a 0.1% chance of failing spuriously on a good candidate. Each result is independent and one failure turns the whole run red.
 
 The probability of a clean run is 0.999 multiplied by itself once per test. The chance of at least one false alarm is **1 − 0.999ⁿ** for *n* tests.

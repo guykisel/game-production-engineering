@@ -72,6 +72,20 @@ Start with a question someone might actually ask. “The editor shows blue. Why 
 
 Prefer “Check the mounted content before clearing the cache” to “Follow best practices.” Give the reason, the observation that would change your mind and a safe next step. Link to the specific manual section or diagnostic tool and say what it can’t tell you. Keep a reference short when a recommendation would be forced. Use tables to compare like things, numbered steps for order and ordinary sentences for everything else.
 
+### Opening a question page
+
+Start with the [XY problem](docs/concepts/xy-problem.md) in mind. Challenge the premise of **every question page**, including our own proposed answer. What is the reader trying to accomplish? Which alternatives are especially easy to miss in this particular situation? Give a couple of concrete possibilities and the quickest observation that would distinguish them. If the title already challenges a premise, make the alternatives specific in the opening example.
+
+“How do I make this test less flaky?” A retry might have run alone instead of after a test that left a checkpoint. Or the first attempt might have created the account the second attempt needed. Inspect test order and initial account state before adding retries.
+
+Use the reader’s vocabulary. Don’t paste a standard disclaimer onto every page, imply that the reader is confused or claim these are the most frequent causes without evidence. If the reader has already ruled out the alternatives, make the direct answer easy to find. In review, flag a missing alternative as a question rather than rewriting human prose.
+
+### Before recommending an optimization tool
+
+Answer the technical question, but also ask what would improve if the suggested fix worked. Start with evidence the reader may already have: a CI timeline, log timestamps or a trace. What would rule this out as the best place to spend time? What small measurement would settle the uncertainty?
+
+Distinguish a delay on the critical path, a capacity constraint and a good return on effort. They can point to three different places. Consider frequency, likely savings, confidence, implementation and upkeep against the best alternative. Don’t make a full instrumentation rollout a prerequisite for a cheap experiment. [C++ build profiling](docs/game/profiling-builds.md) is an example.
+
 ### Pages and diagrams
 
 Use the site’s system fonts, native [light, dark and automatic palettes](https://zensical.org/docs/setup/colors/) and heading hierarchy. Use one page title. Make link text meaningful outside the sentence. Reserve the generated draft warning for review status. Don’t hide essential instructions in hover text, color or a collapsed panel.

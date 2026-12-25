@@ -7,6 +7,8 @@ tags: [Worked example, Collaboration, Delivery, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+What did the successful merge actually check? Did anyone compare what the old and new exporters mean by one unit? Look for a conversion that moved upstream and a local adjustment that survived the merge.
+
 A tools team ships an animation exporter **as source**. Each game team merges updates with its own customizations, builds the result and distributes it to artists.
 
 One project needs distances in meters. Its local writer divides the exporter’s centimeter values by 100. A two-meter movement comes out correctly.

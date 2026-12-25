@@ -7,7 +7,9 @@ tags: [Worked example, Builds, Content]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Suppose an icon looks right in the editor and wrong on one device. Rebuilding everything might fix it. It might also erase the evidence.
+Are we trying to get *a* playable build, or prove that a particular change made it all the way to a player? Check both ends: did the cook select the right asset, and did the device load the new package?
+
+An icon looks right in the editor and wrong on one device. Rebuilding everything might fix it. It might also erase the evidence.
 
 Start at the device and work backwards:
 

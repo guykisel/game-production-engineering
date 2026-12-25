@@ -7,7 +7,7 @@ tags: [Reference, Verification, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A developer adds a test for clicking a button. Should it call the button’s handler, simulate input, inspect a rendered frame or do all three?
+Would a test still pass if the button were hidden behind another panel or the controller binding were missing? Should it call the button’s handler, simulate input, inspect a rendered frame or do all three?
 
 ## Follow one studio over time
 

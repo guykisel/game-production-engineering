@@ -7,6 +7,8 @@ tags: [Explainer, Builds, Operations, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Can the person editing a pipeline try a change without making the rest of the studio try it too? Check where the server reads its pipeline definition and what would run the rollback if that server stopped.
+
 A programmer changes a line of gameplay code and runs a test before submitting. A build engineer changes a line in the pipeline that runs that test. The build server only reads the pipeline definition from the shared branch.
 
 Which programmer has the shorter feedback loop? Which one can stop everyone else from working?

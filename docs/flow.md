@@ -7,6 +7,8 @@ tags: [Worked example, Capacity, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Would you call the change a failure if everyone got an answer sooner but nobody submitted more work? Look at how many changes arrive and how many are still in flight. Neither shows up in a graph of completions alone.
+
 A farm finishes four changes an hour. Each change spends an hour and a half in the system on average. In steady state that puts six changes in flight on average.
 
 Now suppose a faster compile cuts the average time to one hour, but the team still submits four changes an hour and all four pass. Throughput stays flat. Average work in flight falls to four.

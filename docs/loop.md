@@ -7,6 +7,8 @@ tags: [Worked example, Playtesting, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+When the check finishes, can the person waiting for it get back to work? Find when they saw the alert and when they could identify the failed target. Faster execution won’t fix either gap.
+
 Suppose a check fails at 10:04. The person who can fix it sees the alert at 10:21. They learn which target failed at 10:33.
 
 That’s 29 minutes **after** the check finished. Seventeen went into getting the result to the right person and twelve into working out what it meant.

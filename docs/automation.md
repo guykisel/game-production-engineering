@@ -7,7 +7,9 @@ tags: [Worked example, Verification, AI]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-An agent keeps pointing out that shipping menus reference assets in a development-only folder. Before adding another paragraph to its instructions, see whether the engine already exposes a check for that rule.
+Is the agent catching a real defect every time, or has it learned to complain about a pattern that’s sometimes fine? What would make a shipping menu work even though it references a development-only icon?
+
+Before adding another paragraph to the agent’s instructions, see whether the engine already exposes a check for references to excluded assets.
 
 If you write one, give it a counterexample: a menu that legitimately replaces the asset on the shipping target. Keep the example with the test so a later simplification doesn’t quietly outlaw the exception.
 

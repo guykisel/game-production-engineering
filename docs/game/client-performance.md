@@ -7,6 +7,8 @@ tags: [Explainer, Verification, Measurement]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are you looking for a slowdown between revisions or trying to predict the frame rate on a player’s machine? A driver change can look like a game regression. A different CPU can also hide a bottleneck players hit before the GPU is busy.
+
 If the [worker doesn’t render frames](headless.md), it can’t answer a frame-rate question. Suppose we give it a GPU.
 
 A nightly test flies the camera through a crowded town. On a particular cloud instance, the same route used to take 12 ms per frame. Tonight it takes 16 ms. Is that worth investigating? Yes. Does it tell you whether the game holds 60 frames per second on a minimum-spec laptop? No.

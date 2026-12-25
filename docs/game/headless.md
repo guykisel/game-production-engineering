@@ -7,6 +7,8 @@ tags: [Explainer, Verification, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Are we checking that the game asked for a prompt, or that the player could see it? The wrong input binding can produce the wrong text. A layout problem can hide the right text. Those failures need different observations.
+
 Suppose the build worker has no GPU available to the job. The tutorial says “Press E” and the test reports that the prompt was displayed. What did it actually observe?
 
 | Observation | What it establishes |

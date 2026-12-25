@@ -7,6 +7,8 @@ tags: [Worked example, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Was someone working on the fix for a day, or waiting for the next chance to hand it over? Compare when the report arrived with the publisher’s working hours. Then check whether the report included enough information to reproduce the problem without another round trip.
+
 A partner tests a new editor plugin at 16:05 UTC. The team that can publish a replacement works 08:00–16:00 UTC. The partner works 16:00–00:00 UTC.
 
 Tomorrow at 08:00 the maintainer reads “editor won’t open.” Which editor revision? Which plugin binary? The partner comes back at 16:00, just as the maintainer finishes. One missing fact has cost another handoff.

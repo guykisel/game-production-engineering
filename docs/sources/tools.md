@@ -7,7 +7,7 @@ tags: [Reference, Collaboration, Operations, Systems]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-When someone asks for a faster tool, is the expensive part the computation, the number of handoffs or getting a change into the tool itself?
+When someone asks for a faster tool, is the expensive part the computation, the number of handoffs or getting a change into the tool itself? Follow one edit from the tool that produced it to the person who can try it.
 
 ## Start with the user
 

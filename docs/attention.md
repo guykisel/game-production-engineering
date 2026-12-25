@@ -9,7 +9,7 @@ tags: [Worked example, Measurement, Economics]
 
 Would you rather have a 20-minute install you can walk away from, or a 12-minute install with three prompts at unpredictable times?
 
-If the session starts in fifteen minutes, you probably want the prompts. If you’re setting up six devices while preparing the test plan, you might prefer the slower install.
+Two things can reverse the answer: a hard deadline and what else you can get done while you wait. If the session starts in fifteen minutes, you probably want the prompts. If you’re setting up six devices while preparing the test plan, you might prefer the slower install.
 
 For a useful estimate, separate elapsed time from hands-on time. Then ask what the person could actually do in the gaps. Eight fewer minutes on a stopwatch needn’t give anyone eight minutes back.
 

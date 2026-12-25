@@ -7,7 +7,7 @@ tags: [Reference, Supply chain, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A release branch contains every library the game links against. Who supplied the program that generated its source files?
+Are you trying to reproduce the list of libraries or the entire build? Check the tool that resolves the packages and the generator that runs before compilation. Neither has to appear in the game’s link inputs.
 
 ## Separate the host from the target
 

@@ -7,7 +7,7 @@ tags: [Worked example, Economics, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-The cloud bill drops by $200,000 a year. How much extra friction would offset that saving?
+The cloud bill drops by $200,000 a year. How much extra friction would offset that saving? Did the work disappear, move to developers’ machines or turn into more time waiting for a shared worker?
 
 Suppose the cut really avoids $200,000 after commitments and replacement costs. Assume 500 affected people, 220 working days each and an illustrative value of $100 per hour of productive work displaced.
 

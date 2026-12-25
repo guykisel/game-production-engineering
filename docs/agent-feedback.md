@@ -7,7 +7,7 @@ tags: [Worked example, Verification, AI]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“Run the tests” leaves a lot unspecified. Suppose an agent changes the warning icon on a bridge. Which question did its check answer?
+An agent changes the warning icon on a bridge and reports that the tests passed. Would they notice if the icon were missing from the package? What if it loaded correctly but nobody saw it?
 
 - A reference check: does the saved scene point to an existing asset?
 - A target run: did the packaged game load the intended icon?

@@ -7,6 +7,8 @@ tags: [Worked example, Content, Verification]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Does the target need this particular file, or does the player need a working way to resume the game? Look for a platform-specific substitute or an icon generated later in the build before reporting a missing file.
+
 Assume the pause menu must always have a resume icon. The target excludes the original asset. Here are three tests for a proposed rule:
 
 | Replacement information | Expected result |

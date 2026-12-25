@@ -3,6 +3,7 @@
 Read [purpose and scope](docs/scope.md), [editorial guidance](GRAPH.md) and the relevant [local terms](docs/terms/index.md) first. Check existing pages and their source comments before starting a new one.
 
 - Aim for a shared baseline across disciplines. Don’t claim novelty, consensus or prevalence from a few sources. For conflicting terms, cite real usages, explain what changes and label the guide’s own convention. Keep advocacy in clearly marked viewpoints.
+- [Open each question page](EDITING.md#opening-a-question-page) by testing the premise. Identify the underlying goal, a couple of concrete things easily missed in this case and how to tell them apart. Still answer the question. For human copy, suggest rather than silently insert.
 - For a new topic, identify what a reader still needs after consulting the external sources. Prefer a link or a short reference over another general tutorial. State the game-specific contribution before expanding it.
 - Start from the facts or work backwards from a decision to its missing prerequisites. Keep each page independently useful. Link in both directions where useful and update its index and navigation. Keep type, topic, project context and review status separate.
 - Preserve new editorial decisions in the relevant repository guide when the author confirms them. Replace obsolete guidance rather than appending conflicting rules. Keep private discussions out of the repository.
