@@ -2,7 +2,7 @@
 
 [Open an issue](https://github.com/guykisel/game-production-engineering/issues/new) for feedback, missing topics or public references. A page link and a sentence are enough. Issues and attachments are public. Don’t include anything confidential.
 
-Feedback is welcome now. The editing notes below are for maintainers and future contributors. There is no general reuse license yet. See [rights and credits](RIGHTS.md) before supplying anyone else’s material.
+Feedback is welcome now. The editing notes below are for maintainers and future contributors. By submitting a contribution for inclusion, you agree to license your original guide text and illustrations under CC BY 4.0 and your original tooling under MIT. Only submit material you have the right to contribute under the [applicable license](LICENSE.md). See [rights and credits](RIGHTS.md) before supplying anyone else’s material.
 
 ## Fix a word
 

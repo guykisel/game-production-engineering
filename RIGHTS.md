@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-This is an editorial checklist, not legal advice or a license grant. The guide has **no general reuse license yet**. [Public on GitHub](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) doesn’t mean public domain. A future license can cover only rights the contributors can grant. A cited work keeps its own terms.
+This is an editorial checklist, not legal advice. [Our licenses](LICENSE.md) are CC BY 4.0 for the original guide and illustrations and MIT for the original tooling. Neither gives us permission to copy someone else’s material.
 
 ## Do we need the original material?
 
@@ -43,8 +43,6 @@ Add one entry per item here with:
 
 **Current register:** no third-party reproductions recorded. The original SVGs in `docs/figures/` are guide illustrations. The blockquoted diagnostics in [the failure example](docs/diagnosis.md) and [the lint example](docs/build-will-catch-it.md) are synthetic messages, not published logs. This inventory isn’t a legal clearance of every sentence.
 
-## Choosing a license for this guide
+## What the licenses cover
 
-For reusable prose and original figures, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) would allow adaptation, translation and commercial use with attribution. BY-SA would require compatible terms on shared adaptations. Neither option should silently cover third-party material. For original tooling, consider a [software license such as MIT](https://choosealicense.com/licenses/mit/) separately.
-
-Before adopting terms, confirm contributor rights, exclusions and the intended terms for [future contributions](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license). A CC grant cannot simply be revoked for compliant recipients. Don’t assume every generated passage carries copyright: the [US Copyright Office report on AI and copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) distinguishes human expression and creative selection or arrangement from purely generated output.
+See the [license notice and example credit](LICENSE.md). A cited work keeps its own terms. The grant covers only rights contributors can license. Don’t assume every generated passage carries copyright: the [US Copyright Office report on AI and copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) distinguishes human expression and creative selection or arrangement from purely generated output.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Check the clean Zensical output against the Markdown tree, without a server."""
 
 import json
@@ -22,6 +23,10 @@ def check(root):
         page = site / slug / 'index.html'
         if not page.is_file() or not page.stat().st_size:
             raise ValueError(f'Missing or empty: {page}')
+        html = page.read_bytes()
+        if (b'href="https://creativecommons.org/licenses/by/4.0/"' not in html
+                or b'/blob/main/LICENSE.md"' not in html):
+            raise ValueError(f'Missing guide license or scope link: {page}')
     for path in site.rglob('*'):
         if path.suffix in {'.html', '.json'} and b'AUTHOR NOTES' in path.read_bytes():
             raise ValueError(f'Editorial notes exposed in {path}')

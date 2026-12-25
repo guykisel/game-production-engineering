@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read-only editorial suggestions. Run with the guide's preview environment."""
 
 import argparse

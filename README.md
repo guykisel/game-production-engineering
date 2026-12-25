@@ -6,6 +6,8 @@ Public work in progress. Generated drafts still need human review. This independ
 
 [Give feedback or suggest a topic](https://github.com/guykisel/game-production-engineering/issues/new) · [Editorial workflow](EDITING.md) · [Rights and credits](RIGHTS.md)
 
+Original guide and illustrations: [CC BY 4.0](LICENSE.md#guide-and-illustrations-cc-by-40). Tooling: [MIT](LICENSES/MIT.txt). [How to credit the guide and what’s excluded](LICENSE.md).
+
 ## What belongs here
 
 This is a field guide to **game DevOps and game production engineering** for practitioners and people in adjacent disciplines. The aim is a broadly useful shared reference. Connect knowledge scattered across manuals, articles, talks and individual experience. Explain conflicting terms and practices without inventing a consensus. See [purpose and scope](docs/scope.md).
@@ -64,8 +66,8 @@ The published site also includes unfinished pages. Comments are public in the re
 For the same full check as CI, activate the preview environment, run `npm ci --ignore-scripts` once and then `npm run check` from the repository root. Stop the preview first so both builds don’t write the same files. To run just the Python-side checks:
 
 ```sh
-rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md
-typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md
+rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
+typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
 rumdl check-assets docs
 python -m unittest discover -s tools
 zensical build --clean --strict

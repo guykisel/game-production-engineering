@@ -1,4 +1,5 @@
 [project]
+copyright = 'Original guide and illustrations © 2026 Guy Kisel and contributors · <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/guykisel/game-production-engineering/blob/main/LICENSE.md">Credits, exceptions and MIT tooling license</a>'
 site_name = "Game Production Engineering"
 site_url = "https://guykisel.github.io/game-production-engineering/"
 repo_url = "https://github.com/guykisel/game-production-engineering"
