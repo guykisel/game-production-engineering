@@ -19,7 +19,7 @@ For sizing a pool, use the [workload](../terms/workload.md) of the jobs it can r
 
 ## Foundations
 
-[Console labs](console-lab.md) · [Distributed farms](distributed.md) · [Perforce topology](perforce.md) · [What to measure](indicators.md)
+[Worker image updates](worker-images.md) · [Console labs](console-lab.md) · [Distributed farms](distributed.md) · [Perforce topology](perforce.md) · [What to measure](indicators.md)
 
 [Queueing and utilization](../concepts/queueing.md) · [Critical path](../concepts/critical-path.md) · [Build caches](../concepts/cache.md)
 

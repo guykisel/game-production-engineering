@@ -28,6 +28,6 @@ Before the next upgrade, walk through recovery with the person who would have to
 
 That exercise can reveal a missing step. It doesn’t prove restoration works. Rehearse on an isolated replacement when possible. Include a small job that actually reaches a worker and returns a usable result. A login screen isn’t enough.
 
-[The build system’s own lifecycle](game/build-system-sdlc.md) · [AWS: Ensuring rollback safety](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) · [Google SRE: Canarying releases](https://sre.google/workbook/canarying-releases/)
+[Worker images](game/worker-images.md) · [The build system’s own lifecycle](game/build-system-sdlc.md) · [AWS: Ensuring rollback safety](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) · [Google SRE: Canarying releases](https://sre.google/workbook/canarying-releases/)
 
 <!-- AUTHOR NOTES: Synthetic circular dependency. No claim that an independent deployment path is sufficient for recovery of mutable state. -->

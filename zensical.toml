@@ -53,6 +53,7 @@ nav = [
       "game/customers.md",
       "game/operations.md",
       "game/build-system-sdlc.md",
+      "game/worker-images.md",
       "game/tool-releases.md",
       "game/cache-operations.md",
       "game/indicators.md",

@@ -45,6 +45,7 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 - [We released the tool. Who has it?](game/tool-releases.md)
 - [When a game team merges a tool update with its own changes](tool-merge.md)
+- [What does it take to update a build worker?](game/worker-images.md)
 - [Who builds the build system?](game/build-system-sdlc.md)
 - [The rollback job needs the build server that just broke](rollback.md)
 

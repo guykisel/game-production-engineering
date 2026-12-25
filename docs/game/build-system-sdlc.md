@@ -19,7 +19,7 @@ The build system has its own **software development lifecycle (SDLC)**. A studio
 | --- | --- | --- |
 | Select which targets to build | Feed a saved list of changes into the selection logic | Does the real trigger supply the same inputs? |
 | Change a packaging step | Run it against a small known artifact | Does the full package install on target? |
-| Update a worker image | Start a disposable worker and run a representative job | Can the fleet upgrade without exhausting capacity? |
+| [Update a worker image](worker-images.md) | Start a disposable worker and run a representative job | Can the fleet upgrade without exhausting capacity? |
 | Upgrade the build server | Rehearse startup with compatible configuration and test state | Can existing workers reconnect and queued jobs resume? |
 
 A test environment needn’t start as a second copy of the entire farm. [Jenkins](https://www.jenkins.io/doc/book/pipeline/development/) offers a Declarative Pipeline linter and a Replay feature that can try changes without a new commit. A replay can still run real steps. **Unsubmitted doesn’t mean isolated.**
