@@ -11,6 +11,8 @@ A successful operation can still deliver the wrong result, arrive too late or re
 
 Suppose a level designer selects **Preview on device**. The editor sends a request, a worker prepares the changed content and a device opens the level. The worker reports success before the device loads anything.
 
+[Logs, events and metrics](../terms/signals.md)
+
 ## Different questions about the same preview
 
 | Decision | Evidence to collect | What could mislead you? |
@@ -48,4 +50,4 @@ Take a known preview through the actual reporting path in an approved test envir
 
 Inspect both the outgoing record and the delivered data. A collector can rename a field, omit it or add labels that change [metric cost](telemetry-cardinality.md). Try to answer the original question from the stored data without consulting the person who added the instrumentation.
 
-[Build farm measures](indicators.md) · [Profiling builds](profiling-builds.md) · [Failure events](failure-events.md) · [Tool adoption research](../sources/tools.md) · [Google SRE on monitoring](https://sre.google/sre-book/monitoring-distributed-systems/)
+[A three-second import and a slow preview](../practice/tool-fit.md) · [Build farm measures](indicators.md) · [Profiling builds](profiling-builds.md) · [Failure events](failure-events.md) · [Tool adoption research](../sources/tools.md) · [Google SRE on monitoring](https://sre.google/sre-book/monitoring-distributed-systems/)

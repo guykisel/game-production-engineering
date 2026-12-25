@@ -7,7 +7,9 @@ defines: [download size, installed size, patch size, patch download, peak additi
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/downloads.md)</span>
 
-Download size measures transferred data. Installation can require more free space than the final installed size.
+Download size measures [transferred data](io.md). Installation can require more free space than the final installed size.
+
+[Archive size, compression and file checks](archives.md)
 
 | Measurement | Boundary |
 | --- | --- |

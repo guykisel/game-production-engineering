@@ -8,6 +8,9 @@ The questions below link to individual examples and diagnostic procedures. These
 
 | What you see | First check |
 | --- | --- |
+| My change is missing from the game | [Check whether the running version contains it.](working/builds.md#is-my-change-in-the-build) |
+| A failed check points to my scene | [Did the check actually examine the scene?](working/blocked.md) |
+| Players still report a fixed problem | [Compare availability and earlier player actions.](working/release-notes.md#when-reports-continue-after-release) |
 | The console still shows yesterday’s art | [Compare the launched package and mounted content](game/stale-content.md) before clearing a cache. |
 | A playtest is about to start on a fallback build | [Can this version answer today’s question?](playtest.md#before-the-session) |
 | The C++ build looks slow | [Would a faster compile get anyone an answer sooner?](game/profiling-builds.md) Compare step timings and overlap. |
@@ -95,6 +98,11 @@ The questions below link to individual examples and diagnostic procedures. These
 
 ## Reaching the player
 
+- [Enough test kits, but a missed deadline](game/release-capacity.md)
+- [When to leave a worker idle](game/farm-scheduling.md)
+- [The returning player test starts a new game](game/verification-maintenance.md)
+- [Choosing tests for a changed icon](game/test-selection.md)
+- [A fix that might miss the release train](game/release-trains.md)
 - [Can friends still play together on patch day?](crossplay.md)
 - [Is a staged rollout an A/B test?](rollout.md)
 - [How big is a one-megabyte change?](patch-size.md)
@@ -102,6 +110,7 @@ The questions below link to individual examples and diagnostic procedures. These
 ## Production systems and responsibilities
 
 - [The game studio as a factory](factory.md)
+- [An import takes three seconds. Why does the preview take minutes?](practice/tool-fit.md)
 - [Handoffs between production systems](arrows.md)
 - [The development pipeline as an internal service](service-behind.md)
 

@@ -1,8 +1,17 @@
-# Source trails
+# Research library
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/index.md)</span>
 
-These pages group source material by subject. Each entry explains what a source establishes, its limitations and where it applies in the guide.
+Find studio presentations, engineering articles, research papers and technical documentation by subject. The notes distinguish reported results from recommendations and flag sources that still need review.
+
+[Compare game studios](studios.md) · [Explore live game production](live-games.md) · [Find staffing and investment data](investment.md) · [Assess the evidence](#how-to-read-the-evidence)
+
+[Building and shipping](#building-and-shipping) · [Testing games](#testing-games) · [Running the service](#running-the-service) · [Roles and responsibilities](#the-discipline-and-the-job)
+
+## Conference talks and recordings
+
+- [Unreal Fest: Epic, SEGA, Riot, Rare, Embark and smaller teams](unreal-fest.md)
+- [GDC, PIPELINE and AWS re:Invent: release planning, tools, testing and deployment](live-games.md#gdc-and-other-conference-recordings)
 
 ## Introductions to share
 
@@ -22,6 +31,9 @@ Choose one example that starts with a decision the reader recognizes. These are 
 - [Issue selling, employee voice and management response](people.md#how-concerns-reach-leadership)
 - [Ironies of automation and human oversight](agents.md#when-people-have-to-take-over)
 - [Build, CI, DevOps, tools and release jobs across companies](jobs.md)
+- [Live game production: overlapping releases, test coverage and service incidents](live-games.md)
+- [Game studio comparisons: team size, game design, shared tools and live updates](studios.md)
+- [How much to invest in tools, build engineering and developer infrastructure](investment.md)
 - [Read public job descriptions alongside operational guidance](discipline.md)
 - [Teaching managers about operational work: cases, simulations and training research](discipline.md#teaching-managers-about-operational-work)
 - [Essays on engineering judgment](judgment.md)
@@ -72,6 +84,6 @@ Start with the question that’s hard to answer at the planning meeting:
 - **Conference references** with page numbers refer to the linked slide PDF, counting the cover as page one. An **abstract** is a lead, not a review of the recording. Some decks are large.
 - **Reports and discussions** can reveal a failure mode or counterexample. They don’t establish how often it happens. Several posts from one project are one project’s history.
 
-[Reference catalog](../concepts/index.md) · [Worked examples](../cases.md) · [Field guide](../index.md)
+[Reference catalog](../concepts/index.md) · [Worked examples](../cases.md) · [Home](../index.md)
 
 <!-- AUTHOR NOTES: Recheck historical examples before presenting them as current practice. -->

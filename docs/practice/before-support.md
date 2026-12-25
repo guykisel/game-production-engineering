@@ -58,4 +58,4 @@ If the device can report the mounted override, show it beside the expected versi
 
 After the change, sample the same kind of work again. Did more people see the right bridge on the first try? Did fewer spend an hour troubleshooting or skip the preview? Earlier requests for help could increase ticket counts while reducing the delay.
 
-[Reporting a problem](talk.md) · [Checking stale content](../game/stale-content.md) · [What ticket clocks measure](../sources/tools.md#ticket-clocks)
+[How to check whether a tool fits the work](tool-fit.md) · [Reporting a problem](talk.md) · [Checking stale content](../game/stale-content.md) · [What ticket clocks measure](../sources/tools.md#ticket-clocks)

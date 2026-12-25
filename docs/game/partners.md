@@ -16,6 +16,8 @@ Three questions often get bundled together:
 
 Include generated packages and reports in the access review. At handoff, can the partner complete an authorized task without waiting for an unrelated team to copy files each time? At project end, who closes out access?
 
+[Planning translation, recording and review](../working/planning.md)
+
 [Delayed builds and QA schedules](../qa-shift.md) · [Studio roles](../terms/studio.md) · [Distributed work](distributed.md) · [Content selection](selection.md)
 
 <!-- AUTHOR NOTES: Distinguish authorized access from selection and performance. No real project topology or private policy details. -->

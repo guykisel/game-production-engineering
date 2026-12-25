@@ -20,7 +20,9 @@ These are questions, not always a sequence. A server-side change might activate 
 
 Language, territory, publisher, rating and geographic availability aren’t interchangeable. A translated string may use the same package everywhere. A region-specific partner integration may need its own build. Track the combinations that actually exist and who confirms each requirement.
 
-[Release states](../terms/release.md) · [Data-only updates](../terms/updates.md) · [Crossplay](../crossplay.md) · [Rollout versus experiment](../rollout.md)
+[What to say in release notes and player support replies](../working/release-notes.md)
+
+[Release trains and overlapping updates](release-trains.md) · [Internal delivery and public patch cadence](internal-delivery.md#internal-delivery-and-public-patch-cadence) · [Release states](../terms/release.md) · [Data-only updates](../terms/updates.md) · [Crossplay](../crossplay.md) · [Rollout versus experiment](../rollout.md)
 
 **Source trail:** [Rebuilding and updating earlier releases](../sources/release.md)
 

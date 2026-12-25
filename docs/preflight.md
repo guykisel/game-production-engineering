@@ -12,6 +12,16 @@ For example, a menu requires an icon in a folder excluded from one target. Rejec
 
 Keep **known conflict**, **no conflict found** and **missing evidence** distinct. The last result can route the change to a stronger check without asking an artist to fix something that might be valid.
 
+## Run static analysis locally and early in CI
+
+Run fast, reliable [static analysis](concepts/static.md) checks locally for immediate feedback. Run the same checks again as an initial [CI](concepts/ci.md) stage on the exact revision or proposed merge being tested. Share the checker, tool version and rules so the author can reproduce a finding without waiting for another CI run.
+
+Suppose the menu passed locally. Another change removed the replacement icon before the two changes were combined. CI can catch the conflict in the proposed merge even if both authors ran the check. It also covers changes submitted without a local check.
+
+If the conflict makes the target unusable, [fail fast](principles/feedback.md#fail-fast-or-report-all-errors): report the affected menu and skip the expensive cook for that target. Keep collecting independent findings. Analysis that needs generated files or a full build belongs later, once those inputs exist.
+
+[Which checks should run first?](game/test-selection.md) · [SEGA’s preflight rollout and its limits](sources/unreal-fest.md#which-checks-should-run-before-submission)
+
 ## Background
 
 [Game content builds and cooks](game/content-builds.md) · [Integrating game changes](game/integration.md) · [Static analysis](concepts/static.md)

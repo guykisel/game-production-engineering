@@ -7,7 +7,7 @@ defines: [worker image, worker images]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/worker-images.md)</span>
 
-A successful image build confirms that the image was created. A representative job on a fresh worker tests whether the toolchain works for the project.
+A successful [image build](../terms/virtualization.md) confirms that the image was created. A representative job on a fresh worker tests whether the toolchain works for the project.
 
 A compiler version check can pass even when the image lacks a component needed to compile a shader. A new compiler may also require a different host operating system.
 

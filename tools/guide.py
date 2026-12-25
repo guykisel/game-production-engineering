@@ -270,6 +270,8 @@ def changed_since(revision):
 def checklist(corpus):
     incoming = backlinks(corpus)
     print('# Editorial review checklist\n')
+    print('Can someone affected by the problem find a useful next step without maintaining '
+          'the system? [Review both sides of the service](EDITING.md#review-without-rewriting).\n')
     for path, page in corpus.items():
         tags = ', '.join(page.meta.get('tags', [])) or 'untagged'
         status = 'marked draft' if page.draft else 'no draft marker'

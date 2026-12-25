@@ -8,6 +8,8 @@ tags: [Explainer, Workspaces, Delivery]
 
 Two jobs start five minutes apart. Both ask for “latest.” A submission lands between them. Now the game and the symbols you’re trying to debug it with might come from different revisions.
 
+[Which revision does a branch or changelist identify?](../terms/revisions.md)
+
 ## Resolve once, then distribute the identity
 
 | Decision | Git | Perforce P4 |
@@ -18,6 +20,8 @@ Two jobs start five minutes apart. Both ask for “latest.” A submission lands
 | What can run concurrently? | Use separate working trees and output paths | Use separate client identities, workspace roots and output paths |
 
 For example, [`actions/checkout`](https://github.com/actions/checkout) fetches a single commit by default. That can compile perfectly and still leave a versioning step without the history it needs. In P4, [syncing as of a change](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_sync.html) means getting the project state at that point, not just the files touched by that change.
+
+For a P4 review build, compare the [shelved files](../terms/p4-shelves.md) with the base the job selected. A [stream import](../terms/p4-streams.md) can bring in tools from a different path at a limited revision. If a reused client reports no updates, [check the files on disk](../terms/p4-sync.md) before accepting the workspace as complete.
 
 ## Test reuse, not just setup
 

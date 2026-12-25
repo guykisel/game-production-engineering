@@ -13,6 +13,10 @@ Opening a level might involve a [Perforce proxy](perforce.md) serving source fil
 
 DDC can itself be a hierarchy. Unreal looks for the data in faster caches first. A shared hit can populate the local cache. If nothing has the result, the engine can generate it. An artist who opens the same level twice might see a fast second launch even if the shared cache never worked.
 
+When testing a new writer, check [which other projects can read its outputs](../principles/change.md#limit-the-damage) before allowing it to populate shared storage.
+
+Compare [the cost of serving a hit](../sources/investment.md#equipment-and-service-budgets) with the work it replaces.
+
 ## Follow one texture from producer to consumer
 
 | Question | What to check |

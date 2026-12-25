@@ -36,7 +36,7 @@ Whatever the delivery mechanism, can the person investigating a problem find:
 
 A versioned copy alongside a game can be exactly what a release branch needs. If copying it to ten projects is the painful part, automate preparing the per-project changes without taking away each team’s choice of when to adopt them.
 
-[Vendoring and pinning](../terms/toolchains.md) · [Toolchain distribution](toolchains.md) · [The build system’s lifecycle](build-system-sdlc.md) · [Rollback](../rollback.md)
+[Defaults and overrides](../principles/defaults.md) · [Vendoring and pinning](../terms/toolchains.md) · [Toolchain distribution](toolchains.md) · [The build system’s lifecycle](build-system-sdlc.md) · [Rollback](../rollback.md)
 
 **Source trail:** [Testing and adoption of development tools](../sources/tools.md)
 

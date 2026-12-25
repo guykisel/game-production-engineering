@@ -10,6 +10,10 @@ A playtest build is a particular version of the game prepared for a session. Its
 
 Suppose the question is whether players notice a revised warning cue. The change has to be in the selected revision, survive the content build and reach the devices. The session also needs a way to reach the encounter in time.
 
+[Choosing a build for a session](../working/builds.md) · [When to reschedule a playtest](../working/blocked.md#when-to-reschedule-a-playtest)
+
+[Pin the versions for the session](internal-delivery.md#one-change-several-destinations) if the test environment normally updates automatically.
+
 A small handoff note can make this easier to check:
 
 - **Change:** longer warning before the bridge collapses.
@@ -17,6 +21,8 @@ A small handoff note can make this easier to check:
 - **Starting point:** checkpoint before the bridge.
 
 Keep the expected behavior in the facilitator’s notes if telling players would bias the result.
+
+Generate the version line from the selected package and content records. On launch, [compare what actually ran](../trace.md) with that selection. The facilitator can then flag a mismatch before the group starts, without reading version strings off every device.
 
 For a networked session, record the [connectivity requirements](../terms/connectivity.md) of the mode under test.
 

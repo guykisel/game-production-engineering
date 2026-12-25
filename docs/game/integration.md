@@ -8,7 +8,7 @@ tags: [Explainer, Verification]
 
 A level change can break a game without changing a line of code. A designer might rename a spawn point that a mission script still expects to find.
 
-Different checks get different evidence:
+Different [levels of testing](../terms/tests.md) get different evidence:
 
 | Check | What a pass establishes in this example |
 | --- | --- |
@@ -22,6 +22,8 @@ A cheap check before submission can catch the rename. A later run on the integra
 
 [A tool update that merges cleanly and breaks an animation](../tool-merge.md)
 
+[When the animation and the hit disagree](../coordination.md) · [How the integrated change reaches QA and playtesters](internal-delivery.md)
+
 ## Foundations
 
 [Continuous integration](../concepts/ci.md) · [Continuous delivery and deployment](../concepts/cd.md) · [Static analysis](../concepts/static.md)
@@ -33,6 +35,8 @@ A cheap check before submission can catch the rename. A later run on the integra
 - [Automation tests](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)
 
 ## Worked examples
+
+[Test selection](test-selection.md) · [Maintaining the test suite](verification-maintenance.md)
 
 [Interpreting a passing retry](../flaky.md) · [Validation of automated checks](../validation.md) · [Verification of agent-generated changes](../agent-feedback.md)
 

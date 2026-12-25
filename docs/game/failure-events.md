@@ -11,6 +11,8 @@ Record the failed operation where the tool knows what it requested and what it r
 
 **Telemetry** is data a system emits about its operation. A structured event gives names to individual observations so a person or program can find them without scanning a whole log.
 
+For tools that can stop partway through a check, [report completion separately from findings](../principles/interfaces.md).
+
 ## Record what the consumer saw
 
 Suppose the package job for a handheld build can’t retrieve a level bundle. This invented event describes the lookup. It makes no claim about the cook.

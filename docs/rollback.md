@@ -10,6 +10,8 @@ Recovery can fail if the procedure for reverting a change depends on the service
 
 For example, a build server may keep a rollback job on its own scheduler. If an update prevents the scheduler from starting, that job is unavailable.
 
+[Limit the impact of a shared tool change](principles/change.md) before relying on a rollback.
+
 ## Follow the recovery path
 
 | Proposed fix | What it assumes |

@@ -40,4 +40,6 @@ In an approved test route, simulate a missed checkpoint and a missing probe. Con
 
 For each disruption, record when the problem became detectable, when the responder learned of it, when users were affected and when the first report arrived. An alert before the first report may still be late. Track missed incidents and false alarms too. When a user discovers a problem first, find out which part of their workflow the checks didn’t exercise. Keep reporting easy.
 
+[Examples from Apex Legends and Guild Wars 2](../sources/live-games.md#how-soon-can-operations-tell-something-is-wrong)
+
 [Prometheus on alerting and monitoring the monitors](https://prometheus.io/docs/practices/alerting/) · [Google SRE Workbook on alert quality and low traffic](https://sre.google/workbook/alerting-on-slos/) · [Incident response](../practice/incident.md)

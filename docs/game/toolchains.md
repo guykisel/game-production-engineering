@@ -6,7 +6,7 @@ tags: [Explainer, Workspaces, Supply chain]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/toolchains.md)</span>
 
-Rebuilding an older branch may require an older editor. Opening the project in a newer editor can change project files.
+Rebuilding an older branch may require an older [editor](../terms/engine.md). Opening the project in a newer editor can change project files.
 
 One option is to keep permitted binaries, scripts, plugins and tools in version control alongside the inputs that select them. Another is to version a manifest and fetch the matching files from an [artifact](../terms/build.md) store. Either can give the developer a single sync-and-launch workflow.
 

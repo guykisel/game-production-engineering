@@ -9,6 +9,8 @@ defines: [have list, partitioned workspace]
 
 P4 keeps a **have list**: the revisions it records as synced to a workspace. When many build clients sync large trees concurrently, updates to the shared `db.have` table can contend. A **partitioned workspace** moves that bookkeeping into a per-client table. It doesn’t split the project into smaller downloads.
 
+[How P4 maps depot paths](../terms/p4-paths.md) · [How to check what’s on disk](../terms/p4-sync.md)
+
 ## Does the job need to open or submit files?
 
 For conventional depots, the [P4 Server 2026.2 administration guide](https://help.perforce.com/helix-core/server-apps/p4sag/current/Content/P4SAG/performance.readonly.html) distinguishes these cases:

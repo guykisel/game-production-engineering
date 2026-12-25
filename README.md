@@ -1,6 +1,6 @@
 # Game Production Engineering
 
-[Read the field guide](https://guykisel.github.io/game-production-engineering/) · [Browse Markdown](docs/index.md) · [Terminology](docs/terms/index.md)
+[Game Production Engineering](https://guykisel.github.io/game-production-engineering/) · [Research library](docs/sources/index.md) · [Browse Markdown](docs/index.md) · [Terminology](docs/terms/index.md)
 
 Public work in progress. Generated drafts still need human review. This independent guide does not represent an employer.
 
@@ -10,7 +10,7 @@ Original guide and illustrations: [CC BY 4.0](LICENSE.md#guide-and-illustrations
 
 ## What belongs here
 
-This is a field guide to **game DevOps and game production engineering** for practitioners and people in adjacent disciplines. The aim is a broadly useful shared reference. Connect knowledge scattered across manuals, articles, talks and individual experience. Explain conflicting terms and practices without inventing a consensus. See [purpose and scope](docs/scope.md).
+This is a reference on **game DevOps and game production engineering** for practitioners and people in adjacent disciplines. Connect knowledge scattered across manuals, articles, talks and individual experience. Explain conflicting terms and practices without inventing a consensus. See [purpose and scope](docs/scope.md).
 
 Game engineering builds the game. Game production engineering builds, operates and improves the systems people use to make it. That includes artists, designers, QA, production, release teams and anyone else who depends on those systems.
 
@@ -26,7 +26,7 @@ Start with concrete facts. Explain how they combine in game production, then sho
 - [Start with your situation](docs/start.md): find an entry point even if you don’t know what to call the problem.
 - [Decision worksheet](docs/decision.md): compare alternatives, try a change and check the result.
 - [Maturity matrix](docs/maturity.md): assess a particular workflow using evidence, not a studio-wide score.
-- [Source trails](docs/sources/index.md): follow a claim to papers, slides, code and disagreements.
+- [Research library](docs/sources/index.md): follow a claim to papers, slides, code and disagreements.
 - [Reference catalog](docs/concepts/index.md): short definitions, assumptions and external sources.
 - [Game production systems](docs/index.md#game-production-systems): start with [code builds](docs/game/code-builds.md), [content cooks](docs/game/content-builds.md) or [version control](docs/game/version-control.md).
 - [Worked examples](docs/cases.md): decisions illustrated with hypothetical cases.

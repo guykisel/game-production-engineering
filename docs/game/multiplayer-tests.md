@@ -6,7 +6,7 @@ tags: [Explainer, Verification, Playtesting]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/multiplayer-tests.md)</span>
 
-Server state alone cannot establish what each player sees. A server can record an open door while a second client still displays it as closed.
+[Server state](../terms/client-server.md) alone cannot establish what each player sees. A server can record an open door while a second client still displays it as closed.
 
 A useful test distinguishes clients already in the room from clients joining after the door opened. The latter may need the current state rather than the original event.
 

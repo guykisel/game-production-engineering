@@ -8,6 +8,8 @@ tags: [Explainer, Collaboration, Operations]
 
 **Game production engineers** build, operate and improve the systems people use to make, test and deliver games. Responsibilities can include development tools, build services and delivery to test devices.
 
+[General principles](../principles/index.md) · [Review a recurring manual task](../principles/work.md)
+
 ## Example: successful package, launch failure
 
 A **green build** means the job passed its configured checks. If the game crashes on launch, check whether the job started the [installed game](../game/packaging.md) or stopped after creating the package.

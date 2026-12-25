@@ -8,6 +8,8 @@ tags: [Explainer, Measurement, Verification]
 
 Check what one row represents and which events are missing. A 90% pass rate for individual checks may describe a different result from the pass rate for changes.
 
+[Percentiles and averages](../terms/distributions.md) · [How a measurement gets recorded](../terms/signals.md)
+
 ## I have a table of results
 
 Pick one row and follow it back to the work. Is it a change, an attempt, a target or a whole session? Look at the earliest and latest records, missing values, duplicates and a few unusually fast and slow cases. Plot individual observations in time order before summarizing them.

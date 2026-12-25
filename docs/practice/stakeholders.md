@@ -26,4 +26,6 @@ If you don’t know who owns the decision, start with the person who can reprodu
 
 For an active outage, use the [incident route](incident.md) rather than waiting to finish this exercise.
 
+[What does the next person need to try the change?](../coordination.md)
+
 [SEBoK: identifying stakeholders](https://sebokwiki.org/wiki/Stakeholder_Needs_Definition) · [Users of the production pipeline](../game/customers.md) · [How to start the conversation](talk.md)

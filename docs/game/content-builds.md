@@ -7,12 +7,12 @@ defines: [cook, content build, cooking]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/content-builds.md)</span>
 
-A content build turns authored assets into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
+A content build turns authored [assets](../terms/assets.md) into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
 
 Two decisions affect how a menu texture appears on a device:
 
 - **Selection:** Is the texture reachable from the content selected for this build? Do any rules exclude it or substitute another asset?
-- **Conversion:** Which dimensions, compression format and mip levels does this target need?
+- **Conversion:** Which dimensions, compression format and [mip levels](../terms/rendering.md) does this target need?
 
 A missing texture and a blurry texture can start with the same source image. For the first, inspect the list of included assets. For the second, compare the converted texture with the target settings before asking for new art.
 

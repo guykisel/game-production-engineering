@@ -7,7 +7,7 @@ defines: [derived data]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/workspaces.md)</span>
 
-Two [workspaces](../terms/worker.md) at the same revision can take very different amounts of time to open a level. One may already have platform-specific shader data. The other may have to fetch or generate it.
+Two [workspaces](../terms/worker.md) at the same [revision](../terms/revisions.md) can take very different amounts of time to open a level. One may already have platform-specific [shader data](../terms/rendering.md). The other may have to fetch or generate it.
 
 It helps to separate three kinds of files:
 

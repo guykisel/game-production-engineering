@@ -20,6 +20,8 @@ Now change only the exclusion list. Does the checker revisit the menu even thoug
 
 One more test belongs elsewhere: a perfectly loadable icon that says “Quit” instead of “Resume.”
 
+[When to stop checking and when to collect more errors](principles/feedback.md)
+
 ## Background
 
 [Game content builds and cooks](game/content-builds.md) · [Static analysis](concepts/static.md)

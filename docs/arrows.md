@@ -14,7 +14,7 @@ Connecting the editor to an existing [incremental build](game/incremental.md) ca
 
 Similar boundaries apply to [vendored dependencies](game/package-management.md) and [tests without rendering](game/headless.md). Omitting a step from one workflow can move its cost or its checks elsewhere.
 
-[Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Users of the production pipeline](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
+[How the team coordinates a change](coordination.md) · [Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Users of the production pipeline](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
 
 **Source trail:** [Testing and adoption of development tools](sources/tools.md)
 

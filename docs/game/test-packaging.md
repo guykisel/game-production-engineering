@@ -8,7 +8,7 @@ tags: [Explainer, Verification, Builds]
 
 Changing an embedded test may require a new game build. An external test can change independently within the limits of the controls and observations the game exposes.
 
-A late-join test may check a door on the server instead of the joining client. To test the original package, the corrected check needs access to the client’s state without replacing that package.
+A late-join test may check a door on the [server](../terms/client-server.md) instead of the joining client. To test the original package, the corrected check needs access to the client’s state without replacing that package.
 
 | Where the logic lives | What’s convenient | What a change can cost |
 | --- | --- | --- |

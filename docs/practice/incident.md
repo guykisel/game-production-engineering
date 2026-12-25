@@ -18,6 +18,8 @@ Say what you can observe, who’s affected, what you don’t know and what you n
 
 Use an approved channel. Don’t paste credentials, player data or unreviewed logs. If someone is already coordinating, give them the new evidence rather than starting another response.
 
+If a job can [prepare a report](../principles/work.md#collect-once-use-where-needed), use its approved links and add who’s affected and what help you need. Don’t delay the first warning while waiting for a complete report.
+
 ## If you’re coordinating
 
 1. **Make ownership visible.** Name who’s coordinating, who’s making changes and who’s updating affected people. In a small group one person may cover several roles. Ask for backup early.

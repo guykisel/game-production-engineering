@@ -23,6 +23,8 @@ The bands make estimates easy to compare without pretending we know exact staffi
 
 A credits list spans time. Full-time equivalents measure effort. A [studio](studio.md) may have several teams. For a [build farm](../game/build-farms.md), measure [actual demand](workload.md).
 
+[Studio examples: roster size, shared teams and changes over time](../sources/studios.md)
+
 ## Related reading
 
 - [IGDA: game crediting policies](https://igda.org/sigs/credits/)

@@ -16,6 +16,14 @@ If one bad input accounts for most resets, compare a better reset button with re
 
 [Capability traps and the Ops death spiral](concepts/capability-trap.md) · [Work pressure](practice/pressure.md) · [Handing off before vacation](practice/cover.md)
 
+## When to automate
+
+A useful rule of thumb: do the work by hand once or twice to learn the steps, then automate the parts you keep repeating. Count repeats across the team. If six people each copy the same fields once, the team has already done it six times.
+
+Sometimes the first manual pass costs more than automating it. For a [stale content report](game/stale-content.md#automate-the-handoff), adding a link to the package inventory when the build finishes may take less time than finding it later. Start there even if the diagnosis still needs a person.
+
+[Removing a manual copy step](principles/work.md) · [General principles](principles/index.md)
+
 ## Background
 
 [Operating a game pipeline](game/operations.md) · [Operational toil](concepts/toil.md)

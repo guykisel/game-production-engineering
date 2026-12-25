@@ -8,7 +8,7 @@ tags: [Explainer, Verification, Measurement]
 
 Cloud tests can show performance changes between revisions on the same setup. Estimates for player hardware require evidence from representative devices.
 
-If the [worker doesn’t render frames](headless.md), it can’t answer a frame-rate question. Suppose we give it a GPU.
+If the [worker doesn’t render frames](headless.md), it can’t answer a [frame-rate question](../terms/game-loop.md). Suppose we give it a [GPU](../terms/rendering.md).
 
 A nightly test flies the camera through a crowded town. On a particular cloud instance, the same route used to take 12 ms per frame. Tonight it takes 16 ms. Is that worth investigating? Yes. Does it tell you whether the game holds 60 frames per second on a minimum-spec laptop? No.
 

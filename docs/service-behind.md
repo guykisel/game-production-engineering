@@ -10,6 +10,8 @@ Automating a nightly build answers “How do we make a build?” Once QA plans i
 
 **Operations** is the ongoing work of providing a service people rely on. That includes ordinary days when nothing breaks. Even a studio making an offline game may run build machines, store packages, manage access and keep test devices ready. This is separate from [LiveOps for players](terms/operations.md).
 
+An internal launcher is a production service for the people who rely on it. Its updates can follow a different schedule from [the builds it delivers](game/internal-delivery.md).
+
 ## Operations after the nightly build is automated
 
 Suppose the team promises QA an installable build by 9 a.m. each workday.

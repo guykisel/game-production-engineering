@@ -16,6 +16,8 @@ Count investigations, not log messages. A thousand copies of one error might rep
 
 [Try different costs and savings](decision.md#try-the-numbers) before committing the time.
 
+Compare annual costs with [minutes of useful time per person per day](sources/investment.md#the-next-investment).
+
 ## Background
 
 [A paid QA shift without a working build](qa-shift.md) · [The return on cutting costs](cost-cutting.md)

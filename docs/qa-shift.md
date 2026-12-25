@@ -8,6 +8,8 @@ tags: [Worked example, Economics, Collaboration]
 
 A late build can block part of a test plan without leaving the whole group idle. Record which checks still need the missing candidate.
 
+If you need a decision before people arrive, [work out when to reschedule the playtest](working/blocked.md#when-to-reschedule-a-playtest).
+
 Suppose a studio books twelve testers from a QA vendor for an eight-hour shift. Under this agreement, the studio pays for the whole shift whether the build arrives or not.
 
 At 9:00 the testers are ready. The package won’t launch. At 10:30 a replacement is installed and working.

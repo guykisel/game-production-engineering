@@ -10,6 +10,8 @@ Statistics help build engineers interpret reports. A comparison depends on which
 
 The **median** is the middle value in sorted data. For an even number of durations, the example uses the mean of the two middle values.
 
+[Distributions, variance and percentiles](../terms/distributions.md)
+
 ## Effect of workload mix on the median
 
 Suppose each day has 100 builds. Every quick build takes three minutes and every full build takes seventeen.

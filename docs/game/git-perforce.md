@@ -8,6 +8,8 @@ tags: [Explainer, Workspaces, Collaboration]
 
 In Git, checking out a branch selects it and updates tracked files as needed. In a Perforce editor integration, checking out a file may open it for editing.
 
+[P4V: which copy can someone else retrieve?](../terms/p4-shelves.md) · [P4 paths and mappings](../terms/p4-paths.md)
+
 Consider a shared Git remote and a conventional P4 depot. These are example workflows, not the only ones.
 
 | Task | Git | Perforce P4 |
@@ -18,9 +20,9 @@ Consider a shared Git remote and a conventional P4 depot. These are example work
 | Make work available for review | Push a branch to a shared remote | Shelve the files on the server |
 | Publish to the shared line | Update the shared branch, often through a reviewed merge | Submit a changelist to the depot |
 
-A Git commit can exist only on your laptop. A P4 pending changelist can have a number on the server while the only copy of your new scene is still on your workstation. Ask a second person to retrieve the actual bytes.
+A [Git commit](../terms/revisions.md) can exist only on your laptop. A P4 pending changelist can have a number on the server while the only copy of your new scene is still on your workstation. Ask a second person to retrieve the actual bytes.
 
-Opening a file for edit doesn’t necessarily lock out other editors. Check the file type and locking policy before relying on exclusive access.
+Opening a file for edit doesn’t necessarily lock out other editors. Check the [file type and locking policy](../terms/p4-types.md) before relying on exclusive access.
 
 [Git local operations](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F) · [Git staging](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository) · [P4 edit](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_edit.html) · [Shelve](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_shelve.html) · [Submit](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_submit.html)
 

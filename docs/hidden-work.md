@@ -9,6 +9,8 @@ defines: [hidden costs, invisible work, operating burden]
 
 The build service records four minutes to reject a change. It stops measuring just as someone starts trying to understand the result.
 
+Include this effort when [estimating how much the studio already invests](sources/investment.md#staffing-benchmarks).
+
 ## The missing half hour
 
 In this example a designer gets a [correct but unhelpful error](game/pipeline-usability.md). The job history shows one rejection. Nobody files a ticket.

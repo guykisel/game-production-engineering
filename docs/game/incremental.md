@@ -11,6 +11,8 @@ defines: [incremental build, incremental builds, incremental compilation]
 
 For reuse of a result from a different build, see [build caches](../concepts/cache.md). For concurrent work, see [parallel builds](parallel-builds.md).
 
+[How builds discover dependencies and invalidate outputs](../terms/invalidation.md)
+
 ## Related mechanisms
 
 | Related term | What changes |
@@ -32,6 +34,8 @@ A fresh [workspace](../terms/worker.md) can reuse a shared cache. A warm increme
 ## Checking for stale output
 
 Compare the result with a fresh build of the same revision. Include a deleted file, a settings-only change and a tool update. A build that scans only the remaining files may leave behind an old subtitle. If both paths reuse the same suspect cache entry, matching results provide little evidence about that entry.
+
+[Unreal Fest sessions on cooking and build times](../sources/unreal-fest.md#where-does-the-build-time-go)
 
 [Game code builds](code-builds.md) · [Content builds](content-builds.md)
 

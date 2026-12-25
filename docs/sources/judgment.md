@@ -27,4 +27,12 @@ These essays offer different views on software complexity, failure and the work 
 
 [Charity Majors on moving between engineering and management](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/) suggests a different career question: which skills would you like to keep practicing? Compare [Conway’s law](../concepts/conways-law.md) and [Brooks’s law](../concepts/brooks-law.md) before assuming another hire fixes a coordination problem.
 
+## Coordination between specialists
+
+[Malone and Crowston’s interdisciplinary review](https://doi.org/10.1145/174666.174668) treats coordination as managing dependencies between activities. A shared test kit, an export required by the game and a simultaneous multiplayer session call for different arrangements. [Follow one change from animation to combat](../coordination.md).
+
+[Cataldo, Herbsleb and Carley](https://doi.org/10.1145/1414004.1414008) report shorter change request resolution times when actual coordination matched work dependencies. [Kwan, Schröter and Damian](https://doi.org/10.1109/TSE.2011.29) found a more complicated relationship with build success across build types in one distributed software project. These are different outcomes. Neither justifies scoring a team by how often two people communicate.
+
+The three papers above were checked at abstract level. For the work of arranging and adjusting joint activity, follow [Schmidt and Bannon on articulation work](https://doi.org/10.1007/BF00752449) (bibliographic lead only).
+
 [Public role descriptions and operational guidance](discipline.md)

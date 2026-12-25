@@ -9,6 +9,8 @@ defines: [workload, game size, build size]
 
 Source size, installed size and the amount of build work are different measures of scale.
 
+[Compare workloads across game studios](../sources/studios.md#choosing-a-comparison) before estimating costs from headcount.
+
 | Decision | Useful measures |
 | --- | --- |
 | Provision workspaces | Files and bytes needed for a clean sync, plus derived data |

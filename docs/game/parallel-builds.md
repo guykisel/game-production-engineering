@@ -7,7 +7,7 @@ defines: [multiprocessor builds]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/parallel-builds.md)</span>
 
-Parallel jobs share memory, CPU time and storage. A limit on the number of projects does not necessarily limit the number of compiler processes.
+Parallel jobs share [memory, CPU time and storage](../terms/resources.md). A limit on the number of projects does not necessarily limit the number of compiler [processes](../terms/execution.md).
 
 On a 32-core machine, eight projects running eight compilers each can start **64 compiler processes** if enough files are ready. [MSBuild’s project parallelism and MSVC’s `/MP` option](https://learn.microsoft.com/en-us/cpp/build/reference/mp-build-with-multiple-processes?view=msvc-170) operate at different levels. A [CI](../concepts/ci.md) worker running two such jobs adds another multiplier.
 

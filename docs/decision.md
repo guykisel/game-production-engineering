@@ -44,6 +44,7 @@ This hypothetical team wants actionable answers sooner. Here’s how its thinkin
 
 ## Try another decision
 
+- **We want to run a second playtest.** [Would buying more kits help?](working/investment.md)
 - **A playtest keeps starting late.** Was the candidate [waiting for a worker](workers.md), or did it [miss the scheduled build](game/assessment.md)? Compare adding capacity with changing the trigger. Check for displaced release work.
 - **Someone wants to profile C++.** [Would the user actually finish sooner?](game/profiling-builds.md) Check for a parallel cook and remote queue time before buying a faster compiler machine.
 - **A release needs urgent access.** [Is the problem who can approve, or what the job can publish?](game/live-access.md) Test the allowed and denied paths in an authorized rehearsal. Don’t weaken a required control to hit a deadline.

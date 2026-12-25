@@ -25,6 +25,8 @@ A designer changes the warning before a bridge collapses. Several people need an
 
 The same green check can be a complete answer for one person and irrelevant to the next. Ask a user to demonstrate the next action they take after receiving a result.
 
+[Working with production systems](../working/index.md) · [Planning localization and recording](../working/planning.md) · [Player support after an update](../working/release-notes.md)
+
 [Playtest builds](playtests.md) · [Feedback loops](../loop.md) · [Roles](../terms/roles.md)
 
 **Source trail:** [Visual differences between frames](../sources/visual.md)

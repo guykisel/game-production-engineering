@@ -16,6 +16,8 @@ A [build number](terms/build.md) alone can’t tell you what the group played. K
 
 Try answering one question from existing records before adding more events. Can you tell whether the device ran the retry? If that link is missing, report the version as unknown.
 
+[Checking your change without access to build records](working/builds.md#is-my-change-in-the-build)
+
 ## Background
 
 [Integrating game changes](game/integration.md) · [Playtest builds](game/playtests.md) · [Distributed traces](concepts/traces.md)

@@ -6,11 +6,13 @@ tags: [Explainer, Content, Workspaces]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/version-control.md)</span>
 
-A game change can span scripts, a scene, imported art and settings that tell the engine how those files fit together. The version you want to recover is the *relationship* between those files.
+A game change can span scripts, a [scene](../terms/engine.md), [imported art](../terms/assets.md) and settings that tell the engine how those files fit together. The version you want to recover is the *relationship* between those files.
 
 For example, Unity stores an asset’s identifier in its `.meta` file. Move an image outside the editor and leave its metadata behind, and Unity can treat the image as a new asset. The image still looks right. The scene may have lost its reference.
 
-Locking solves a different problem. If two edits to a scene can’t be merged, exclusive checkout can prevent a collision. It won’t tell you whether somebody forgot a file.
+In P4, if a new asset is missing from the pending change, check whether the team’s [P4IGNORE rules](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/P4IGNORE.html) excluded it during add or reconcile. Ignore rules for adding files and [workspace mappings for syncing them](../terms/p4-paths.md) serve different purposes.
+
+Locking solves a different problem. If two edits to a scene can’t be merged, [exclusive checkout](../terms/p4-types.md) can prevent a collision. It won’t tell you whether somebody forgot a file.
 
 A useful test for a submission: can a second [workspace](../terms/worker.md) open the changed scene from the submitted revision alone, with the documented tools installed?
 

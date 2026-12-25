@@ -7,6 +7,8 @@ defines: [pipeline usability, build pipeline usability]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/pipeline-usability.md)</span>
 
+If you’re trying to act on an error message, [check what the result means and who to ask](../working/blocked.md). The examples below are for improving the message itself.
+
 A build can correctly reject a change and still waste half an hour of the author’s time. To check usability, give the result to someone who would normally receive it. Can they tell what happened, what to do next and how to check that it worked?
 
 ## What a build error message needs to explain
@@ -45,4 +47,4 @@ For a frequently changed validator, keep sample inputs with expected diagnostic 
 
 Ask a tester to find the requested build, install the right variant and confirm the revision on the device. Count handoffs and manual steps. A successful job named `Package_2` can leave the tester opening several archives to identify the right one.
 
-[Time to diagnose](../diagnosis.md) · [Hidden work](../hidden-work.md) · [Research on diagnostic usability](../sources/tools.md#diagnostic-usability)
+[Comparing tool telemetry with user feedback](../practice/tool-fit.md) · [Test self-service](../principles/defaults.md#test-self-service) · [Time to diagnose](../diagnosis.md) · [Hidden work](../hidden-work.md) · [Research on diagnostic usability](../sources/tools.md#diagnostic-usability)

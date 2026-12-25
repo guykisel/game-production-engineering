@@ -17,6 +17,8 @@ That’s the idea behind [Don’t Ask to Ask](https://dontasktoask.com/): in a s
 
 If you’ve already spent two hours trying to get unstuck, say when the problem first appeared and what you tried. If you’re answering, ask about [the time before the ticket](before-support.md) before suggesting another rebuild. A complete diagnosis isn’t a prerequisite for asking for help.
 
+[Asking for a workflow improvement without prescribing the solution](../working/blocked.md#asking-for-a-workflow-improvement)
+
 ## Same observation, different conversations
 
 These are opening lines, not assumptions about job titles. Ask what the other person is working on and adapt.

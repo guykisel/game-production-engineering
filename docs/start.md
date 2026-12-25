@@ -4,10 +4,45 @@
 
 These links group common questions by the work involved. The [glossary](glossary.md) lists terms alphabetically.
 
+## What is a build?
+
+If someone asks you to try a build, they usually mean a version of the game you can run. “The build passed” may only mean a job finished its checks. Ask for the link to install it, which device it’s for and how to confirm the version after launch. [Other meanings of build](terms/build.md) · [Choosing a version](working/builds.md)
+
+## Why does it work in the editor but not in the game?
+
+The [editor](terms/engine.md) can use files and tools that aren’t installed with the game. A [library](terms/libraries.md) might be missing, a [reference](terms/assets.md) might point to the wrong sound, or the [package](game/packaging.md) might omit the level. Start with the first difference you can observe: does the game launch, does the level load and which part looks or sounds wrong?
+
+## I need a working version of the game
+
+| Reader’s situation | Entry point |
+| --- | --- |
+| Which build should I use? | [Choose a version for the task](working/builds.md) |
+| My changes are missing. | [Check which version ran and how to recognize the change](working/builds.md#is-my-change-in-the-build) |
+| A check failed. Do I need to fix something? | [Interpret the result before redoing the work](working/blocked.md) |
+| My playtest is delayed. | [Decide whether to wait, switch versions or reschedule](working/blocked.md#when-to-reschedule-a-playtest) |
+| We need a demo build for marketing. | [Confirm what can be shown and shared](working/builds.md#marketing-capture-demo-builds-and-press-builds) |
+| We keep finding workarounds. | [Ask for a workflow improvement](working/blocked.md#asking-for-a-workflow-improvement) |
+| A line changed after translation. | [Find affected recordings and reviews](working/planning.md) |
+| The patch is delayed. What can we tell players? | [Check release notes and known issues](working/release-notes.md) |
+
+## Perforce and shared files
+
+| Reader’s situation | Entry point |
+| --- | --- |
+| I can see a changelist in P4V. Can I try the change? | [Check whether the file is pending, shelved or submitted](terms/p4-shelves.md) |
+| Perforce says I’m up to date but a file is missing. | [Check the mapping](terms/p4-paths.md), then [compare the sync record with the disk](terms/p4-sync.md) |
+| Why can’t I check out this asset? | [Distinguish exclusive editing from a submission lock](terms/p4-types.md) |
+| We submitted a fix. Why isn’t it in the release? | [Check the destination stream and imports](terms/p4-streams.md) |
+| Why didn’t the submission start a build? | [Follow the trigger and the job request](terms/automation.md) |
+
 ## People are waiting
 
 | Reader’s situation | Entry point |
 | --- | --- |
+| A required test never ran. | [Check selection, execution and coverage](game/verification-maintenance.md) |
+| Short builds keep delaying a longer job. | [Compare scheduling policies](game/farm-scheduling.md) |
+| A fix might miss the next patch. | [Work backwards from the release cutoff](game/release-trains.md) |
+| Everyone uses the tool. Is it helping? | [Compare task results with user feedback](practice/tool-fit.md) |
 | Someone wants me to make an urgent release change. | [Verify the request](game/trusted-requests.md) |
 | Users keep reporting problems before we notice. | [Check the alert path and the last useful warning time](game/alerting.md) |
 | Something broke. Everyone’s upset. | [Coordinate the response and send a first update](practice/incident.md) |
@@ -56,6 +91,12 @@ These links group common questions by the work involved. The [glossary](glossary
 | We can make more versions with AI. Can we test them all? | [Work out what fits before the playtest](ai-workflow.md#one-change-or-three-experiments) |
 | What changes when more people use AI? | [Follow one design change through testing, support and maintenance](ai-workflow.md) |
 | Our agents write code faster. Does it change when we can play? | [Check what happened to the next playtest](agent-impact.md) |
+| When should I automate a manual task? | [Check why the step exists](principles/work.md) · [Count repeats across the team](toil.md#when-to-automate) |
+| Should the build stop at the first error? | [Separate dependent checks from independent errors](principles/feedback.md) |
+| A tool works in the editor. How can we run it unattended? | [Specify inputs, results and failure behavior](principles/interfaces.md) |
+| How much should we invest in production engineering? | [Compare alternatives against the same commitment](working/investment.md) |
+| How many tools or build engineers do we need? | [Compare staffing benchmarks and studio examples](sources/investment.md) |
+| Can we use continuous delivery without releasing every change to players? | [Follow a change from integration to a playtest](game/internal-delivery.md) |
 | The build is automated. Why does it still need someone to look after it? | [See what changes after the first successful build](service-behind.md) |
 | We keep meeting deadlines, but it’s taking more effort. | [Look at the work behind the result](role/friction.md) |
 | I want to know where we stand. | [Assess one production capability](maturity.md) |

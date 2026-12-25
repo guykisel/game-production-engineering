@@ -16,6 +16,8 @@ If a bot normally handles the work, [rehearse an incomplete handoff](takeover.md
 
 ## A handoff you can copy
 
+For recurring handoffs, fill in the schedule, current alerts and release links from the systems that maintain them. Show when the information was retrieved. Ask the people involved to confirm coverage and decide what can wait. A schedule entry alone doesn’t establish that someone accepted the shift.
+
 ```text
 Coverage starts / ends (time zone):
 Primary, backup and escalation contact who accepted:

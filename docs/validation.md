@@ -14,6 +14,8 @@ It found **90% of the defects**, yet **only nine of its nineteen warnings were r
 
 Review the false alarms with the people who would have been blocked. You might find a narrower rule worth enforcing and a broader one worth keeping as advice.
 
+[Check whether a passing test still exercises the intended behavior](game/verification-maintenance.md)
+
 ## Background
 
 [Rejections and escapes](terms/failure.md) · [Measuring a build farm](game/indicators.md)

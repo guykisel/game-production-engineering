@@ -8,6 +8,8 @@ tags: [Explainer, Measurement, Builds, Playtesting]
 
 Measure from a change reaching the main branch to confirmation that the intended version is playable. The fastest observed time describes only one change.
 
+Use the missed sessions to check whether [additional capacity](../sources/investment.md#equipment-and-service-budgets) would have helped.
+
 ## What telemetry is available?
 
 Pick one change that made a session and one that missed it. Try to reconstruct both from existing records:
@@ -16,7 +18,7 @@ Pick one change that made a session and one that missed it. Try to reconstruct b
 
 - A [CI](../concepts/ci.md) history can give you job and step times. It can’t show a request that never reached CI. Compare it with mainline history.
 - Use revision, attempt, package and content identifiers to [follow the change](../trace.md). Keep waits between jobs. Check that clocks agree before subtracting timestamps from different machines.
-- If you have [OpenTelemetry spans](../concepts/traces.md), check which boundaries the trace crosses. Missing device evidence is still missing if the build has a thousand spans. A facilitator recording the loaded version and time can close that gap.
+- If you have [OpenTelemetry spans](../concepts/traces.md), check which boundaries the trace crosses. Missing device evidence is still missing if the build has a thousand spans. A facilitator recording the loaded version and time can close that gap. For repeated sessions, have the game report the loaded version and time automatically. Check one report against what appeared on the device before relying on it.
 
 Can the person investigating yesterday’s delay still access the records? Do samples include failures and cancellations? Record an unknown instead of treating a missing interval as zero.
 

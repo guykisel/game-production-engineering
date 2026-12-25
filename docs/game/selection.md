@@ -17,7 +17,7 @@ For a hypothetical public patch:
 | Unannounced character with no distribution approval | Leave out of the player download |
 | Tool used only to generate an atlas | Keep on the build side |
 
-Disabling an encounter doesn’t remove its assets from a package. Check the final manifest against the intended audience, including indirect dependencies and substitutions. Compare an upgraded installation with a clean one: a file omitted from the new package may still be present from an earlier install.
+Disabling an encounter doesn’t remove its assets from a package. Check the final [manifest](../terms/serialization.md) against the intended audience, including indirect dependencies and substitutions. Compare an upgraded installation with a clean one: a file omitted from the new package may still be present from an earlier install.
 
 Selection rules depend on the engine. A [Godot export preset](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html) can include selected scenes and their dependencies. A [Unity build profile](https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html) can specify its own scene list. Neither list alone inventories the files a player actually receives.
 

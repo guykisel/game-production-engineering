@@ -7,7 +7,7 @@ defines: [flaky test, intermittent failure, test order dependency]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)</span>
 
-If a test failed and then passed on a rerun, compare the two attempts. A change in test order or saved state can explain the difference even when the code is identical.
+If a test failed and then passed on a rerun, compare the two attempts. A change in [test order or saved state](terms/test-evidence.md#isolation-and-coverage) can explain the difference even when the code is identical.
 
 For example, a mission test leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
 

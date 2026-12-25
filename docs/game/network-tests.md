@@ -7,7 +7,7 @@ defines: [latency, jitter, packet loss]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/network-tests.md)</span>
 
-Equal average network delays can produce different arrival patterns. In this example a server sends four updates at 50 ms intervals. Each connection has an average one-way delay of 40 ms.
+Equal average [network](../terms/network.md) delays can produce different arrival patterns. In this example a server sends four updates at 50 ms intervals. Each connection has an average one-way delay of 40 ms.
 
 ![With constant delay, updates arrive at 40, 90, 140 and 190 ms. With alternating 20 and 60 ms delays they arrive at 20, 110, 120 and 210 ms.](../figures/jitter.svg)
 

@@ -12,6 +12,8 @@ Compare recent requests with planned improvements. Identify which tasks belong t
 
 [Compare build, CI, DevOps, tools and release jobs across employers](../sources/jobs.md). Try describing the user and the decision before choosing the title.
 
+[Staffing benchmarks and examples from game studios](../sources/investment.md)
+
 ## Decide which work matters most
 
 | Work you want done | Evidence to ask about |

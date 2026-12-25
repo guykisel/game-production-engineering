@@ -10,6 +10,8 @@ An offline game can depend on network services during development, testing and d
 
 A level designer submits a change. An hour later, QA is still playing yesterday’s version. The build dashboard shows no failures. In fact, it shows no new build.
 
+[How an event becomes a build job](../terms/automation.md) · [What a network timeout means](../terms/network.md)
+
 Before looking at the compiler, check whether anyone asked it to run.
 
 ## Two different dependency graphs

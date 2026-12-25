@@ -6,7 +6,7 @@ tags: [Explainer, Builds]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/code-builds.md)</span>
 
-A native game [code build](../terms/build.md) compiles and links code for a particular target, platform and configuration. One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
+A native game [code build](../terms/build.md) [compiles](../terms/compilation.md) and [links](../terms/libraries.md) code for a particular [target, platform and configuration](../terms/platforms.md). One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
 
 In Unreal, for example, the Editor target extends the editor. The Game target runs against cooked data. Development and Shipping are configurations, a separate choice from the target.
 
@@ -16,7 +16,7 @@ When someone reports that “the build passed,” ask for the target name alongs
 
 ## Script compilation
 
-For a Godot C# project, check which editor binary and SDK the worker uses. The [Godot C# setup tutorial](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_basics.html) requires the .NET-enabled editor and a separately installed .NET SDK. [Compiling Godot itself](incremental.md#incremental-compilation-by-engine) is a different task.
+For a Godot C# project, check which editor binary and [SDK](../terms/platforms.md#sdk-and-toolchain) the worker uses. The [Godot C# setup tutorial](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_basics.html) requires the .NET-enabled editor and a separately installed .NET SDK. [Compiling Godot itself](incremental.md#incremental-compilation-by-engine) is a different task.
 
 In Unity, [assembly definitions](https://docs.unity3d.com/6000.0/Documentation/Manual/assembly-definitions-intro.html) group C# scripts for compilation. A change to one script can recompile other scripts in the same assembly. References between assemblies determine how far the change can propagate.
 

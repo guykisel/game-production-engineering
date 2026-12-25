@@ -11,6 +11,10 @@ Keep the failing package for comparison. Start at the device and work backwards 
 
 An old texture on a console is one example of **stale content**. The editor shows an updated blue sign, but the game still displays the original red sign. Clearing the shared [cache](../terms/caches.md) before comparing the two can remove evidence.
 
+## If you can see the problem but not the build records
+
+Keep the version that shows the problem if you can. Note what you expected, what appeared instead, where you saw it and the device or build label you can see. If the editor looks right, say so. [Ask which version included the edit](../working/builds.md#is-my-change-in-the-build) before clearing anything. You don’t need to identify a faulty cache to report a red sign that should be blue.
+
 ## Related terms: stale assets and wrong variants
 
 - **Stale assets** are older versions of the intended files. Compare the [installed package and mounted content](packaging.md) with the requested revision.
@@ -36,6 +40,8 @@ Blue only on the bypass run is a reason to inspect the [cache key and stored res
 
 ## Copy into a handoff
 
+Use this list for the first investigation. If you need it again, use it as a specification for what the tools should collect.
+
 ```text
 Expected change and target:
 Source revision / tool version:
@@ -48,6 +54,14 @@ One variable to change next / what the result would tell us:
 
 For example: “Blue in the handheld cook, red in the package. We saved both inventories. Next: package the same cook into a job-specific staging directory. No recook.”
 
-[Clean builds](../terms/clean.md) · [Types of cache](../terms/caches.md) · [Cache operations](cache-operations.md)
+## Automate the handoff
+
+Collecting the evidence by hand once or twice can help you work out what matters. [Automate the recurring parts](../toil.md#when-to-automate) before the third investigation. If the build already records the revision, tool version and package ID, include them in the report from the start.
+
+Capture the launched package and mounted packs on the device when the game runs. A later install can erase that evidence. Keep the requested package separate from what actually launched. If the device didn’t report a version, show it as unknown.
+
+That leaves the investigator to explain the discrepancy and choose the next check.
+
+[Test the generated report](../principles/work.md#collect-once-use-where-needed) · [Clean builds](../terms/clean.md) · [Types of cache](../terms/caches.md) · [Cache operations](cache-operations.md)
 
 <!-- AUTHOR NOTES: Synthetic scenario, not a report about a particular engine, title or device. -->

@@ -1,4 +1,6 @@
-# Editing the field guide
+# Editing Game Production Engineering
+
+Present the site as a practitioner reference. Keep the [research library](docs/sources/index.md) useful on its own: readers should be able to find the original work and weigh the evidence without first reading a recommendation. Use “field guide” for practical material rather than the site as a whole.
 
 > **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/EDITING.md)
 
@@ -45,6 +47,7 @@ Default to feedback in the conversation, not edits or public comments. Only inse
 
 - **Check the decision.** Would following this advice discard evidence, waste a playtest or introduce another problem? Look for a case where the advice reverses.
 - **Check the evidence.** Verify citations, units, arithmetic and the scope of claims. A manual documents a feature; it doesn’t show that studios use it.
+- **Check both sides of the service.** Could someone affected by the problem benefit without being responsible for its technical cause? Show what they can observe, what it means for their work, what they can safely do and when to ask for help. Preserve implementation detail for the investigator. For a specialist page, a link to the practical decision may be enough.
 - **Check the reader’s path.** Follow a link as someone landing here from search. Can they tell what to try next and how to interpret the result?
 - **Check the author’s intent.** Don’t turn a preference into a rule, add first-person experience, flatten the voice or silently resolve a disagreement. Separate proposed changes from findings.
 
@@ -72,6 +75,8 @@ Use the [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/). 
 Use a neutral reference or runbook style. Prefer simple, specific verbs: “Check which file the console loaded.” Avoid rhetorical questions, invitations to imagine a scene, sales language, unsupported absolutes and agent-generated humor. Keep arguments for a particular investment outside the reference.
 
 Explain technical terms briefly. Link the first meaningful use on each page to the applicable definition, even if the term appears in a reading list below. Prefer the exact sense or API section to a general dictionary. Avoid self-links. Keep related pages, primary documentation and useful audio or video easy to find. Label an episode listing as such if the recording hasn’t been checked.
+
+For version control examples, consider Perforce P4 as well as Git. Where the answer differs, explain the actual workflow and cite the relevant manual. Use P4V for visual tasks and the P4 CLI for automation or precise inspection where appropriate. Don’t treat a pending changelist as a Git commit or a sync record as a check of local contents.
 
 Use the words readers use for the task. If “evaluate more ideas” means “playtest more ideas,” say “playtest.” Keep the broader term when the distinction matters. Familiar wording doesn’t require a detailed game scenario or a separate explanation for each role.
 
@@ -110,6 +115,14 @@ Start with a definition, finding or safe action. Don’t require a premise chall
 Open the link without the surrounding conversation. Can a tired reader use the first paragraph? Can they check the supporting evidence without guessing which claim it backs? For a repeated question, give a short answer and the best page or section link. Add a primary source when it helps and explain its limit.
 
 Replay the example. What actually ran, what changed, and who could see it? Recount lists and check units and arithmetic. Look for a case where a reasonable colleague would choose differently. Flag gaps in human copy rather than rewriting it. Check [writing patterns](docs/sources/writing.md#what-can-a-prose-check-catch) as prompts, never as evidence of authorship.
+
+### Manual procedures and templates
+
+Treat a manual checklist or handoff as a starting point. Show which steps to automate after one or two uses across the team, which are cheap enough to automate immediately and which still need judgment. This is a practitioner rule of thumb, not a measured break-even point. Distinguish collecting evidence from authorizing a change.
+
+When reviewing an existing runbook, flag instructions to copy, compare, record, configure, notify or wait. Identify the source of each fact, whether it disappears and whether the recipient can access it. Check the proposed replacement against a missing or contradictory record. Keep a safe manual fallback where necessary. Don’t automate a person’s consent, priorities or observations just because they appear beside a build ID in a form.
+
+For a [general principle](docs/principles/index.md), show the ordinary case and a condition that changes the recommendation. Distinguish the recommendation from a numerical heuristic, an explanatory model or a specific implementation. Link to existing examples rather than restating their procedures.
 
 ### Before recommending an optimization tool
 
@@ -224,6 +237,9 @@ Try one of these tabletop exercises. Give the reader only the situation at first
 
 | Situation | Evidence to reveal | What to listen for |
 | --- | --- | --- |
+| You got a failed check for your scene just before a recording review. What now? | You can’t open the job. The message says it couldn’t load the scene. | Can they [ask for help](docs/working/blocked.md) without changing the audio or needing privileged access? |
+| Can we tell players that a reward problem is fixed? | New claims work on PC. Console is under review. Earlier claims haven’t been checked. | Do they [distinguish affected groups and earlier claims](docs/working/release-notes.md) before drafting an update? |
+| We want to run a second playtest. Should we buy more kits? | The groups can meet at different times, but resetting accounts takes an unknown amount of time. | Can they [identify the uncertainty](docs/working/investment.md) before committing money? |
 | Yesterday’s art is still on the console. Can you help QA? | The executable is current. An older content pack is mounted. | Did they [distinguish code from loaded content](docs/game/stale-content.md) before recommending a rebuild? |
 | Ten workers are idle. Why is the playtest job waiting? | None has the required SDK. | Did they ask about [eligibility](docs/game/build-farms.md) before suggesting more machines? |
 | The new build won’t launch and players are arriving. Should we cancel? | Yesterday’s build works but lacks the new cue. | Did they [change the question](docs/playtest.md) if they chose the fallback? |

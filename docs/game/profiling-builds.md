@@ -6,7 +6,7 @@ tags: [Explainer, Builds, Measurement, Economics]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/profiling-builds.md)</span>
 
-Separate compiler time from the time spent waiting for a worker. Then check whether [compilation](code-builds.md) delays the result the team needs.
+Separate [compiler](../terms/compilation.md) time from the time spent waiting for a worker. Then check whether [compilation](code-builds.md) delays the result the team needs.
 
 The step log can show how long a job waited for a remote slot. The full timeline shows whether packaging waited for compilation or for a longer content [cook](content-builds.md).
 

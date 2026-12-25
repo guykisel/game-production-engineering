@@ -14,6 +14,8 @@ Before shortening the cue, check the installed version. If the group played yest
 
 Record two outcomes separately: **the session ran** and **the group encountered the intended change**. Falling back to a known good build can save the first while giving up the second.
 
+[When to notify participants if the build is late](working/blocked.md#when-to-reschedule-a-playtest)
+
 ## Before the session
 
 1. **What decision will we make?** For example, should we move the warning cue earlier?

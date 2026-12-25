@@ -12,6 +12,8 @@ A manager needs to know what will ship. An engineer needs room to find out why a
 
 If the same urgent request keeps taking that time, [trace what displaced the investigation](../concepts/capability-trap.md). Completing the recovery doesn’t complete the investigation.
 
+[Compare investment options before committing to a fix](../working/investment.md)
+
 ## An agreement for one planning cycle
 
 | Agree on | Example |

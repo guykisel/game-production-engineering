@@ -4,7 +4,50 @@
 
 Find an idea by what you need to do. For a quick definition, use the [A–Z glossary](../glossary.md). Jump to [time and capacity](#time-and-capacity), [delivery](#software-delivery), [measurement](#evidence-and-measurement), [operations](#operations-and-economics), [project terms](#project-and-pipeline-terms) or [papers, talks and code](#source-trails).
 
+## Code, content and execution
+
+- [Game engine, editor and runtime](../terms/engine.md): What changes between pressing Play and starting an installed game?
+- [Source code, compilation and object files](../terms/compilation.md): How can one header change make hundreds of files compile again?
+- [Linking, libraries and loading](../terms/libraries.md): Why can a game compile but fail to link or launch?
+- [Build systems, toolchains and target platforms](../terms/platforms.md): What does the build machine need to make a game for another device?
+- [Assets, import settings and references](../terms/assets.md): Why can a scene lose a texture that still opens in the editor?
+- [Serialization, file formats and manifests](../terms/serialization.md): What does it mean for an old save to load correctly?
+- [Textures, materials and shaders](../terms/rendering.md): Why does a small visual change generate so much build work?
+- [Commands, processes and exit codes](../terms/execution.md): Why can the same command work in a terminal but fail on a worker?
+- [Revisions, branches and changelists](../terms/revisions.md): What exactly did someone mean by “the latest version”?
+- [Game clients, servers and replication](../terms/client-server.md): Why might two people in the same match see different things?
+- [Test cases, suites and levels of testing](../terms/tests.md): What does a passing test tell you about the playable game?
+
+## Perforce P4
+
+- [Perforce P4 depots, workspace views and paths](../terms/p4-paths.md): Where should a file appear on this machine?
+- [P4V, pending changes and shelved files](../terms/p4-shelves.md): Which version can a teammate or a build worker retrieve?
+- [P4 streams, imports and integration](../terms/p4-streams.md): Why can a team use a file but not change it in this stream?
+- [P4 file types, typemaps and locking](../terms/p4-types.md): Can two people edit the same asset at once?
+- [Perforce P4 sync, have revisions and local files](../terms/p4-sync.md): How can a worker be up to date and still lack a file?
+
+## Computers, files and networks
+
+- [CPU cores, memory and storage](../terms/resources.md): Why might idle cores coexist with a slow build?
+- [I/O, bandwidth and transfer time](../terms/io.md): Why can syncing thousands of small files take longer than one large download?
+- [File systems, paths and permissions](../terms/files.md): Why does a file open locally but disappear on another worker?
+- [Archives, compression and file checks](../terms/archives.md): What can two different archive checksums tell you?
+- [Network addresses, requests and timeouts](../terms/network.md): Which part of a connection succeeded before a download failed?
+- [Physical hosts, virtual machines and containers](../terms/virtualization.md): What does a fresh build worker actually start with?
+
+## Game execution, automation and measurement
+
+- [Game loops, frame time and streaming](../terms/game-loop.md): Why can a game pause even when its average frame rate looks fine?
+- [Dependency discovery and invalidation](../terms/invalidation.md): How does a build decide what must run again?
+- [APIs, webhooks and build triggers](../terms/automation.md): When does a submitted change become a job?
+- [Test oracles, assertions and test doubles](../terms/test-evidence.md): How does a test know what result to expect?
+- [Logs, events and metrics](../terms/signals.md): What can the team learn from a missing record?
+- [Distributions, averages and percentiles](../terms/distributions.md): How can most builds finish quickly while a few take all morning?
+- [Interfaces, state and concurrent changes](../terms/interfaces.md): What can two tools safely assume about each other?
+
 ## Laws and rules of thumb
+
+[General principles of game production engineering](../principles/index.md) distinguishes design recommendations from rules of thumb, models and implementation techniques.
 
 - **[XY problem](xy-problem.md).** Someone asks how to make a fix work without explaining the original problem. Ask what they want to happen before helping them clear the cache.
 - **[Familiar solutions and other traps](traps.md).** An old fix can crowd out better options. Read this when every delay seems to call for more hardware.
@@ -107,6 +150,10 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 ### People and writing
 
 - [Job titles](../sources/jobs.md): compare similar titles across employers before writing a posting.
+- [Unreal Fest](../sources/unreal-fest.md): recordings and slides on build engineering and automation.
+- [Live game studios](../sources/live-games.md): compare production, release and support practices.
+- [Game studios](../sources/studios.md): how project and studio differences affect investment in tools.
+- [Staffing and investment](../sources/investment.md): compare headcount, time allocation and infrastructure budgets.
 - [The discipline](../sources/discipline.md): see how project work and support duties can share a job description.
 - [Practitioner essays](../sources/judgment.md): weigh competing advice about complexity, risk and who gets credit.
 - [Writing with agents](../sources/writing.md): check for plausible prose that goes beyond the sources.

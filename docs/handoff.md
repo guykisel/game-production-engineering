@@ -14,6 +14,8 @@ Tomorrow at 08:00 the maintainer reads “editor won’t open.” Which editor r
 
 Try including the editor version, target, plugin version and a shareable reproduction with the first report. If the maintainer can verify the fix independently, a corrected package can be waiting at the next shift change.
 
+If this happens regularly, have the launcher [prepare the report](principles/work.md#collect-once-use-where-needed) before it starts the editor. Include the selected versions. Obtain the version actually loaded from the editor if available. A report that depends on the editor opening won’t cover this failure.
+
 A handoff can also work in your favor: the next team can test while the first sleeps. That only works if they have the inputs, access and authority to proceed.
 
 [External dependencies](game/supply-chain.md) · [Partner workspaces](game/partners.md) · [Actionable failures](diagnosis.md)

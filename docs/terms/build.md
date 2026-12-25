@@ -11,6 +11,8 @@ A build can mean a command, a job, a stage or its output. The distinction affect
 
 A successful job may produce no installable package. For example, a cleanup job only removes files.
 
+If someone asked you to install a build, [choose one for your device and task](../working/builds.md).
+
 ## What did “build” mean?
 
 | Usage | What to check |
@@ -20,6 +22,8 @@ A successful job may produce no installable package. For example, a cleanup job 
 | “The build took 20 minutes.” | **Elapsed time.** Just compilation, or the [whole pipeline](https://www.jenkins.io/doc/book/pipeline/) from syncing a revision through tests and deployment? |
 | “The cook failed after Build.” | **Stage.** In [Unreal packaging](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project), Build compiles code. Cook is separate. |
 | “Install last night’s build.” | **Output.** In [Steamworks](https://partner.steamgames.com/doc/store/application/builds), a build represents the uploaded contents of one or more depots at a point in time. |
+
+[What the build system and toolchain do](platforms.md) · [How a command starts a process](execution.md)
 
 ## Local, remote or CI?
 

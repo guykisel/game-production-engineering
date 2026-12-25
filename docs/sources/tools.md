@@ -14,6 +14,22 @@ A tool can run faster without reducing the time a person spends on the task. Ado
 
 [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/) (Rodden et al., CHI 2010, abstract) describes the HEART framework and mapping product goals to metrics. For an editor, distinguish use of the preview button from success in checking an edit. The paper concerns web applications, not game studios.
 
+## Matching tools to tasks
+
+[David Lightbown, Tools Development at Ubisoft](https://gdcvault.com/play/1022338/Tools-Development-at-Ubisoft-Building) (2015, PDF pp. 42–54) illustrates what watching level designers work can reveal about repeated dialogs. Check the units before reusing the estimate. Five dialogs per minute for four hours is 1,200 per person, close to the 1,250 on the slide. At three seconds each that’s about an hour per person if the dialogs block work throughout. Verify both the rate and the interruption before treating it as recoverable time.
+
+These research leads were checked at abstract level:
+
+- [Goodhue and Thompson, Task-Technology Fit and Individual Performance](https://doi.org/10.2307/249689). The authors distinguish use from fit and report moderate support for their model from over 600 individuals at two companies. A requirement to use the studio’s only importer tells you little about its fit.
+- [DeLone and McLean, The DeLone and McLean Model of Information Systems Success](https://doi.org/10.1080/07421222.2003.11045748). A review and revision of a framework for defining success. Ask whose outcome a proposed measure represents.
+- [Noda and colleagues, DevEx: What Actually Drives Productivity](https://doi.org/10.1145/3595878). The measurement framework combines developer feedback with engineering system data. [Try the approach on a slow texture preview](../practice/tool-fit.md) and check which parts transfer to artists.
+
+## Supported workflows and automation
+
+[Spotify’s Golden Paths](https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem) started with a tutorial for a supported workflow. [Nielsen’s usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) suggest a further question: which choices could the tool show or make safely instead of asking people to remember them? Try the [exporter branch switch](../principles/defaults.md). A company account and design heuristics don’t establish that a given default saves time.
+
+[Google SRE on automation](https://sre.google/sre-book/automation-at-google/) describes both removing routine interventions and amplifying mistakes. Compare [eliminating the step](../principles/work.md) with automating it. For a task that remains, the [Command Line Interface Guidelines](https://clig.dev/) cover noninteractive use and structured output. The [Rust compiler’s JSON documentation](https://doc.rust-lang.org/rustc/json.html) gives a concrete example of an evolving format. Try the [interrupted check](../principles/interfaces.md) before using a tool’s report to approve a build.
+
 ## Diagnostic usability
 
 [GCC’s diagnostic guidelines](https://gcc.gnu.org/onlinedocs/gccint/Guidelines-for-Diagnostics.html) recommend describing the problem in terms of the user’s code and giving actionable locations. [Clang’s examples](https://clang.llvm.org/diagnostics.html) show source ranges and suggested edits. For a generated game file, the corresponding location might be a material setting in the editor.
