@@ -4,7 +4,7 @@ tags: [Explainer, Delivery, Operations]
 
 # Releases across platforms and regions
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/releases.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/releases.md)
 
 A release candidate can be ready for one channel while another is still awaiting review. Track each supported combination separately: a PC storefront, Android, iOS, Xbox, PlayStation and Switch can each have different tools, packaging, signing, review and delivery steps.
 

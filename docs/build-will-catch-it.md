@@ -4,7 +4,7 @@ tags: [Worked example, Verification, Capacity]
 
 # Early detection of packaging errors
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/build-will-catch-it.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/build-will-catch-it.md)
 
 A packaging error caught before submission costs less waiting time than the same error reported at the end of a long build.
 

@@ -17,7 +17,7 @@ def capture(fn, *args):
 class EditorialReports(unittest.TestCase):
     def test_draft_notice_is_not_prose_or_evidence(self):
         article = guide.Article(
-            '# Title\n\n> **AI-generated draft** · Human edits and rewrites welcome. '
+            '# Title\n\n> **AI-generated** · Edits welcome. '
             '[Edit this page on GitHub](https://github.com/guykisel/'
             'game-production-engineering/edit/main/docs/game/example.md)\n\nBody.')
         self.assertTrue(article.draft)

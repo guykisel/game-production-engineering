@@ -5,7 +5,7 @@ defines: [hermeticity, reproducibility, reproducible builds]
 
 # Hermetic and reproducible builds
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/reproducibility.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/reproducibility.md)
 
 A **hermetic build** uses only declared inputs. A **reproducible build** lets another party produce the same specified files, byte for byte, from the same source, build environment and instructions.
 

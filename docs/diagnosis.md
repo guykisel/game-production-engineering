@@ -4,7 +4,7 @@ tags: [Worked example, Verification, Operations]
 
 # Time to diagnose a failure
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/diagnosis.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/diagnosis.md)
 
 An earlier alert shortens the delay only if it helps someone identify the affected change, reproduce the failure or route it to the right team.
 

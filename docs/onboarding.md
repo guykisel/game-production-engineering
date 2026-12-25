@@ -4,7 +4,7 @@ tags: [Worked example, Workspaces]
 
 # Time to the first verified change
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/onboarding.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/onboarding.md)
 
 A working editor is one step in onboarding. A first verified change also tests access, submission, automation and delivery of the result.
 

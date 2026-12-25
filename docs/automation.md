@@ -4,7 +4,7 @@ tags: [Worked example, Verification, AI]
 
 # Converting code review findings into automated checks
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/automation.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/automation.md)
 
 A repeatable check needs a specific failure condition and examples of valid changes it must accept.
 

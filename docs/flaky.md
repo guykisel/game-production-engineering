@@ -4,7 +4,7 @@ tags: [Worked example, Verification, Operations]
 
 # Interpreting a passing retry
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)
 
 A passing retry establishes the result of the second attempt. Test order and saved state may differ from the first attempt.
 

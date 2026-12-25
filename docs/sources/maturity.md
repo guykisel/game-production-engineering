@@ -4,7 +4,7 @@ tags: [Reference, Systems, Measurement, Operations]
 
 # Evidence behind the maturity matrix
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/maturity.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/maturity.md)
 
 A team can have a carefully documented process that fails during an outage. Another team may recover quickly because one particular person happens to be available. Neither observation tells us how the next release will go.
 

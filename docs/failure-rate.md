@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Verification]
 
 # Build failure rates and defect detection
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/failure-rate.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/failure-rate.md)
 
 More failed builds can indicate more defects, better detection or less reliable infrastructure. The job result alone doesn’t distinguish them.
 

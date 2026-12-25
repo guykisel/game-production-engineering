@@ -4,7 +4,7 @@ tags: [Worked example, Builds, Content]
 
 # Conditions for artifact reuse
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache.md)
 
 An earlier result can be reused when the relevant inputs match and the result comes from a trusted source. A matching source revision alone may omit compiler or environment changes.
 

@@ -4,7 +4,7 @@ tags: [Reference, Measurement]
 
 # Distributed traces
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traces.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traces.md)
 
 A trace records related operations as spans. A span describes an operation over time. Links can connect spans when work has several causes, such as a batch containing multiple requests.
 

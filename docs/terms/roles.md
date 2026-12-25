@@ -5,7 +5,7 @@ defines: [build engineer, build engineering, release engineering, release manage
 
 # Build engineer and related roles
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/roles.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/roles.md)
 
 Build engineering can include compilation, worker infrastructure and delivery to test devices. The title alone does not specify which work a person owns.
 

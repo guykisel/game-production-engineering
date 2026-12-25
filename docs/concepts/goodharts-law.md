@@ -4,7 +4,7 @@ tags: [Reference, Measurement]
 
 # Goodhart’s law
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/goodharts-law.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/goodharts-law.md)
 
 A measure that tracks something you care about can become less informative once people start optimizing for the measure itself.
 

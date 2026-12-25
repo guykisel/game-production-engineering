@@ -4,7 +4,7 @@ tags: [Explainer, Operations, Collaboration]
 
 # Handoff before planned leave
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/cover.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/cover.md)
 
 Confirm that the person covering the work has the necessary access, approval route and alerts. A runbook alone cannot provide them.
 

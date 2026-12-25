@@ -4,7 +4,7 @@ tags: [Reference, Measurement]
 
 # Simpson’s paradox
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/mix.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/mix.md)
 
 An association observed within every group can reverse when the groups are pooled. The weights of the groups matter. Which comparison answers the question depends on how the groups arose.
 

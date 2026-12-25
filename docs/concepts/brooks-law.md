@@ -4,7 +4,7 @@ tags: [Reference, Collaboration, Capacity]
 
 # Brooks’s law
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/brooks-law.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/brooks-law.md)
 
 Fred Brooks warned in *The Mythical Man-Month* that adding people to a late software project can make it later. Existing staff have to transfer context, coordinate the work and integrate the results. Some tasks can’t be split usefully.
 

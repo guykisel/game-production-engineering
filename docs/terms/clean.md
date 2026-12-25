@@ -5,7 +5,7 @@ defines: [clean, clean working tree, clean build, fresh workspace, clean worker,
 
 # Clean builds, fresh workers and cold caches
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/clean.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/clean.md)
 
 Removing old outputs, replacing a worker and clearing a [cache](caches.md) affect different parts of the build environment.
 

@@ -4,7 +4,7 @@ tags: [Worked example, Capacity]
 
 # Queue delays below full utilization
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/queue.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/queue.md)
 
 A job waits if all eligible workers are busy when it arrives. Average utilization over a day can hide these intervals.
 

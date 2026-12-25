@@ -5,7 +5,7 @@ defines: [workload, game size, build size]
 
 # Game size and production workload
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/workload.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/workload.md)
 
 Source size, installed size and the amount of build work are different measures of scale.
 

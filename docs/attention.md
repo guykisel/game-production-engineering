@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Economics]
 
 # The cost of waiting for feedback
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/attention.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/attention.md)
 
 The cost of a delay depends on who is blocked, whether other work can proceed and the effort of returning to the original task.
 

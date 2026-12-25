@@ -1,6 +1,6 @@
 # Source trails
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/index.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/index.md)
 
 These pages group source material by subject. Each entry explains what a source establishes, its limitations and where it applies in the guide.
 

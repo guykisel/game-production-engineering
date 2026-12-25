@@ -5,7 +5,7 @@ defines: [multiprocessor builds]
 
 # Multiprocessor builds
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/parallel-builds.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/parallel-builds.md)
 
 Parallel jobs share memory, CPU time and storage. A limit on the number of projects does not necessarily limit the number of compiler processes.
 

@@ -1,6 +1,6 @@
 # Browse by topic
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/topics.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/topics.md)
 
 [FAQ by situation](start.md) · [Glossary](glossary.md) · [Reference catalog](concepts/index.md) · [Worked examples](cases.md)
 

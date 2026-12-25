@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/start.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/start.md)
 
 These links group common questions by the work involved. The [glossary](glossary.md) lists terms alphabetically.
 

@@ -1,6 +1,6 @@
 # Knowledge map
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/GRAPH.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/GRAPH.md)
 
 Read left to right: established knowledge → game production system → worked example.
 These are sample paths, not prerequisites. The [catalog](docs/concepts/index.md) links to the sources and each entry lists where it is used.

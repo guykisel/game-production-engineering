@@ -4,7 +4,7 @@ tags: [Explainer, Operations, Collaboration]
 
 # Incident response and first update
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/incident.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/incident.md)
 
 Establish who is coordinating the response and whether the impact is spreading. Report confirmed symptoms even if the cause is unknown.
 

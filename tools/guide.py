@@ -55,7 +55,7 @@ class Article(HTMLParser):
         self.prose = []
         self.paragraph = None
         raw = re.sub(r'<!--.*?(?:-->|\Z)', '', raw, flags=re.S)
-        raw, notices = re.subn(r'^> \*\*AI-generated draft\*\* · Human edits and rewrites '
+        raw, notices = re.subn(r'^> \*\*AI-generated\*\* · Edits '
                                r'welcome\. \[Edit this page on GitHub\]\(https://github\.com/'
                                r'guykisel/game-production-engineering/edit/main/[^)\n]+\)$',
                                '', raw, flags=re.M)

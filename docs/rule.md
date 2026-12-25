@@ -4,7 +4,7 @@ tags: [Worked example, Content, Verification]
 
 # Platform-specific asset validation
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rule.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rule.md)
 
 A rule about a missing asset depends on whether the target requires that file or supplies a replacement.
 

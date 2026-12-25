@@ -5,7 +5,7 @@ defines: [break glass, emergency access]
 
 # Decision authority and emergency access
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/authority.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/authority.md)
 
 Reporting a risk does not require authority to resolve it. The response depends on the agreed decision rights and the cost of waiting.
 

@@ -4,7 +4,7 @@ tags: [Reference, Builds, Operations, Measurement]
 
 # Interpreting cache hit rates
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/cache.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/cache.md)
 
 A successful [cache](../terms/caches.md) restore identifies a transfer. Its effect on compile time depends on whether the tools could use the restored files.
 

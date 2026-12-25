@@ -5,7 +5,7 @@ defines: [worker, workers, build worker, build workers, executor, Jenkins agent,
 
 # Workers and workspaces
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/worker.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/worker.md)
 
 A worker runs the job. A workspace contains the files the job uses. Multiple workers can share storage, and one worker can handle multiple workspaces.
 

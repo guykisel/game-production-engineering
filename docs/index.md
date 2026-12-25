@@ -1,6 +1,6 @@
 # Game Production Engineering
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
 
 A field guide to **game DevOps and game production engineering** for people who make, test and deliver games, and those who work alongside them.
 
@@ -31,6 +31,8 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 **Corrections and suggestions:** [Open a GitHub issue](https://github.com/guykisel/game-production-engineering/issues/new). A page link and a sentence are enough. Issues are public. Please leave out private details.
 
 ## Game production systems
+
+The same task can have different names and outputs across [engines and tools](scope.md#engine-and-tool-differences). For example, a Godot export can produce a resource pack without a runnable game.
 
 | Topic | What it covers |
 | --- | --- |

@@ -5,7 +5,7 @@ defines: [static analysis]
 
 # Static analysis
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/static.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/static.md)
 
 Static analysis examines a representation of a program without running that program. A finding depends on what the analysis can see and the assumptions it makes. The same idea applies to saved data and configuration.
 

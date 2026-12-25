@@ -4,7 +4,7 @@ tags: [Worked example, Content, Verification]
 
 # Checks before a build
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/preflight.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/preflight.md)
 
 A **preflight check** that runs before a build can identify problems visible in source files. It cannot confirm the contents of a package that has not been produced.
 

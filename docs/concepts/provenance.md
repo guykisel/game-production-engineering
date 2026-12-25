@@ -4,7 +4,7 @@ tags: [Reference, Supply chain, Content]
 
 # Provenance
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/provenance.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/provenance.md)
 
 **Provenance** describes how something came to exist: its inputs, the activities that produced it and the people or organizations involved. A checksum can help identify a file. It doesn’t explain how the file was made.
 

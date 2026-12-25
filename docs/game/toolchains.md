@@ -4,7 +4,7 @@ tags: [Explainer, Workspaces, Supply chain]
 
 # Distributing the development toolchain
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/toolchains.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/toolchains.md)
 
 Rebuilding an older branch may require an older editor. Opening the project in a newer editor can change project files.
 

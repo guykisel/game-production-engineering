@@ -5,7 +5,7 @@ defines: [pre-production, production phase, stabilization, prototype, vertical s
 
 # Production phases and prototypes
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/phase.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/phase.md)
 
 Name the work first. A game, an expansion and a feature can be in different phases on the same day.
 

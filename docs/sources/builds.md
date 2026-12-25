@@ -4,7 +4,7 @@ tags: [Reference, Builds, Content]
 
 # Incremental build decisions and dependencies
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/builds.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/builds.md)
 
 A build system needs to know when to rerun a task and whether its result requires later tasks to run again. A new importer can change the output even when the texture is unchanged.
 

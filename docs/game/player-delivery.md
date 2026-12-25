@@ -4,7 +4,7 @@ tags: [Explainer, Content, Delivery]
 
 # Getting an update onto a device
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/player-delivery.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/player-delivery.md)
 
 The time until a player can join a match includes any required download, installation and version checks.
 

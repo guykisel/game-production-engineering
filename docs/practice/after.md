@@ -5,7 +5,7 @@ defines: [Five Whys, 5 Whys, postmortem]
 
 # Post-incident checks and follow-up
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/after.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/after.md)
 
 Confirm recovery with the affected group before closing the incident. A workaround can save a session while leaving queued jobs or untested changes outstanding.
 

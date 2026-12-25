@@ -5,7 +5,7 @@ defines: [CI, continuous integration]
 
 # Continuous integration
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/ci.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/ci.md)
 
 **Continuous integration (CI)** means merging changes into a shared main branch frequently. An automated build and tests check each merge. Tests on separate branches do not show how often the changes reach the main branch.
 

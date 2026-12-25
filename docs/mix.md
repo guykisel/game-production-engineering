@@ -4,7 +4,7 @@ tags: [Worked example, Measurement]
 
 # Changes in workload mix and average build time
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/mix.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/mix.md)
 
 Average build time can fall while every type of build gets slower if a greater share of jobs use the faster path.
 

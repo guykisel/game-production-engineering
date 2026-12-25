@@ -38,11 +38,11 @@ See the [knowledge map and editorial guide](GRAPH.md) for page types, examples a
 
 ## Write a page
 
-[Find drafts on GitHub](https://github.com/guykisel/game-production-engineering/search?q=%22AI-generated+draft%22+path%3Adocs&type=code) or search `docs/` locally for `AI-generated draft`.
+[Find drafts on GitHub](https://github.com/guykisel/game-production-engineering/search?q=%22AI-generated%22+path%3Adocs&type=code) or search `docs/` locally for `> **AI-generated**`.
 For a generated draft, put this notice immediately below the title. Replace `docs/index.md` with the actual file path:
 
 ```markdown
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
 ```
 
 The notice covers the page and its figures until a human accepts responsibility for them. Check claims, citations and examples. Keep accurate wording or revise it as needed. Small fixes don’t change review status. Only a human may approve removing the notice.

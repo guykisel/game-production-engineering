@@ -4,7 +4,7 @@ tags: [Explainer, Content, Workspaces]
 
 # Game version control
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/version-control.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/version-control.md)
 
 A game change can span scripts, a scene, imported art and settings that tell the engine how those files fit together. The version you want to recover is the *relationship* between those files.
 

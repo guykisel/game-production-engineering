@@ -4,7 +4,7 @@ tags: [Worked example, Delivery, Verification]
 
 # Multiplayer compatibility during updates
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/crossplay.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/crossplay.md)
 
 A successful connection does not establish that players on different versions can complete the same activity together.
 

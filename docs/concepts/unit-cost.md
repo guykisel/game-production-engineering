@@ -5,7 +5,7 @@ defines: [unit cost, cost transfer]
 
 # Unit cost and cost transfer
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/unit-cost.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/unit-cost.md)
 
 **Unit cost** divides a defined cost by a count of outcomes in the same period. A cheaper job can make a verified change more expensive if it takes more attempts.
 

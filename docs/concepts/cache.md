@@ -4,7 +4,7 @@ tags: [Reference, Builds]
 
 # Build caches
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/cache.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/cache.md)
 
 A [build cache](../terms/caches.md) associates a key with previously computed outputs. Reuse is correct only when matching keys imply interchangeable results for the consumer. A missing input in the key can produce a false hit.
 

@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Playtesting]
 
 # Worker capacity and playtest deadlines
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workers.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workers.md)
 
 An extra [worker](terms/worker.md) can reduce queue time. It does not reduce the time a job spends running. In this example, two builds enter the queue at 1:40 for a 2:00 playtest. Each would normally take 30 minutes including the wait.
 

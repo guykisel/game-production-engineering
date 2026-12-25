@@ -4,7 +4,7 @@ tags: [Explainer, Systems, Operations]
 
 # The development pipeline as an internal service
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service-behind.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service-behind.md)
 
 An offline game can depend on a build service during development. A test group may need a new version installed by a set time each night.
 

@@ -4,7 +4,7 @@ tags: [Worked example, Builds, Content]
 
 # From source change to playable build
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/artifact.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/artifact.md)
 
 A playable build provides evidence about a change only if the installed version contains that change and the session exercises it.
 

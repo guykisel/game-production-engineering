@@ -4,7 +4,7 @@ tags: [Explainer, Workspaces, Collaboration]
 
 # Git and Perforce at the workstation
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/git-perforce.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/git-perforce.md)
 
 In Git, checking out a branch selects it and updates tracked files as needed. In a Perforce editor integration, checking out a file may open it for editing.
 

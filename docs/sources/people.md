@@ -4,7 +4,7 @@ tags: [Reference, Collaboration, Systems]
 
 # Problem framing, human judgment and incident response
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/people.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/people.md)
 
 The evidence ranges from experiments on problem solving to informal advice about communication. These sources support different kinds of claims.
 

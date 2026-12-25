@@ -4,7 +4,7 @@ tags: [Reference, Collaboration, Operations, Systems]
 
 # Testing and adoption of development tools
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tools.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tools.md)
 
 A tool can run faster without reducing the time a person spends on the task. Adoption and workflow timing provide different evidence.
 

@@ -1,6 +1,6 @@
 # Editing the field guide
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/EDITING.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/EDITING.md)
 
 Write in plain English. Markdown is the source of truth. You don’t have to install anything, maintain a separate database or use an assistant to fix a page. Keep durable knowledge and requests in Markdown. For genuinely tabular data, use a small CSV or TSV if a Markdown table becomes unwieldy. Reports and search indexes are disposable outputs.
 
@@ -78,6 +78,10 @@ Leave out inspection dates, “at the time of writing” and “as of” by defa
 Cut chat residue, inflated claims of importance, generic openings, unnamed “experts” and conclusions that only repeat the introduction. Don’t manufacture a three-part list or a “not X but Y” contrast for rhythm. Keep a contrast that changes a decision. No banned punctuation or automatic rewrites.
 
 Prefer “Check the mounted content before clearing the cache” to “Follow best practices.” Give the reason, the observation that would change your mind and a safe next step. Link to the specific manual section or diagnostic tool and say what it can’t tell you. Keep a reference short when a recommendation would be forced. Use tables to compare like things, numbered steps for order and ordinary sentences for everything else.
+
+### Engine and tool differences
+
+Describe the shared task, then identify where the procedure or evidence changes. For example, [exporting a Godot resource pack](docs/game/packaging.md) produces a different deliverable from exporting a runnable game. Use the product’s term for the operation. Link the relevant manual section or worked tutorial, including the version or platform when it matters. A documented option isn’t evidence that a project enabled it. Avoid a generic disclaimer or a fixed list of engines on every page.
 
 ### Article openings
 
@@ -197,5 +201,13 @@ Try one of these tabletop exercises. Give the reader only the situation at first
 | The new build won’t launch and players are arriving. Should we cancel? | Yesterday’s build works but lacks the new cue. | Did they [change the question](docs/playtest.md) if they chose the fallback? |
 
 Accept other defensible approaches. Record the first wrong turn and the smallest change that would help. If the reader already knew the answer, ask what, if anything, they would take back to the team. Use synthetic situations, not private incidents.
+
+### Separate retrieval from comprehension
+
+Record the guide revision, situation, entry point, first query or click, first useful passage, help given, proposed action, evidence cited and confidence. Avoid identifying details. Agree in advance on acceptable outcomes, including safe alternatives. A reader who is sure of the wrong answer needs different follow-up from one who knows they need more information.
+
+If the reader gets stuck, give a direct link and mark the original attempt as assisted. Keep the article available. Ask for a short explanation, then change one condition and ask what they would do now. Record whether the answer came from the page or prior knowledge. For a fresh test of the direct link, use a different reader or task. See [evidence and limitations](docs/sources/writing.md#testing-whether-readers-can-use-an-answer).
+
+A screen share and a notes sheet are sufficient for a first round. If people repeatedly choose the wrong category, [Optimal](https://www.optimalworkshop.com/product/tree-testing) and [Lyssna](https://www.lyssna.com/features/tree-testing/) document tree tests and path reports. [First-click tests](https://www.lyssna.com/features/first-click-testing/) show where readers start on a layout, not whether they finish. These are vendor descriptions, not evaluations of cost or privacy. Use synthetic material and obtain consent before recording or sharing participant data.
 
 This borrows from [moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) and [on-call practice exercises](https://sre.google/workbook/on-call/). A field guide can teach someone which evidence to seek. It can’t replace the studio’s own runbook for a particular incident.

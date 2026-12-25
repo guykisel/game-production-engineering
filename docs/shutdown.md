@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Operations]
 
 # Failure rates when no builds run
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/shutdown.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/shutdown.md)
 
 An unavailable [build farm](game/build-farms.md) can report zero failed builds. With no completed runs, the failure rate per completed run is undefined. A separate count of requests can show who is still waiting.
 

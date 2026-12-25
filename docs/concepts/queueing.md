@@ -5,7 +5,7 @@ defines: [queuing, queueing, utilization, queue]
 
 # The queueing rule of thumb
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/queueing.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/queueing.md)
 
 **As a busy resource runs out of spare capacity, a small increase in utilization can cause a large increase in waiting.** With variable demand, the last few percent of idle time may be what lets a worker catch up after a burst.
 

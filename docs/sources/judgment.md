@@ -4,7 +4,7 @@ tags: [Reference, Systems, Collaboration]
 
 # Essays on complexity and engineering judgment
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/judgment.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/judgment.md)
 
 These essays offer different views on software complexity, failure and the work of coordinating teams. Their examples do not establish how often a problem occurs in game development.
 

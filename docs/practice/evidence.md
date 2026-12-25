@@ -4,7 +4,7 @@ tags: [Explainer, Measurement, Verification]
 
 # Checking data before drawing conclusions
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/evidence.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/evidence.md)
 
 Check what one row represents and which events are missing. A 90% pass rate for individual checks may describe a different result from the pass rate for changes.
 

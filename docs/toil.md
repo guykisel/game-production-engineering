@@ -4,7 +4,7 @@ tags: [Worked example, Operations, Economics]
 
 # Recurring recovery work and prevention
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/toil.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/toil.md)
 
 Repeated recovery costs time and interrupts other work. Both the number of interruptions and their duration matter.
 

@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Operations]
 
 # Writing a build engineer job description
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/hiring.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/hiring.md)
 
 Define which systems the engineer will maintain, what decisions they can make and when they will be on call. Build performance, worker availability and package delivery can fall under the same job title.
 

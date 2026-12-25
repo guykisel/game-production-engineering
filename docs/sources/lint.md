@@ -4,7 +4,7 @@ tags: [Reference, Verification, Content]
 
 # Static checks for game assets
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/lint.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/lint.md)
 
 A source check can find some missing asset references before the packaging stage. Other failures require inspection of the built game.
 

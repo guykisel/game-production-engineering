@@ -4,7 +4,7 @@ tags: [Explainer, Playtesting, Economics]
 
 # The game studio as a factory
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/factory.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/factory.md)
 
 The factory analogy distinguishes **designing a game** from **maintaining the systems used to produce it**. In car manufacturing, the second responsibility includes the assembly line and its robots. In game development, it includes the tools that export assets, build the game, install it on devices and reset test sessions.
 

@@ -1,6 +1,6 @@
 # Describing a game project
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/index.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/index.md)
 
 [A–Z glossary](../glossary.md) for quick definitions · [Reference catalog](../concepts/index.md) for why each idea matters
 

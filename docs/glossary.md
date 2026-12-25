@@ -1,6 +1,6 @@
 # A–Z glossary
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/glossary.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/glossary.md)
 
 These are the meanings used in this guide. Follow a term for examples and other uses. To find an idea by the problem it solves, try the [reference catalog](concepts/index.md).
 

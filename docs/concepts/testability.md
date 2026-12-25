@@ -5,7 +5,7 @@ defines: [testability, controllability, observability]
 
 # Testability
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/testability.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/testability.md)
 
 Testability depends on the ability to set up the conditions for a test and observe the result.
 

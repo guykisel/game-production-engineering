@@ -4,7 +4,7 @@ tags: [Explainer, Systems, Collaboration]
 
 # Handoffs between production systems
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/arrows.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/arrows.md)
 
 A production workflow can span several tools and teams. A delay in one tool can result from a decision made by another.
 

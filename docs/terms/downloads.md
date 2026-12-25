@@ -5,7 +5,7 @@ defines: [download size, installed size, patch size, patch download, peak additi
 
 # Download, install and patch sizes
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/downloads.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/downloads.md)
 
 Download size measures transferred data. Installation can require more free space than the final installed size.
 

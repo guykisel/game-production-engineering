@@ -4,7 +4,7 @@ tags: [Explainer, Playtesting]
 
 # Playtest builds
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/playtests.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/playtests.md)
 
 A playtest build is a particular version of the game prepared for a session. Its usefulness depends on what the group came to try.
 

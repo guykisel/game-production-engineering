@@ -4,7 +4,7 @@ tags: [Worked example, Economics, Collaboration]
 
 # Delayed builds and QA schedules
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/qa-shift.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/qa-shift.md)
 
 A late build can block part of a test plan without leaving the whole group idle. Record which checks still need the missing candidate.
 

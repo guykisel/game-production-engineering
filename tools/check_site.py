@@ -47,14 +47,14 @@ def check(root):
         html = page.read_bytes()
         source = sources[slug]
         raw = source.read_text(encoding='utf-8')
-        if '> **AI-generated draft**' in raw:
+        if '> **AI-generated' in raw:
             edit = ('https://github.com/guykisel/game-production-engineering/edit/main/'
                     + source.relative_to(root).as_posix())
-            notice = ('> **AI-generated draft** · Human edits and rewrites welcome. '
+            notice = ('> **AI-generated** · Edits welcome. '
                       f'[Edit this page on GitHub]({edit})')
             if (not re.search(r'^# [^\n]+\n\n' + re.escape(notice) + r'$', raw, re.M)
                     or raw.count(notice) != 1
-                    or b'<strong>AI-generated draft</strong>' not in html
+                    or '<strong>AI-generated</strong> · Edits welcome.'.encode() not in html
                     or f'href="{edit}">Edit this page on GitHub</a>'.encode() not in html):
                 raise ValueError(f'Check draft notice and edit destination: {source}')
         if (b'href="https://creativecommons.org/licenses/by/4.0/"' not in html

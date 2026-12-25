@@ -4,7 +4,7 @@ tags: [Worked example, Playtesting]
 
 # Playtest build readiness
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/playtest.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/playtest.md)
 
 A session can run on time without testing the intended change. Readiness depends on the installed version and whether the session reaches the relevant part of the game.
 

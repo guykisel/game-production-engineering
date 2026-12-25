@@ -4,7 +4,7 @@ tags: [Reference, Collaboration, Builds]
 
 # Build, CI, DevOps, tools and release job descriptions
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/jobs.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/jobs.md)
 
 Job titles alone give limited information about responsibility. Two build engineers may work on different parts of a pipeline, while a backend programmer may operate [CI](../concepts/ci.md).
 

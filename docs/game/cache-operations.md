@@ -5,7 +5,7 @@ defines: [DDC, Derived Data Cache]
 
 # Shared cache operation and diagnosis
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/cache-operations.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/cache-operations.md)
 
 The client may skip the [cache](../concepts/cache.md) or spend longer transferring the result than rebuilding it. The request log and transfer duration distinguish these cases.
 

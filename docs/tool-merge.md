@@ -4,7 +4,7 @@ tags: [Worked example, Collaboration, Delivery, Verification]
 
 # Scale errors after an exporter update
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/tool-merge.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/tool-merge.md)
 
 A clean source merge does not establish that two tools agree on units. A difference between meters and centimeters can change an animation’s scale by a factor of 100.
 

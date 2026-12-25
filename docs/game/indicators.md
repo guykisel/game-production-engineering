@@ -4,7 +4,7 @@ tags: [Explainer, Measurement, Operations]
 
 # Build farm measurements
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/indicators.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/indicators.md)
 
 A [preflight](../preflight.md) check provides useful feedback when it returns a trustworthy result in time to act. A correct rejection can be as useful as a pass.
 

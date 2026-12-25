@@ -5,7 +5,7 @@ defines: [emergent work]
 
 # Capacity planning for support and maintenance
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/operations.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/operations.md)
 
 Capacity planning for project work includes the time needed for support and small fixes. Unrecorded calls about stuck test devices can account for gaps between a plan and the work completed.
 

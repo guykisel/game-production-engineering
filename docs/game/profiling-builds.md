@@ -4,7 +4,7 @@ tags: [Explainer, Builds, Measurement, Economics]
 
 # Profiling C++ builds
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/profiling-builds.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/profiling-builds.md)
 
 Separate compiler time from the time spent waiting for a worker. Then check whether [compilation](code-builds.md) delays the result the team needs.
 

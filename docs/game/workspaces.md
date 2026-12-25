@@ -5,7 +5,7 @@ defines: [derived data]
 
 # Game workspaces and derived data
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/workspaces.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/workspaces.md)
 
 Two [workspaces](../terms/worker.md) at the same revision can take very different amounts of time to open a level. One may already have platform-specific shader data. The other may have to fetch or generate it.
 

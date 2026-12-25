@@ -4,7 +4,7 @@ tags: [Explainer, Operations, Supply chain]
 
 # Verifying urgent release requests
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/trusted-requests.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/trusted-requests.md)
 
 **Verify the request through a trusted route you already know before using privileged access.** The message could come from a compromised account. Or the lead might really be asking, but referring to a different candidate or audience.
 

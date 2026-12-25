@@ -4,7 +4,7 @@ tags: [Worked example, Economics]
 
 # Shared and project-specific production tools
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sharing.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sharing.md)
 
 Teams can share implementation and maintenance costs without sharing every rule, configuration or release decision.
 

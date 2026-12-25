@@ -5,7 +5,7 @@ defines: [queue overload, Lindley’s equation]
 
 # Queue overload and Lindley’s equation
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/lindley.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/lindley.md)
 
 Unfinished work carries over. Unused capacity doesn’t. A machine idle at noon can’t spend that spare hour at 2 p.m.
 

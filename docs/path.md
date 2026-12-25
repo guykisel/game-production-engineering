@@ -4,7 +4,7 @@ tags: [Worked example, Builds]
 
 # Critical path in a game build
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/path.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/path.md)
 
 Shortening [compilation](game/code-builds.md) may leave packaging time unchanged when packaging also waits for a longer content [cook](game/content-builds.md).
 

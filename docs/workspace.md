@@ -4,7 +4,7 @@ tags: [Worked example, Workspaces, Capacity]
 
 # Worker readiness and setup time
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workspace.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workspace.md)
 
 A worker that starts later can finish earlier if it already has the required files and tools.
 

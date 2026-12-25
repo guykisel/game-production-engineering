@@ -4,7 +4,7 @@ tags: [Worked example, Playtesting, Measurement]
 
 # Time to useful feedback
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/loop.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/loop.md)
 
 A feedback loop ends when someone can act on the result. A completed job can still leave the person waiting for a notification or an explanation.
 

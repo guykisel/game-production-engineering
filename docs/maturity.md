@@ -5,7 +5,7 @@ defines: [maturity matrix, capability assessment]
 
 # Game production engineering maturity matrix
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/maturity.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/maturity.md)
 
 The matrix describes evidence for a specific capability, such as getting a change onto a console by a deadline. It does not assign a single score to a studio.
 

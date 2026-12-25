@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Measurement]
 
 # Build latency and throughput
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flow.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flow.md)
 
 A change can reduce the time each build spends in the system without increasing the number of builds completed per hour.
 

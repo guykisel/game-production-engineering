@@ -4,7 +4,7 @@ tags: [Worked example, Economics]
 
 # Marginal returns on optimization
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/margin.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/margin.md)
 
 The value of the next improvement depends on the delay or resource constraint that remains after earlier changes.
 

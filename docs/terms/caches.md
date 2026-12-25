@@ -5,7 +5,7 @@ defines: [cache, caches, compiler cache, build cache, dependency cache]
 
 # Types of cache
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/caches.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/caches.md)
 
 A cache stores results or data for reuse. The type of cache determines what gets reused and what still has to run.
 

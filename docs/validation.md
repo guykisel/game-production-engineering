@@ -4,7 +4,7 @@ tags: [Worked example, Verification]
 
 # Validation of automated checks
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/validation.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/validation.md)
 
 Before a check blocks submissions, measure which defects it detects and which valid changes it rejects.
 

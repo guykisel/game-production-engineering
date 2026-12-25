@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Measurement]
 
 # Cloud GPU tests and player hardware
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/client-performance.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/client-performance.md)
 
 Cloud tests can show performance changes between revisions on the same setup. Estimates for player hardware require evidence from representative devices.
 

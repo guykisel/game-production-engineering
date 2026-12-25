@@ -4,7 +4,7 @@ tags: [Reference, AI, Verification]
 
 # Checking AI-generated reference material
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/writing.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/writing.md)
 
 An AI-generated article needs checks at the level of individual claims. A citation can support only part of a sentence. Two sources may describe the same incident.
 
@@ -45,6 +45,16 @@ These examples come from reading the linked implementations. They don’t establ
 - [alex](https://github.com/get-alex/alex/blob/9a57595d1050d8fff99dc073670ee2bb41c925f6/index.js) passes extracted prose to language checks for exclusionary terms and profanity. A quotation, a diagnostic message and editorial guidance can require different responses to the same word.
 
 For this guide, an editor can use scores to select paragraphs for inspection. Keep wording that conveys a necessary distinction, such as “Count distinct changes, not just jobs.” A style match does not establish authorship.
+
+## Testing whether readers can use an answer
+
+A reader can find the intended page and still choose the wrong action. In [Digital.gov’s paraphrase testing example](https://digital.gov/guides/plain-language/test/paraphrase-testing/), readers described a letter as clear, but several would have acted differently from what the writer intended.
+
+- **Finding an answer.** [GOV.UK’s moderated testing guide](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) recommends tasks that do not give away the route. Let readers choose search or navigation. [Tree testing](https://www.nngroup.com/articles/tree-testing/) isolates category labels and hierarchy. It leaves out search, page layout and the article itself.
+- **Interpreting an answer.** [Nielsen Norman Group’s content testing guidance](https://www.nngroup.com/articles/testing-content-websites/) recommends people familiar with the problem. Ask them to explain the result in their own words and identify the passage they would send to a colleague.
+- **Using an answer.** Change one fact. For example, a previous build launches but lacks the level under test. A reader who recommends it for a launch check may correctly reject it for the playtest. [GOV.UK’s benchmarking guidance](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service) distinguishes completion, abandonment, mistaken success and confidence.
+
+[W3C recommends involving people with disabilities](https://www.w3.org/WAI/test-evaluate/involving-users/) alongside standards checks. A successful session with one setup does not establish accessibility for other readers.
 
 [How this guide works](../scope.md) · [Source trails](index.md)
 

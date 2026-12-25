@@ -5,7 +5,7 @@ defines: [CD, continuous delivery, continuous deployment]
 
 # Continuous delivery and deployment
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/cd.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/cd.md)
 
 Continuous delivery keeps software ready to release on demand. Continuous deployment goes further by automatically releasing changes that pass the pipeline. The abbreviation CD can mean either.
 

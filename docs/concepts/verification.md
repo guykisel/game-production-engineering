@@ -5,7 +5,7 @@ defines: [verification, validation]
 
 # Verification and validation
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/verification.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/verification.md)
 
 In systems engineering, **verification** asks whether specified requirements were met. **Validation** asks whether the result meets the needs of its intended use.
 

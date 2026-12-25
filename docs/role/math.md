@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Builds]
 
 # Statistics and mathematics for build engineers
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/math.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/math.md)
 
 Statistics help build engineers interpret reports. A comparison depends on which jobs ran, which results are missing and how the workload changed.
 

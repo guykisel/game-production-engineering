@@ -4,7 +4,7 @@ tags: [Explainer, Content, Verification, Workspaces]
 
 # Diagnosing stale content in a game build
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/stale-content.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/stale-content.md)
 
 Keep the failing package for comparison. Start at the device and work backwards until the installed data differs from the expected version.
 
@@ -16,6 +16,8 @@ For example, the editor shows an updated blue sign while a console still display
 2. **What shipped in that package?** Look up the sign’s asset identifier in the package inventory. Inspect the actual target variant if possible. A matching filename doesn’t prove the pixels changed. If the right asset is present, check which material and variant the game selected.
 3. **What reached staging?** If the package contains red, inspect the corresponding cooked output. Blue in the cook but red in the package? Check the [selection rules](selection.md), staging path and packaging inputs. Two jobs may be [sharing an output directory](../terms/worker.md).
 4. **What did the cook read?** Check the source revision, imported asset, target profile and tool version. Was conversion skipped, restored from a cache or executed? Those are [different paths](incremental.md).
+
+The steps above describe boundaries in the data flow. Engines can combine them or use different names. Check the [texture import or cook settings](content-builds.md#texture-settings-by-engine) and the [export or build profile](packaging.md#engine-workflows) that produced this package.
 
 For Unreal, [Asset Audit and chunk assignments](https://dev.epicgames.com/documentation/en-us/unreal-engine/cooking-content-and-creating-chunks-in-unreal-engine) can help trace where content is meant to go. They don’t tell you what a particular console mounted. If you can’t inspect a boundary, record it as unknown.
 

@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Verification]
 
 # Users of the production pipeline
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/customers.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/customers.md)
 
 People who depend on a build include those waiting for it and those who trigger work indirectly through an editor.
 

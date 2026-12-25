@@ -1,6 +1,6 @@
 # Purpose and scope
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/scope.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/scope.md)
 
 Game production engineering covers the systems used to make, test, deliver and support games. This guide describes those systems for people who operate them and people who depend on them.
 
@@ -9,6 +9,10 @@ Game production engineering covers the systems used to make, test, deliver and s
 Some of this knowledge lives in engine manuals. Some turns up in talks, articles and conversations when a team has to solve a particular problem. The aim here is to connect those pieces, explain the handoffs and give people a way to translate between teams’ vocabularies.
 
 Start with what practitioners using different tools can broadly agree on. Where practices differ, describe the conditions that make each one reasonable. A [local definition](terms/index.md) is a reading aid, not a proposed industry standard.
+
+## Engine and tool differences
+
+Build steps, defaults and output files vary by engine, tool version, target platform and project settings. For example, a [content build](game/content-builds.md) may convert a texture during import or during a later cook. The engine guides linked beside each example describe the specific procedure. Check the version and configuration used by the project before applying it.
 
 ## Similar terms {#put-the-useful-check-first}
 
@@ -36,7 +40,7 @@ A term earns a page when two plausible meanings would change a decision. Otherwi
 
 [References](concepts/index.md) define terms and link to sources. [Game systems](index.md#game-production-systems) describe how the parts work together. [Worked examples](cases.md) illustrate a result under stated assumptions.
 
-The guide is independent, incomplete and open to correction. A generated draft hasn’t yet had a human take responsibility for its wording or conclusions.
+The guide is independent, incomplete and open to correction. The AI-generated notice marks a page awaiting human review and acceptance.
 
 See [how agents can help draft a page](sources/writing.md) and [how to read the evidence](sources/index.md#how-to-read-the-evidence). A human decides whether to accept the result.
 

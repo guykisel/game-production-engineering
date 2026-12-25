@@ -4,7 +4,7 @@ tags: [Reference, Capacity, Measurement, Operations]
 
 # Build farm capacity and waiting time
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/capacity.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/capacity.md)
 
 Average CPU use can hide a queue for a scarce worker type. The sources below describe different parts of the wait.
 

@@ -4,7 +4,7 @@ tags: [Reference, Verification, Playtesting]
 
 # Test accounts and first-time player state
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/accounts.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/accounts.md)
 
 A new sign-in does not necessarily create a new player profile. A device may retain a token and the service may load saved progress.
 

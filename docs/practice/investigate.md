@@ -4,7 +4,7 @@ tags: [Explainer, Measurement, Collaboration]
 
 # Investigating slow workflows
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/investigate.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/investigate.md)
 
 Compare a slow attempt with an ordinary one. Record how long each step takes, how often it runs and whether it blocks other work.
 

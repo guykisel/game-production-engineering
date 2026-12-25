@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Capacity]
 
 # Console test lab capacity
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/console-lab.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/console-lab.md)
 
 A console reserved during compilation is unavailable for testing. Installation time and reservations left behind by cancelled jobs can also reduce capacity.
 

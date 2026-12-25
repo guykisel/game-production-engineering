@@ -4,7 +4,7 @@ tags: [Reference, Verification, Systems]
 
 # Matchmaking, allocation and connection
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/matchmaking.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/matchmaking.md)
 
 Selecting players, assigning a server and connecting clients are separate operations. Each can succeed while the next fails.
 

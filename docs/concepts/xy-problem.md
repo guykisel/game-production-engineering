@@ -5,7 +5,7 @@ defines: [XY problem]
 
 # The XY problem
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/xy-problem.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/xy-problem.md)
 
 The [XY problem](https://xyproblem.info/) is asking for help with an attempted solution (Y) without explaining the problem it’s meant to solve (X). It’s easy to do from either side of the conversation. The person answering can get just as invested in figuring out Y.
 

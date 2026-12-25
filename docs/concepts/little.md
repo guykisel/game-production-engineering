@@ -4,7 +4,7 @@ tags: [Model, Capacity, Measurement]
 
 # Little’s law
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/little.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/little.md)
 
 **L = λW** relates long-run averages in a stable system: number of items inside, arrival rate into the system and time spent inside. Count the same items across the same boundaries. Queue length alone excludes items already in service.
 

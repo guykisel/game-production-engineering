@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Workspaces]
 
 # Startup costs for temporary build workers
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/elastic.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/elastic.md)
 
 A new machine contributes capacity once it can run the required work. Provisioning, downloads and setup can consume most of a short peak in demand.
 

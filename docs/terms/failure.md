@@ -5,7 +5,7 @@ defines: [build failure, correct rejection, false positive, false negative, esca
 
 # Build failure, rejection and escape
 
-> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/failure.md)
+> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/failure.md)
 
 A red job tells you how a tool classified a run. To interpret it, ask separately **what happened to the candidate** and **whether the check worked**.
 
