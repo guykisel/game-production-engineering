@@ -22,6 +22,10 @@ Each row follows one subject across the guide. Start wherever the material is us
 | Economics | [Marginal analysis](concepts/marginal.md) | [Pipeline operations](game/operations.md) | [Break-even analysis](value.md) |
 | AI | [Static analysis](concepts/static.md) | [Integration](game/integration.md) | [Agent feedback](agent-feedback.md) |
 
+## Working together
+
+[Start with your situation](start.md) · [Identifying stakeholders](practice/stakeholders.md) · [Talking across disciplines](practice/talk.md) · [Planning cover](practice/cover.md)
+
 ## More routes through the guide
 
 | Topic | Established concept | Game system | Application |

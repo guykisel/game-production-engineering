@@ -8,6 +8,18 @@ extra_javascript = ["assets/decision.js"]
 extra_css = ["assets/decision.css"]
 nav = [
   { "Field guide" = "index.md" },
+  { "Start with your situation" = [
+    "start.md",
+    "practice/incident.md",
+    "practice/after.md",
+    "practice/investigate.md",
+    "practice/evidence.md",
+    "practice/stakeholders.md",
+    "practice/talk.md",
+    "practice/pressure.md",
+    "practice/cover.md",
+    "practice/launch.md",
+  ] },
   "scope.md",
   "decision.md",
   "maturity.md",
@@ -30,6 +42,7 @@ nav = [
     "sources/measurement.md",
     "sources/agents.md",
     "sources/tools.md",
+    "sources/people.md",
     "sources/writing.md",
   ] },
   { "Terminology" = [
@@ -134,6 +147,7 @@ nav = [
       "concepts/traces.md",
       "concepts/verification.md",
       "concepts/testability.md",
+      "concepts/traps.md",
       "concepts/xy-problem.md",
       "concepts/measurement.md",
       "concepts/goodharts-law.md",

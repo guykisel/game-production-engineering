@@ -17,6 +17,8 @@ Did a change safely move more work onto the quick path? Or did full builds stop 
 
 ![Quick: 5 to 6 minutes. Full: 25 to 26. Increasing the quick share from 20 to 80 percent dropped the mean from 21 to 10.](figures/mix.svg)
 
+[Check the data behind a conclusion](practice/evidence.md)
+
 ## Background
 
 [Goal, question, metric](concepts/measurement.md) · [When a failure rate rises](failure-rate.md)

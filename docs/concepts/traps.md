@@ -1,0 +1,36 @@
+---
+tags: [Reference, Systems, Collaboration]
+defines: [Einstellung effect, law of the instrument, Maslow’s hammer, attribute substitution, Type III error, solution-first thinking, premature optimization, Chesterton’s fence, yak shaving, bike-shedding, bikeshedding, Parkinson’s law of triviality]
+---
+
+# How did we get so good at solving the wrong problem?
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+“We need a faster build farm.” Maybe we do. But what if the preview button requests a release package, or the artist spends most of the wait trying to borrow a device?
+
+The [XY problem](xy-problem.md) describes how the proposed solution can become the question. These other ideas help us ask **how we got there**. Use them to examine your own reasoning, not to diagnose a colleague.
+
+## Why this solution?
+
+| Idea | What it might look like here | A question to try |
+| --- | --- | --- |
+| Einstellung effect | More workers helped last time. We keep exploring ways to add them and overlook a preview path that skips packaging. | If we couldn’t buy another worker, what would we try? |
+| Law of the instrument, or Maslow’s hammer | We know how to run distributed builds, so every delay becomes a distribution problem. | Which part of the wait could this tool actually change? |
+| Solution-first thinking | We’ve picked a dashboard and are now looking for reasons the art team needs one. | What decision can’t the artist make today? |
+| Premature optimization | We tune header parsing before checking whether the artist’s edit triggers compilation. | Does the [expensive operation](../game/profiling-builds.md) run on this path? |
+
+## Did the question change?
+
+**Attribute substitution** is a model of judgment. Without noticing, we may answer an easier question instead. “Can artists iterate quickly?” becomes “Are the builds I remember fast?” Deliberately using build time as a limited proxy is different. State what it leaves out.
+
+**Type III error** has several meanings. In the problem-framing sense, imagine a careful, correct analysis of compiler throughput commissioned to explain a delay that occurs entirely *after* compilation. The calculation can be right and the problem choice wrong.
+
+## Where did the meeting go?
+
+- **Bike-shedding** (Parkinson’s law of triviality): we spend the meeting choosing colors for the status page and leave without deciding who responds to a failed release. If the colors make the warning unreadable, that detail matters. Ask what it changes for the reader.
+- **Yak shaving:** to reproduce a missing icon, we decide to rebuild the editor, which needs a new SDK, which needs a worker image update. Could we inspect the existing package first? Some chains really are necessary. Keep the original goal visible.
+- **Chesterton’s fence:** before deleting the slow validation step, find the failure it was meant to catch. Does that failure still matter? Can a cheaper check catch it? Understanding a constraint doesn’t oblige us to keep it forever.
+
+[Evidence, origins and limits](../sources/people.md) · [Look for contrary evidence](../practice/evidence.md) · [Ask why without stopping at one cause](../practice/after.md)

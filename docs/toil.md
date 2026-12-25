@@ -15,6 +15,8 @@ A faster reset can still be worth building. It can also leave the same person do
 
 If one bad input accounts for most resets, compare a better reset button with rejecting that input before it reaches the worker. Count the work the rejection creates for the person submitting it.
 
+[Work pressure](practice/pressure.md) · [Handing off before vacation](practice/cover.md)
+
 ## Background
 
 [Operating a game pipeline](game/operations.md) · [Operational toil](concepts/toil.md)

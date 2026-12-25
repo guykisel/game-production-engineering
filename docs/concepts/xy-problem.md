@@ -20,4 +20,6 @@ If they’ve already isolated a bad entry, help with that. If they haven’t, [c
 
 When asking for help, try including one alternative you’ve ruled out and how you checked. “The device loaded the right package, but the staged file was already red” gives the next person somewhere to start.
 
+[Other ways to solve the wrong problem](traps.md) · [How to ask for help](../practice/talk.md)
+
 [Is C++ compilation the right thing to optimize?](../game/profiling-builds.md) · [Would another worker save the playtest?](../workers.md)

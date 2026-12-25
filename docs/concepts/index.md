@@ -11,6 +11,7 @@ Short definitions and sources for established concepts. Each entry links to the 
 
 | If you’re asking… | Start here | What kind of claim? |
 | --- | --- | --- |
+| Why do we keep trying the same fix? | [Familiar solutions and other traps](traps.md) | Research and informal analogies |
 | Am I asking about a proposed fix instead of the problem? | [XY problem](xy-problem.md) | Troubleshooting heuristic |
 | Why are waits growing so fast? | [Queueing rule of thumb](queueing.md) | Approximate intuition; exact numbers for a specific model |
 | When will the backlog clear? | [Lindley’s recursion](lindley.md) | Queue accounting for successive arrivals or batches |

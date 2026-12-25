@@ -7,6 +7,8 @@ tags: [Worked example, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+**Dealing with an outage right now?** [Start with the first update and safe next steps](practice/incident.md).
+
 If nothing about the outage changes except who needs the service right now, should the response change? Check who already has a usable copy and whether the next session depends on a fix they don’t have yet.
 
 The distribution service is down. On Tuesday the test group already has the right package. On Wednesday the group is waiting for a fix to a crash that blocks the entire session.

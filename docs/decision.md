@@ -11,6 +11,8 @@ tags: [Explainer, Systems, Measurement, Economics]
 
 Pick one [symptom](cases.md#what-can-i-check-first) or one row of the [maturity matrix](maturity.md). Work through the questions below. Stop if the current behavior is good enough. A decision to leave it alone is useful if you know what would make you reconsider.
 
+If the problem is still vague, [follow one attempt](practice/investigate.md). If you already have a conclusion, [try to overturn it](practice/evidence.md#what-could-change-my-mind) before committing time.
+
 ## Decision record
 
 Copy these prompts into your own notes or use the browser worksheet. The worksheet keeps entries on this page only. **Download before leaving.** Continue in your own editor at the follow-up. Keep credentials, private logs and sensitive operational details out of the form.

@@ -9,6 +9,8 @@ tags: [Explainer, Collaboration, Verification]
 
 Who’s missing from the list if you count only people who press the Build button? A designer may trigger a cook without ever opening CI. A tester can spend the morning waiting for it without submitting anything.
 
+[Who else is affected if we change the pipeline?](../practice/stakeholders.md) · [How to explain the problem](../practice/talk.md)
+
 A designer changes the warning before a bridge collapses. Several people need an answer about that same change.
 
 | Person | Decision | Useful evidence |

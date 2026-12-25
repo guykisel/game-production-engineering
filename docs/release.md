@@ -17,6 +17,8 @@ Before widening availability, decide what result would stop the rollout. Can you
 
 A [prototype](terms/phase.md) can test one client. A [release](terms/release.md) has to account for the versions still in use.
 
+[Preparing an R&D team for real players](practice/launch.md)
+
 ## Background
 
 [Crossplay](crossplay.md) · [Staged rollouts](rollout.md)
