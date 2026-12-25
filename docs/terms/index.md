@@ -3,6 +3,8 @@
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+[A–Z glossary](../glossary.md) for quick definitions · [Reference catalog](../concepts/index.md) for why each idea matters
+
 “An indie game in beta” tells you surprisingly little about the build it needs tomorrow. Start with whichever detail changes the decision. These are conventions for this guide, not an industry standard.
 
 | Dimension | Example description | Where the distinction matters |

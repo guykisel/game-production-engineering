@@ -8,7 +8,11 @@ defines: [critical path]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-The longest chain of dependent tasks determines the earliest possible finish for a fixed schedule of prerequisites and durations with sufficient resources. Several paths can tie. Resource constraints can delay the actual finish.
+The **critical path** is the longest chain of tasks that have to run in order. If you speed up a task outside that chain, the finish time can stay the same. Several paths can tie. This assumes enough resources to run independent tasks together.
+
+![Preparation takes four minutes. An eight-minute compile runs beside a fifteen-minute cook. The five-minute packaging step waits for both. Halving compilation leaves the total at 24 minutes.](../figures/path.svg)
+
+[Check what happens if the tasks share a disk](../path.md).
 
 ## References
 

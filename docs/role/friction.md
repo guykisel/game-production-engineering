@@ -7,9 +7,11 @@ tags: [Worked example, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Maybe the workflow is fine. Maybe people stopped using it. Or maybe somebody arrives early every day to make sure it works. A count of support tickets won’t tell you which.
+**Ask what people do to keep the work moving.** A quiet support queue can mean the tool works well, people gave up on it or someone quietly fixes it every morning.
 
 Ask the people preparing a playtest: **“What do you do before everyone else gets here?”**
+
+![Help me help you. An artist says the preview works fine. Asked to show how, they start by copying six files by hand every time.](../figures/help.svg)
 
 ## The playtest still starts on time
 

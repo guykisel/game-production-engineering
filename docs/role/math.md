@@ -7,9 +7,9 @@ tags: [Worked example, Measurement, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“The median build went from three minutes to seventeen.” Did a step get slower? Did more people start running the long build? Or did some of the short jobs disappear from the report?
+**Start with statistics.** Before trusting a build report, check which jobs went into it, which are missing and how much they vary.
 
-Start with **statistics**. Before drawing conclusions about a build system, find out which operations generated the observations, which are missing and how much they vary.
+“The median build went from three minutes to seventeen.” Did a step get slower? Did more people start running the long build? Or did some short jobs disappear from the report?
 
 ## A fourteen-minute regression with no slower builds
 

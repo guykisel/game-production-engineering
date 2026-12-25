@@ -33,6 +33,7 @@ nav = [
   "scope.md",
   "decision.md",
   "maturity.md",
+  "glossary.md",
   "topics.md",
   { "Source trails" = [
     "sources/index.md",
@@ -107,6 +108,7 @@ nav = [
     { "Operating the pipeline" = [
       "game/customers.md",
       "game/assessment.md",
+      "game/trusted-requests.md",
       "game/live-access.md",
       "game/operations.md",
       "game/build-system-sdlc.md",
@@ -161,6 +163,7 @@ nav = [
       "concepts/verification.md",
       "concepts/testability.md",
       "concepts/traps.md",
+      "concepts/preparedness.md",
       "concepts/xy-problem.md",
       "concepts/measurement.md",
       "concepts/goodharts-law.md",

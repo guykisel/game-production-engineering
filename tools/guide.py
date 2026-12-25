@@ -30,7 +30,7 @@ they this those three through time to try two up us use using was we well what w
 where whether which while who why will with without would you your""".split())
 BLOCKS = {'p', 'th', 'td', 'li', 'pre', 'code', 'h1', 'h2', 'h3'}
 SKIP = {'pre', 'code', 'script', 'style'}
-CATALOGS = {'index', 'cases', 'topics'}
+CATALOGS = {'index', 'cases', 'topics', 'glossary', 'start'}
 
 
 def words(text):

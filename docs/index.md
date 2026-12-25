@@ -7,6 +7,8 @@ A field guide to **game DevOps and game production engineering** for people who 
 
 The goal is to collect what practitioners can broadly agree on, explain where practices differ and untangle terms like [build](terms/build.md) that mean different things across tools and teams. [How the guide works and why we choose local definitions](scope.md#why-pick-a-definition)
 
+[A–Z glossary](glossary.md) · [Concepts and when to use them](concepts/index.md) · [Find a problem](start.md)
+
 [What does a game production engineer do?](role/index.md) · [Writing a job description](role/hiring.md)
 
 - **Evaluating AI tools?** [When does faster coding mean earlier feedback from players?](agent-impact.md)

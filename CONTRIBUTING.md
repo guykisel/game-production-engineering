@@ -26,6 +26,8 @@ Write the point in your own words. If you use an assistant, ask for [format and 
 ## Add a page
 
 Choose a [layer](GRAPH.md): external reference, game system or worked case. Link to the next layer using ordinary relative Markdown links.
+Lead with what the reader needs to know or do. Explain technical terms in plain language and keep the important caveat with the answer.
+
 Add the page to its layer’s index and `zensical.toml`. Label generated prose with a `> [!WARNING]` line followed by `> **Generated draft · needs rewrite**` below the title.
 Keep that marker on existing drafts when making small fixes. Choose one page type and the most useful topic tags from the [topic guide](docs/topics.md). No generated HTML belongs in a pull request.
 

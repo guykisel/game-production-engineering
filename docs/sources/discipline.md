@@ -13,7 +13,7 @@ A job ad tells you what an employer chose to ask for. It can’t tell you what i
 
 ## Six titles containing “build”
 
-A snapshot of [Riot Games’ public listings](https://www.riotgames.com/en/work-with-us#search=build) on December 24, 2026. These are four comparisons within one employer, not six independent accounts of industry practice. Listings can expire.
+These [Riot Games listings](https://www.riotgames.com/en/work-with-us#search=build) show how one employer divides the work. They aren’t independent evidence of industry practice.
 
 - **Build Platforms:** the [senior](https://www.riotgames.com/en/j/8434994) and [staff](https://www.riotgames.com/en/j/8011859) descriptions both include investigating bottlenecks across developer workflows, multi-month initiatives and a support rotation. Compare independent technical decisions with setting direction for a team.
 - **Automation and Build Systems:** both [senior](https://www.riotgames.com/en/j/8293711) and [staff](https://www.riotgames.com/en/j/7959470) mention distributed automation and troubleshooting live service issues on call. Don’t infer the hours or assume a support rotation elsewhere has identical duties.

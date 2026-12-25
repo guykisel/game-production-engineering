@@ -7,7 +7,7 @@ tags: [Worked example, AI, Measurement, Playtesting]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-What were people waiting for last time? A patch, a reviewer, a free console, or a chance to see someone play? If the work was waiting for a patch, a faster agent might save a session. If the patch was ready yesterday, something else has to change.
+**Time the whole trip from an idea to feedback.** Faster coding can save a playtest if the patch was the last thing people needed. If the patch was ready yesterday, check the wait for review, a free console or a chance to watch someone play.
 
 ## Same improvement, three outcomes
 

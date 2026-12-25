@@ -7,9 +7,9 @@ tags: [Worked example, Verification, Measurement, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A retry gets QA moving again. Yesterday, six people asked for help. Today, nobody did. Did the underlying problem go away, or did you stop hearing about it?
-
 If repeating the operation is safe and useful, keep the recovery. **Keep the first failure too.** A passing retry tells you the next attempt passed. It doesn’t tell you whether the first failure was a false alarm.
+
+A retry gets QA moving again. Yesterday, six people asked for help. Today, nobody did. Did the underlying problem go away, or did you stop hearing about it?
 
 ## Which problem should we take to which team?
 

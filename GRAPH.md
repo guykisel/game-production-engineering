@@ -38,7 +38,7 @@ Working backwards is useful too. A question about a missed playtest might uncove
 
 ## Editorial decisions
 
-A reader should be able to land on any page, learn one useful thing and leave. Put the main fact or distinction near the top. Link prerequisite terms instead of making the reader complete a sequence. Keep drafts short enough to rewrite. Split a page when its parts would be useful independently, not because it hit a word count.
+A reader should be able to land on any page, learn one useful thing and leave. Put the main fact or distinction in the first paragraph. Link prerequisite terms instead of making the reader complete a sequence. Keep drafts short enough to rewrite. Split a page when its parts would be useful independently, not because it hit a word count.
 
 | Proposed material | Where it belongs |
 | --- | --- |
@@ -50,12 +50,14 @@ A reader should be able to land on any page, learn one useful thing and leave. P
 
 A synthesis essay is a route through existing material, not a gate to it. A reader who knows game builds might need service operations explained. A service engineer might need the opposite. Avoid assumptions about either reader’s background.
 
+The [reference catalog](docs/concepts/index.md) gives each concept, term page and source trail a short explanation and reason to read. The [glossary](docs/glossary.md) gives quick meanings, not full articles. Add a catalog entry with a new reference. Add glossary entries when a reader might reasonably need a word explained. Link both to the same page.
+
 ## Evidence and voice
 
 - Prefer a primary source for a factual claim. Link it where the reader can see it. Say which product, version or population it covers when that changes the answer. A vendor manual shows what a tool can do; it doesn’t establish how common the practice is.
 - Distinguish an observation from a model, a hypothetical example and a judgment. State what would change the answer. A worked example can establish a possibility without estimating how often it happens.
-- On a question page, [challenge the premise](EDITING.md#opening-a-question-page) with specific alternatives. Which overlooked conditions would change the answer, and what evidence would distinguish them?
-- Before recommending a profiler or optimization, [check the premise](EDITING.md#before-recommending-an-optimization-tool). Show how to tell whether this is the right problem to work on, then give the practical method.
+- [Give the answer first](EDITING.md#opening-a-question-page), including any condition that makes it unsafe or wrong. Then test the premise: which alternatives matter and what would distinguish them?
+- For tool advice, [start with the cheapest useful check](EDITING.md#before-recommending-an-optimization-tool). Give the method and explain when another change would help more.
 - For an investment argument, compare the next change with an alternative, including doing nothing. Count maintenance, operation and displaced work. For an engineering change, say what to measure and what could get worse.
 - Prefer a concrete puzzle over a claim about what an entire industry gets wrong. Use plain language, preserve each author’s voice and stop when the point is clear. A figure should explain a distinction the reader might otherwise miss.
 - Treat practitioner observations as research leads. Look for independent public engineering reports, talks, incident reviews and issue discussions that document the same mechanism. Cite what happened, the setting and any relevant follow-up. Distinguish a reported symptom from a verified cause, and a documented case from a prevalence claim. Several retellings of one incident are one example.

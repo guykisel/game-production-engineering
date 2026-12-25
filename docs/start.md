@@ -9,6 +9,7 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 
 | Reader’s situation | Entry point |
 | --- | --- |
+| Someone wants me to make an urgent release change. | [Verify the request](game/trusted-requests.md) |
 | Something broke. Everyone’s upset. | [Coordinate the response and send a first update](practice/incident.md) |
 | The build is green but it crashes on launch. | [Find out what actually ran](role/index.md) |
 | The dashboard is green but QA is stuck. | [Follow one change across the handoffs](game/distributed-dependencies.md) |
@@ -24,6 +25,7 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 | Something feels wrong but I don’t know where to look. | [Walk through one real attempt](practice/investigate.md) |
 | We’re using the same word to mean different things. | [Find a term](terms/index.md#find-a-term) |
 | I’m stuck trying to make a particular solution work. | [Recover the original question](concepts/xy-problem.md) |
+| We prepared for a failure that never happened. | [Show what protection we gained](concepts/preparedness.md) |
 | We keep coming back to the same fix. | [Look for a familiar solution crowding out alternatives](concepts/traps.md) |
 | I have a pile of data. Where do I start? | [Work out what one row means](practice/evidence.md#i-have-a-table-of-results) |
 | How do I know I have the right data? | [Find an event the report can’t see](practice/evidence.md#is-this-the-right-data) |

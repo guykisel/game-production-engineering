@@ -7,6 +7,8 @@ tags: [Explainer, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+**Game production engineers build, operate and improve the systems people use to make, test and deliver games.** The aim is to give artists more time to make art and designers more chances to try an idea.
+
 “The build is green but it crashes on launch!”
 
 What went green? Did the build job produce a package, or did it also install and launch that package on the kind of machine QA is using? Are we even looking at the same version?
@@ -21,7 +23,7 @@ Now there are two decisions. Can the group use yesterday’s build? Only if it c
 
 The engineer adds a check that installs the package on a fresh test machine and starts the game. The report now distinguishes “packaged” from “reached the main menu.” That won’t tell anyone whether the level is fun. It gives the people who can answer that question a better chance to spend the afternoon playing it.
 
-**Game production engineers build, operate and improve the systems people use to make, test and deliver games.** If the team designs cars, think of the people who design, run and maintain the [factory and the robots on the assembly line](../factory.md). The idea is to leave artists more time to make art and designers more chances to try an idea.
+If the team designs cars, think of the people who design, run and maintain the [factory and the robots on the assembly line](../factory.md).
 
 Sometimes the job starts before anyone asks for help. [What are people quietly doing to keep the playtest on schedule?](friction.md)
 

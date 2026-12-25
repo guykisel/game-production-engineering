@@ -9,6 +9,8 @@ tags: [Explainer, Delivery, Operations, Supply chain]
 
 “Only release managers can deploy.” Can another team change the event rewards without deploying a client? Can a job publish something other than the candidate the release manager approved?
 
+[How to verify an urgent request before using privileged access](trusted-requests.md)
+
 ## Who can change the live game?
 
 Pick a recent release and a live change that didn’t go through the same path. Consider client packages, servers, content, configuration and flags. Follow the decision all the way to the destination.

@@ -68,17 +68,29 @@ If a person changes “always” to “sometimes” while an agent adds a citati
 
 ### Prose
 
-Start with a question someone might actually ask. “The editor shows blue. Why does the console still show red?” is more useful here than “Asset consistency is essential.” Name the people, inputs, tools and versions that change the answer. Explain specialist terms in passing, then link if there’s more to say.
+Use the [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/). Put the answer, decision or safe first action in the first paragraph. Include a caveat there if it changes the answer. Then give the example, explanation and supporting detail in decreasing order of importance. A reader who stops early should still get the point. Don’t save it for a reveal.
+
+Write like a colleague helping someone between meetings. Use everyday verbs and short sentences. Keep the technical term when it distinguishes two things, explain it on first use and link the detail. “Which file did the console load?” beats “Investigate the asset resolution mechanism.” Don’t make someone learn your vocabulary before you help them.
+
+Leave out inspection dates, “at the time of writing” and “as of” by default. Keep a date when the reader needs it to interpret a claim, such as a support deadline, a study period or a change in behavior. Preserve dates that identify a source. Put research housekeeping in working notes.
+
+Cut chat residue, inflated claims of importance, generic openings, unnamed “experts” and conclusions that only repeat the introduction. Don’t manufacture a three-part list or a “not X but Y” contrast for rhythm. Keep a contrast that changes a decision. No banned punctuation or automatic rewrites.
 
 Prefer “Check the mounted content before clearing the cache” to “Follow best practices.” Give the reason, the observation that would change your mind and a safe next step. Link to the specific manual section or diagnostic tool and say what it can’t tell you. Keep a reference short when a recommendation would be forced. Use tables to compare like things, numbered steps for order and ordinary sentences for everything else.
 
 ### Opening a question page
 
-Start with the [XY problem](docs/concepts/xy-problem.md) in mind. Challenge the premise of **every question page**, including our own proposed answer. What is the reader trying to accomplish? Which alternatives are especially easy to miss in this particular situation? Give a couple of concrete possibilities and the quickest observation that would distinguish them. If the title already challenges a premise, make the alternatives specific in the opening example.
+Test the premise of **every question page**, including our own. Put the useful check first. When the answer depends on circumstances, name the deciding observation and a couple of concrete alternatives. For the [XY problem](docs/concepts/xy-problem.md), define it first, then show how to spot it.
 
-“How do I make this test less flaky?” A retry might have run alone instead of after a test that left a checkpoint. Or the first attempt might have created the account the second attempt needed. Inspect test order and initial account state before adding retries.
+“How do I make this test less flaky?” **Compare the failed run with the passing retry before adding more retries.** Did the retry run alone instead of after a test that left a checkpoint? Did the first attempt create an account the second one needed?
 
 Use the reader’s vocabulary. Don’t paste a standard disclaimer onto every page, imply that the reader is confused or claim these are the most frequent causes without evidence. If the reader has already ruled out the alternatives, make the direct answer easy to find. In review, flag a missing alternative as a question rather than rewriting human prose.
+
+### The forwarding test
+
+Open the link without the surrounding conversation. Can a tired reader use the first paragraph? Can they check the supporting evidence without guessing which claim it backs? For a repeated question, give a short answer and the best page or section link. Add a primary source when it helps and explain its limit.
+
+Replay the example. What actually ran, what changed, and who could see it? Recount lists and check units and arithmetic. Look for a case where a reasonable colleague would choose differently. Flag gaps in human copy rather than rewriting it. Check [writing patterns](docs/sources/writing.md#what-can-a-prose-check-catch) as prompts, never as evidence of authorship.
 
 ### Before recommending an optimization tool
 
@@ -91,6 +103,8 @@ Distinguish a delay on the critical path, a capacity constraint and a good retur
 Use the site’s system fonts, native [light, dark and automatic palettes](https://zensical.org/docs/setup/colors/) and heading hierarchy. Use one page title. Make link text meaningful outside the sentence. Reserve the generated draft warning for review status. Don’t hide essential instructions in hover text, color or a collapsed panel.
 
 An illustration should answer one question. Use a concrete caption or equivalent nearby text and describe the takeaway in the image’s alt text. For a chart, label the units, scale and assumptions. Distinguish a measured result from a synthetic example. Prefer a small table if the reader needs exact values.
+
+If a relationship is hard to picture, look at how the original sources and other explainers show it. A timeline answers “what overlapped?” better than a dependency graph. Choose the simplest view that answers the question. Check [rights](RIGHTS.md) before using any existing image, including memes. Draw an independent example when rights are unclear.
 
 For consistency with the existing SVGs, start with an opaque warm background `#fbfaf6`, dark text `#193042`, teal `#08675f` and orange `#ad4822`. Use system sans-serif fonts and label series directly. Don’t assume a transparent image that works on white is readable on dark gray. Check [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [meaningful lines and shapes](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Aim for at least 4.5:1 for ordinary text and 3:1 for essential graphics. Preview both themes at phone width and zoom in. Keep diagrams self-contained, without remote resources or scripts.
 
@@ -123,6 +137,14 @@ python -X utf8 tools/guide.py research "shared cache"
 rumdl fmt --diff docs/game/incremental.md
 rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
 ```
+
+For a quick scan for draft leftovers and unnecessary date stamps, use Git alone:
+
+```sh
+git grep -inE '(as of|inspected|checked|reviewed|retrieved|on) ([[:alpha:]]+ [0-9]{1,2}, )?20[0-9]{2}|at the time of writing|as an AI language model|would you like me to|turn[0-9]+(search|view)[0-9]+' -- 'docs/*.md'
+```
+
+Review matches in context. This raw search includes quotes, code, links and comments. The writing article quotes a phrase it flags. Don’t delete a source date or an example to make the list empty.
 
 These reports don’t edit pages. `suggest` accepts a plain text file or `-` for standard input. It favors longer matches, skips destinations already linked and suggests topics from matching pages. Pick the [page type](docs/topics.md) yourself. The tool can’t infer intent, distinguish every acronym or find every synonym.
 

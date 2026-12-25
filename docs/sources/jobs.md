@@ -7,9 +7,9 @@ tags: [Reference, Collaboration, Builds]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-If you need someone to make a console build faster, do you need help with the C++ dependency graph, the worker pool or the hours spent waiting for approval? Searching for “build engineer” can miss useful candidates and find people who solve quite different problems.
+**Ask what the hire will own before choosing a title.** Two “build” jobs can involve different work. A job called “backend programmer” can include running CI. If console builds are slow, find out whether the delay is in compilation, the worker pool or approvals.
 
-These are examples from public recruiting descriptions inspected December 24, 2026. The descriptions can change or disappear. They show advertised responsibilities, not actual time allocation, effectiveness or how common each combination is. Where the careers page required scripts, the linked recruiting feed supplied the description.
+These public job descriptions show what employers ask for. They don’t tell us how people spend their time or how common each combination is. Some links go to the job board’s data feed.
 
 ## Similar titles, different problems
 

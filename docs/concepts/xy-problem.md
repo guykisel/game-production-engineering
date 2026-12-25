@@ -8,11 +8,11 @@ defines: [XY problem]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+The [XY problem](https://xyproblem.info/) is asking for help with an attempted solution (Y) without explaining the problem it’s meant to solve (X). It’s easy to do from either side of the conversation. The person answering can get just as invested in figuring out Y.
+
 “How do I clear the shared cache?”
 
 Maybe somebody needs to remove a known bad entry. Or maybe the editor shows a blue sign while the console still shows yesterday’s red one. The console could be loading an old content pack. Two jobs could have written to the same staging directory. Emptying the cache won’t fix either problem.
-
-The [XY problem](https://xyproblem.info/) is asking for help with an attempted solution (Y) without explaining the problem it’s meant to solve (X). It’s easy to do from either side of the conversation. The person answering can get just as invested in figuring out Y.
 
 A useful reply: **“What did you expect to see, what happened instead, and what pointed you at the cache?”**
 

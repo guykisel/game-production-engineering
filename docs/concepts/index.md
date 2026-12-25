@@ -3,67 +3,111 @@
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Short definitions and sources for established concepts. Each entry links to the parts of the guide that use it.
-
-[Source trails](../sources/index.md) connect these concepts to studio accounts, slide decks, code and counterexamples.
+Find an idea by what you need to do. For a quick definition, use the [A–Z glossary](../glossary.md). Jump to [time and capacity](#time-and-capacity), [delivery](#software-delivery), [measurement](#evidence-and-measurement), [operations](#operations-and-economics), [project terms](#project-and-pipeline-terms) or [papers, talks and code](#source-trails).
 
 ## Laws and rules of thumb
 
-| If you’re asking… | Start here | What kind of claim? |
-| --- | --- | --- |
-| Why do we keep trying the same fix? | [Familiar solutions and other traps](traps.md) | Research and informal analogies |
-| Am I asking about a proposed fix instead of the problem? | [XY problem](xy-problem.md) | Troubleshooting heuristic |
-| Why are waits growing so fast? | [Queueing rule of thumb](queueing.md) | Approximate intuition; exact numbers for a specific model |
-| When will the backlog clear? | [Lindley’s recursion](lindley.md) | Queue accounting for successive arrivals or batches |
-| How much work is in flight? | [Little’s law](little.md) | Relationship between long-run averages |
-| How much time could this optimization save? | [Amdahl’s law](amdahls-law.md) | Fixed-workload bound |
-| Why does this interface look like the handoff between teams? | [Conway’s law](conways-law.md) | Organizational observation |
-| Would adding people help us ship sooner? | [Brooks’s law](brooks-law.md) | Scheduling heuristic |
-| Why did the score improve but the service get worse? | [Goodhart’s law](goodharts-law.md) | Warning about incentives and measurement |
-| Can one new tool fix the whole process? | [No Silver Bullet](no-silver-bullet.md) | Historical argument |
-
-## Software delivery
-
-- [Version control](../concepts/version-control.md)
-- [Build targets and dependency graphs](../concepts/build-graph.md)
-- [Build caches](../concepts/cache.md)
-- [Continuous integration](../concepts/ci.md)
-- [Continuous delivery and deployment](../concepts/cd.md)
-- [Hermetic and reproducible builds](../concepts/reproducibility.md)
-- [Provenance](../concepts/provenance.md)
+- **[XY problem](xy-problem.md).** Someone asks how to make a fix work without explaining the original problem. Ask what they want to happen before helping them clear the cache.
+- **[Familiar solutions and other traps](traps.md).** An old fix can crowd out better options. Read this when every delay seems to call for more hardware.
+- **[Preparedness paradox](preparedness.md).** Good preparation can make a risk look exaggerated. Use a rehearsal to show what protection you bought.
+- **[Conway’s law](conways-law.md).** Software boundaries can reflect who talks to whom. Look here when a change keeps getting stuck between teams.
+- **[Brooks’s law](brooks-law.md).** Adding people to a late software project can delay it further. Check who will teach them and what work they can take over.
+- **[No Silver Bullet](no-silver-bullet.md).** Some difficulty belongs to the problem itself. Ask what decisions will remain after a new tool automates the work.
 
 ## Time and capacity
 
-- [Queueing and utilization](queueing.md)
-- [Amdahl’s law](amdahls-law.md)
-- [Little’s law](../concepts/little.md)
-- [Critical path](../concepts/critical-path.md)
-- [Bottlenecks and constraints](../concepts/constraints.md)
+- **[Critical path](critical-path.md).** The longest chain of prerequisites sets a lower bound on finish time. Check it before speeding up a task that already finishes early.
+- **[Bottlenecks and constraints](constraints.md).** One limited resource can cap output. Find it before adding capacity elsewhere.
+- **[Amdahl’s law](amdahls-law.md).** Work left unchanged limits the total speedup. Estimate the best possible gain before investing in faster compilation.
+- **[Queueing and utilization](queueing.md).** Waiting can grow sharply as spare capacity shrinks. Check the model’s assumptions before applying its numbers to your farm.
+- **[Lindley’s recursion](lindley.md).** Unfinished work carries over. Idle time doesn’t. Use arrivals and available capacity to work out when a backlog will clear.
+- **[Little’s law](little.md).** In a stable system, average work in progress equals throughput times average time in the system. Check whether your counts and timings cover the same jobs.
+
+## Software delivery
+
+- **[Version control](version-control.md).** A revision identifies a recorded state. Start here when two people say they tested the same change.
+- **[Build targets and dependency graphs](build-graph.md).** A target depends on inputs. Look for missing links when an edit doesn’t trigger a rebuild.
+- **[Build caches](cache.md).** A cache reuses earlier results. Find out what has to match before trusting a hit.
+- **[Continuous integration](ci.md).** People merge frequently and verify the combined result. Check how often changes actually meet on the main branch.
+- **[Continuous delivery and deployment](cd.md).** Being ready to release differs from releasing automatically. Clarify which one “CD” means before choosing a release process.
+- **[Hermetic and reproducible builds](reproducibility.md).** Controlling inputs and getting identical outputs are separate promises. Check which one failed when two machines disagree.
+- **[Provenance](provenance.md).** A record of how something was made helps trace a shipped file back to its sources and tools.
 
 ## Evidence and measurement
 
-- [Static analysis](../concepts/static.md)
-- [Precision and recall](../concepts/precision.md)
-- [Simpson’s paradox](../concepts/mix.md)
-- [Distributed traces](../concepts/traces.md)
-- [Testability](testability.md)
-- [Verification and validation](../concepts/verification.md)
-- [Goal, question, metric](../concepts/measurement.md)
-- [Goodhart’s law](../concepts/goodharts-law.md)
+- **[Goal, question, metric](measurement.md).** Start with the decision you need to make. Use it to choose what to measure.
+- **[Goodhart’s law](goodharts-law.md).** A score can lose meaning when people optimize for it. Check what disappeared when the dashboard improved.
+- **[Simpson’s paradox](mix.md).** The overall trend can reverse the trend in each group. Split builds by workload before claiming a speedup.
+- **[Precision and recall](precision.md).** How many alerts were right? How many real problems did you catch? Ask both before changing a gate.
+- **[Static analysis](static.md).** Check code or data without running the game. Use it for problems you can spot before a build.
+- **[Distributed traces](traces.md).** Follow one request across services. See where time went between the build finishing and the device updating.
+- **[Testability](testability.md).** A test needs to set up the right conditions and observe what happened. Check which ability is missing before adding another test runner.
+- **[Verification and validation](verification.md).** Meeting a requirement doesn’t guarantee it meets a player’s need. Check both when the test passes but the player misses the cue.
 
 ## Operations and economics
 
-- [Service level objectives](../concepts/slo.md)
-- [Operational toil](../concepts/toil.md)
-- [Marginal analysis](../concepts/marginal.md)
-- [Economies of scale](../concepts/scale.md)
-- [Unit cost and cost transfer](../concepts/unit-cost.md)
+- **[Enabling systems](enabling-systems.md).** The tools used to make and support a game need maintenance too. Ask who keeps them working after launch.
+- **[Service level objectives](slo.md).** Define a target for a result users care about. Decide which sessions count before measuring playtest readiness.
+- **[Operational toil](toil.md).** Repeated manual recovery can consume time without improving the service. Identify which calls keep coming back.
+- **[Marginal analysis](marginal.md).** Compare the benefit and cost of the next change. Past savings don’t tell you whether another week is worthwhile.
+- **[Economies of scale](scale.md).** More volume can lower average cost. Include coordination and support when deciding whether to share infrastructure.
+- **[Unit cost and cost transfer](unit-cost.md).** Say what you’re paying for and who pays. Check whether a cheaper build adds work for QA.
 
-## Systems and software
+## Project and pipeline terms
 
-- [Conway’s law](conways-law.md)
-- [Brooks’s law](brooks-law.md)
-- [Enabling systems](../concepts/enabling-systems.md)
-- [No Silver Bullet](../concepts/no-silver-bullet.md)
+- [Builds and artifacts](../terms/build.md): distinguish the command, the job and the files it produced when someone says “the build passed.”
+- [Workers and workspaces](../terms/worker.md): separate machines, job slots and directories before counting capacity.
+- [Caches](../terms/caches.md): find out which work a hit saves. A downloaded dependency can still need compiling.
+- [Clean builds](../terms/clean.md): specify what to remove before asking someone to start fresh.
+- [Linting and formatting](../terms/lint.md): reporting, fixing and blocking are separate choices when introducing a rule.
+- [Failures and escapes](../terms/failure.md): tell a correct rejection from a broken check before counting red jobs.
+- [Toolchains](../terms/toolchains.md): choosing a version doesn’t install it. Trace what supplies a new machine.
+- [Updates](../terms/updates.md): a content change can alter behavior. Check what an old client can handle.
+- [Downloads and patches](../terms/downloads.md): compare transfer size with the space needed during installation.
+- [Roles](../terms/roles.md): a title doesn’t settle who builds the tool and who operates it.
+- [Studio and portfolio](../terms/studio.md): distinguish a project from the organizations sharing its systems.
+- [Team size](../terms/size.md): count the people whose work matters to the estimate instead of relying on “AAA” or “indie.”
+- [Workload](../terms/workload.md): game size alone won’t tell you how much work the farm handles.
+- [Connectivity](../terms/connectivity.md): name what can work offline before deciding how to test it.
+- [Operating model](../terms/operations.md): what will the team keep doing for players after release?
+- [Production phase](../terms/phase.md): a prototype and a release candidate need different evidence.
+- [Release stages](../terms/release.md): ask who can play and what support they expect when a team says “beta.”
+
+## Source trails
+
+### Building and shipping
+
+- [Builds](../sources/builds.md): examine what triggers a rebuild when a small edit causes a long wait.
+- [Cache hits](../sources/cache.md): check the population behind a changing hit rate.
+- [Workers](../sources/workers.md): see how an image update can change tests without changing game code.
+- [Dependencies](../sources/dependencies.md): check what a lock file leaves out when recreating an environment.
+- [Release](../sources/release.md): trace old files and versions when evaluating a patch.
+
+### Testing games
+
+- [Lint](../sources/lint.md): find examples of checks that can catch content problems before packaging.
+- [Test observations](../sources/tests.md): compare what a client and server can see before trusting a pass.
+- [Accounts](../sources/accounts.md): distinguish a new login from a fresh player profile.
+- [Matchmaking](../sources/matchmaking.md): locate the gap between selecting players and joining a game.
+- [Multiplayer tests](../sources/multiplayer.md): decide when the extra cost of a second client buys useful evidence.
+- [Visual comparisons](../sources/visual.md): choose which differences between frames warrant investigation.
+
+### Running the service
+
+- [Capacity](../sources/capacity.md): locate a wait that doesn’t appear in the job log.
+- [Measurement](../sources/measurement.md): check what would justify investing in a faster workflow.
+- [Agents](../sources/agents.md): distinguish a benchmark pass from a change someone could use.
+- [Tools](../sources/tools.md): look for evidence that a tool works for its intended users.
+- [Judgment and incidents](../sources/people.md): separate studied effects from useful metaphors when explaining a failure.
+- [Capability reviews](../sources/maturity.md): find evidence to check a claim about what a workflow can do.
+
+### People and writing
+
+- [Job titles](../sources/jobs.md): compare similar titles across employers before writing a posting.
+- [The discipline](../sources/discipline.md): see how project work and support duties can share a job description.
+- [Practitioner essays](../sources/judgment.md): weigh competing advice about complexity, risk and who gets credit.
+- [Writing with agents](../sources/writing.md): check for plausible prose that goes beyond the sources.
+
+[Project and pipeline terminology](../terms/index.md) · [Worked examples](../cases.md) · [Start with your situation](../start.md)
 
 <!-- AUTHOR NOTES: A catalog entry is enough when a good explanation already exists elsewhere. -->

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="382" viewBox="0 0 560 382" role="img" aria-labelledby="t d">
+<title id="t">Help me help you</title><desc id="d">An artist reports that the preview is fine. Asked to show the steps, they start by copying six files by hand.</desc>
+<rect width="560" height="382" rx="15" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#193042">
+<text x="280" y="42" text-anchor="middle" font-size="30" font-weight="bold">Help me help you</text>
+<g stroke="#08675f" stroke-width="4" fill="none"><circle cx="50" cy="99" r="19"/><path d="M20 147 Q50 97 80 147 M88 108 L110 93 V65 H500 Q516 65 516 81 V118 Q516 130 500 130 H110 V113 Z"/></g>
+<text x="133" y="105">How’s the new preview?</text>
+<g stroke="#ad4822" stroke-width="4" fill="none"><circle cx="510" cy="175" r="19"/><path d="M480 223 Q510 173 540 223 M470 180 L449 165 V148 H300 Q285 148 285 164 V193 Q285 209 300 209 H449 V188 Z"/></g>
+<text x="317" y="187">Works fine!</text>
+<text x="24" y="252" fill="#08675f" font-weight="bold">Can you show me?</text>
+<rect x="24" y="270" width="512" height="92" rx="14" fill="#193042"/>
+<text x="45" y="308" fill="#fbfaf6">“Sure. First, I copy these six files</text>
+<text x="45" y="340" fill="#fbfaf6">by hand. Every time.”</text>
+</g></svg>

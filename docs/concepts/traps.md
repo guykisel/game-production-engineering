@@ -8,9 +8,9 @@ defines: [Einstellung effect, law of the instrument, Maslow’s hammer, attribut
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“We need a faster build farm.” Maybe we do. But what if the preview button requests a release package, or the artist spends most of the wait trying to borrow a device?
+When the team keeps coming back to one fix, ask what else could explain the delay. The [XY problem](xy-problem.md) is one way the proposed fix becomes the question. Use these ideas to check your own reasoning, not to diagnose a colleague.
 
-The [XY problem](xy-problem.md) describes how the proposed solution can become the question. These other ideas help us ask **how we got there**. Use them to examine your own reasoning, not to diagnose a colleague.
+“We need a faster build farm.” Maybe we do. But what if the preview button requests a release package, or the artist spends most of the wait trying to borrow a device?
 
 ## Why this solution?
 

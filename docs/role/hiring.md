@@ -7,13 +7,13 @@ tags: [Explainer, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Which call are you hoping the new hire can take? “Changing one header rebuilds the editor.” “Half the workers stopped accepting jobs.” “QA got the wrong version again.” You might use the same title for all three jobs and interview for quite different skills.
+**Describe what the person will own on a bad day and what they’ll improve on a quiet one.** Is one header change rebuilding the whole editor? Did half the workers stop accepting jobs? Did QA get the wrong version again? The same title can cover three different jobs.
 
 Bring three recent requests and a planned improvement to the people doing the work. **Which parts should this hire own, which should they help with, and which should they hand off?** If the same request keeps bouncing between two teams, try agreeing on a handoff before assuming you need another hire.
 
 [Compare build, CI, DevOps, tools and release jobs across employers](../sources/jobs.md). Try describing the user and the decision before choosing the title.
 
-## Choose a center of gravity
+## Decide which work matters most
 
 | Work you want done | Evidence to ask about |
 | --- | --- |

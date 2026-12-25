@@ -8,7 +8,7 @@ defines: [break glass, emergency access]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Is someone asking for your technical judgment, asking you to make a decision, or asking you to carry out a decision they’ve made? Those can sound identical in chat. Check who can authorize the action and what happens if you wait.
+**Raise a risk as soon as you can describe it. Check who can authorize action and what happens if you wait.** A request for advice can sound like a request to make a decision or carry one out.
 
 ## Speak up before you have a complete diagnosis
 
@@ -31,5 +31,7 @@ Use only the access needed, coordinate the change, preserve the audit record, ve
 Two game teams might each reasonably decline a recovery rehearsal this month. Both rely on the same packaging service. Who can accept the risk that neither project can ship a patch if it goes down?
 
 Take that decision to whoever owns the shared risk. Ask for a bounded first step: one team restores one test package without the usual maintainer. Report what it took and what remains untested. A sent warning isn’t a decision to accept a risk.
+
+[The preparedness paradox](../concepts/preparedness.md) · [Check an urgent request](../game/trusted-requests.md)
 
 [Incident coordination](../practice/incident.md) · [Identify the decision owner](../practice/stakeholders.md) · [Emergency access guidance](../sources/discipline.md)

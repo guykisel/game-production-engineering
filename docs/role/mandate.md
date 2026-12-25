@@ -7,9 +7,9 @@ tags: [Explainer, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Is a promising investigation pulling an engineer away from a commitment, or has the plan left nobody responsible for noticing trouble before the next release? Look at a recent interruption. Was it a support obligation, an emerging risk or an interesting idea that could have waited?
+**Agree on the outcome, the time available and when to stop.** Look at a recent interruption. Was it a support duty, a risk to the next release or an interesting idea that could wait?
 
-A manager needs to know what will ship. An engineer needs room to find out why an artist spends half an hour checking a lighting change. They can agree on the outcome and the limits before either knows the fix.
+A manager needs to know what will ship. An engineer needs room to find out why an artist spends half an hour checking a lighting change. They can agree to investigate without committing to a fix.
 
 ## An agreement for one planning cycle
 

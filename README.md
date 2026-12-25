@@ -20,6 +20,7 @@ Start with concrete facts. Explain how they combine in game production, then sho
 
 ## Ways in
 
+- [A–Z glossary](docs/glossary.md) · [Concepts and when to use them](docs/concepts/index.md)
 - [Assess AI investments](docs/agent-impact.md) · [Plan room for discovery](docs/role/mandate.md) · [Find hidden work](docs/role/friction.md)
 - [The discipline and the job](docs/role/index.md) · [Hiring a build engineer](docs/role/hiring.md)
 - [Start with your situation](docs/start.md): find an entry point even if you don’t know what to call the problem.

@@ -8,7 +8,7 @@ defines: [emergent work]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Is a project slipping because the estimate was wrong, or because the engineer assigned to it is also the person everyone calls when a test device stops updating? Check the last few weeks of actual work, including requests that never became tickets.
+**Budget for support and small fixes before committing the rest of the week to projects.** If a project slips, check the estimate against actual work. Include the calls about stuck test devices that never became tickets.
 
 A CI service can have users around the clock even if the game runs entirely offline. Overnight cooks, remote teams and scheduled tests can all depend on it. **A service that needs to run at 3 a.m. and a fault that needs to wake someone at 3 a.m. are different commitments.**
 
