@@ -17,6 +17,8 @@ A useful test for a submission: can a second workspace open the changed scene fr
 
 ## Foundations
 
+[Git and P4 at the workstation](git-perforce.md) · [CI checkouts](ci-workspaces.md)
+
 [Access and working sets](partners.md) · [Perforce topology](perforce.md)
 
 [Version control](../concepts/version-control.md) · [Build targets and dependency graphs](../concepts/build-graph.md)

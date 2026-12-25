@@ -17,7 +17,11 @@ It helps to separate three kinds of files:
 
 A directory name like `Cache` isn’t proof that every file inside is disposable. To test whether the project is complete, try a fresh workspace alongside the working one. Keep the original intact.
 
+[Why don’t you set up a cache?](cache-operations.md)
+
 ## Foundations
+
+[CI workspaces](ci-workspaces.md) · [P4 client types](p4-clients.md)
 
 [Distributing the toolchain](toolchains.md) · [Vendoring and pinning](../terms/toolchains.md)
 

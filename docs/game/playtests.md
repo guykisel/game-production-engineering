@@ -21,6 +21,8 @@ Keep the expected behavior in the facilitator’s notes if telling players would
 
 For a networked session, record the [connectivity requirements](../terms/connectivity.md) of the mode under test.
 
+[Automating the New Player Experience](new-player.md)
+
 ## Foundations
 
 [Verification and validation](../concepts/verification.md) · [Pipeline customers](customers.md)

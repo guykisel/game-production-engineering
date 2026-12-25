@@ -19,6 +19,8 @@ Compare against a clean conversion. A high hit rate by itself can’t distinguis
 
 ## Related questions
 
+- [Why don’t you set up a cache?](game/cache-operations.md)
+- [When a cache hit costs more than a miss](slow-hit.md)
 - [Which work actually controls the finish time?](path.md)
 - [When is a worker actually ready?](workspace.md)
 - [Who checks the validator?](validation.md)

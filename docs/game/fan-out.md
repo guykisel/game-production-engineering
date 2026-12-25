@@ -31,6 +31,6 @@ A pipeline can fan out across platforms, then each target can fan out again into
 
 Count **requests**, **actions ready to run** and **actions actually running** separately. A one-line change to a shared header can invalidate many cached results. An edit to one implementation file might need just one recompile. Both show up as one check-in.
 
-[Dean and Barroso: The Tail at Scale](https://research.google/pubs/the-tail-at-scale/) · [Build graphs](../concepts/build-graph.md) · [Build farms](build-farms.md) · [The last platform to finish](../capacity-ceiling.md) · [Amdahl’s law](../concepts/amdahls-law.md)
+[Dean and Barroso: The Tail at Scale](https://research.google/pubs/the-tail-at-scale/) · [Multiprocessor builds](parallel-builds.md) · [Build graphs](../concepts/build-graph.md) · [Build farms](build-farms.md) · [The last platform to finish](../capacity-ceiling.md) · [Amdahl’s law](../concepts/amdahls-law.md)
 
 <!-- AUTHOR NOTES: Synthetic scale, not a benchmark. The diagram shows one target and a single link step. Distinguish graph width from actual concurrency and CPU time from elapsed time. -->

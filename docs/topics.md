@@ -10,6 +10,7 @@ Each row follows one subject across the guide. Start wherever the material is us
 | Topic | Established concept | Game system | Application |
 | --- | --- | --- | --- |
 | Builds | [Dependencies](concepts/build-graph.md) | [Code builds](game/code-builds.md) | [Shortening the critical path](path.md) |
+| Operations | [Build caches](concepts/cache.md) | [Operating a DDC](game/cache-operations.md) | [The missing clients](cache-coverage.md) |
 | Content | [Caching](concepts/cache.md) | [Content cooks](game/content-builds.md) | [A missing icon](rule.md) |
 | Workspaces | [Version control](concepts/version-control.md) | [Derived data](game/workspaces.md) | [First verified change](onboarding.md) |
 | Capacity | [Queueing](concepts/queueing.md) | [Build farms](game/build-farms.md) | [A playtest deadline](workers.md) |
@@ -32,6 +33,8 @@ Each row follows one subject across the guide. Start wherever the material is us
 | Measurement | [Goodhart’s law](concepts/goodharts-law.md) | [Build farm indicators](game/indicators.md) | [The farm is off](shutdown.md) |
 | Economics | [Unit cost](concepts/unit-cost.md) | [Operating a pipeline](game/operations.md) | [Cost cutting](cost-cutting.md) |
 | Delivery | [Download sizes](terms/downloads.md) | [Player delivery](game/player-delivery.md) | [Patch amplification](patch-size.md) |
+
+[Multiplayer testing](game/multiplayer-tests.md) · [Network conditions](game/network-tests.md) · [Cloud performance tests](game/client-performance.md)
 
 ## Page types
 

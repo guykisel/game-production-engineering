@@ -1,0 +1,29 @@
+---
+tags: [Reference, Builds, Workspaces]
+---
+
+# Which cache?
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+“We cleared the cache” isn’t enough information to reproduce a build problem. Start with what was reused and which work that avoided.
+
+| Kind of reuse | Example | Work a hit can avoid |
+| --- | --- | --- |
+| File revision | [P4 Proxy](../game/perforce.md) | Transferring a depot revision over a distant link |
+| Dependency download | [NuGet package cache](https://learn.microsoft.com/en-us/nuget/consume-packages/managing-the-global-packages-and-cache-folders) | Fetching a package again |
+| Compiler result | [ccache](https://ccache.dev/) | Recompiling a translation unit |
+| Build action | [Bazel action cache](https://bazel.build/remote/caching) | Rerunning an action whose results are available |
+| Derived game data | [Unreal DDC](../game/cache-operations.md) | Regenerating platform-specific data such as a processed texture |
+| CI workspace contents | [GitHub Actions dependency caching](https://docs.github.com/en/actions/concepts/workflows-and-actions/dependency-caching) | Recreating selected directories on a fresh runner |
+
+These overlap. A CI cache might transport a compiler cache. Restoring the archive successfully doesn’t tell you whether the compiler found a single usable result inside.
+
+**Local, shared and regional** describe where the data is available. **Memory, disk and object storage** describe where it’s kept. Neither tells you what makes an entry valid.
+
+An [incremental build](../game/incremental.md) may skip a step because its output is still current. A release artifact you must retain shouldn’t exist only in an evictable cache.
+
+[Build cache keys](../concepts/cache.md) · [Cache coverage](../cache-coverage.md) · [Cold workers](../elastic.md)
+
+<!-- AUTHOR NOTES: Categories describe what gets reused, not mutually exclusive products. Distinguish restoring a directory from validating its contents. -->

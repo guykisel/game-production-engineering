@@ -1,3 +1,5 @@
 [default.extend-words]
 # Unreal Engine, as used in versioned documentation references.
 UE = "UE"
+# Exact P4 client Type value in the server manual.
+writeable = "writeable"

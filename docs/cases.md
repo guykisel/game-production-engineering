@@ -20,6 +20,8 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 - [Which work actually controls the finish time?](path.md)
 - [Would another build worker save this playtest?](workers.md)
 - [When is it safe to reuse an artifact?](cache.md)
+- [The cache hit rate went up. Why did builds get slower?](cache-coverage.md)
+- [When a cache hit costs more than a miss](slow-hit.md)
 - [When can someone new make their first verified change?](onboarding.md)
 
 ## Trust and operations

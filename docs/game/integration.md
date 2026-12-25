@@ -19,6 +19,8 @@ Different checks get different evidence:
 
 A cheap check before submission can catch the rename. A later run on the integrated version can catch changes that only fail together.
 
+[Multiplayer tests](multiplayer-tests.md) · [Testing client performance](client-performance.md)
+
 ## Foundations
 
 [Continuous integration](../concepts/ci.md) · [Continuous delivery and deployment](../concepts/cd.md) · [Static analysis](../concepts/static.md)

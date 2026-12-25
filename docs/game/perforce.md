@@ -15,6 +15,6 @@ A [commit–edge deployment](https://help.perforce.com/helix-core/server-apps/p4
 
 Compare three tasks at each location: opening an existing workspace, syncing a newly published editor and populating a clean worker. Separate server response time, file transfer and local unpacking. A faster transfer won’t fix a slow unpack.
 
-[Game version control](version-control.md) · [Toolchains](toolchains.md) · [Cold workers](../elastic.md)
+[P4 CI workspace types](p4-clients.md) · [Game version control](version-control.md) · [Toolchains](toolchains.md) · [Cold workers](../elastic.md)
 
 <!-- AUTHOR NOTES: Differentiate metadata and file transfer, cold and warm requests. Avoid prescribing a layout from headcount. -->

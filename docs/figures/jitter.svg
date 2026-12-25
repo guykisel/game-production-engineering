@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 368" width="720" height="368" role="img" aria-labelledby="t d">
+<title id="t">Same average delay, different spacing</title><desc id="d">Updates sent at 0, 50, 100 and 150 milliseconds arrive at intervals of 50 milliseconds on one connection and 90, 10 and 90 milliseconds on the other.</desc>
+<rect width="720" height="368" rx="12" fill="#fbfaf6"/>
+<g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="19">
+<text x="28" y="36" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / FOUR UPDATES · 40 MS MEAN DELAY</text>
+<text x="28" y="77" font-size="28" font-weight="700">When do the packets arrive?</text>
+<path d="M190.0 103V290" stroke="#c7d0d1"/><text x="190.0" y="313" text-anchor="middle">0</text>
+<path d="M305.0 103V290" stroke="#c7d0d1"/><text x="305.0" y="313" text-anchor="middle">50</text>
+<path d="M420.0 103V290" stroke="#c7d0d1"/><text x="420.0" y="313" text-anchor="middle">100</text>
+<path d="M535.0 103V290" stroke="#c7d0d1"/><text x="535.0" y="313" text-anchor="middle">150</text>
+<path d="M650.0 103V290" stroke="#c7d0d1"/><text x="650.0" y="313" text-anchor="middle">200</text>
+<text x="28" y="132">Sent</text><path d="M190 126H696" stroke="#a1adb3"/>
+<circle cx="190.0" cy="126" r="8" fill="#193042"/><circle cx="305.0" cy="126" r="8" fill="#193042"/><circle cx="420.0" cy="126" r="8" fill="#193042"/><circle cx="535.0" cy="126" r="8" fill="#193042"/><text x="28" y="204">Steady delay</text><path d="M190 198H696" stroke="#a1adb3"/>
+<circle cx="282.0" cy="198" r="8" fill="#08675f"/><circle cx="397.0" cy="198" r="8" fill="#08675f"/><text x="339.5" y="180" fill="#08675f" font-weight="600" text-anchor="middle" font-size="17">50 ms</text><circle cx="512.0" cy="198" r="8" fill="#08675f"/><text x="454.5" y="180" fill="#08675f" font-weight="600" text-anchor="middle" font-size="17">50 ms</text><circle cx="627.0" cy="198" r="8" fill="#08675f"/><text x="569.5" y="180" fill="#08675f" font-weight="600" text-anchor="middle" font-size="17">50 ms</text><text x="28" y="276">Variable delay</text><path d="M190 270H696" stroke="#a1adb3"/>
+<circle cx="236.0" cy="270" r="8" fill="#ad4822"/><circle cx="443.0" cy="270" r="8" fill="#ad4822"/><text x="339.5" y="252" fill="#ad4822" font-weight="600" text-anchor="middle" font-size="17">90 ms</text><circle cx="466.0" cy="270" r="8" fill="#ad4822"/><text x="454.5" y="252" fill="#ad4822" font-weight="600" text-anchor="middle" font-size="17">10 ms</text><circle cx="673.0" cy="270" r="8" fill="#ad4822"/><text x="569.5" y="252" fill="#ad4822" font-weight="600" text-anchor="middle" font-size="17">90 ms</text><text x="430" y="350" text-anchor="middle">Milliseconds since first send</text></g></svg>

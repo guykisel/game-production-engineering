@@ -23,7 +23,18 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 | [Playtest builds](game/playtests.md) | The version and scenario a session needs |
 | [Operating a game pipeline](game/operations.md) | Reliability, ownership and deadlines |
 
-[How much work is one build?](game/fan-out.md) One CI job, a hundred busy cores.
+- [How much work is one build?](game/fan-out.md) One CI job, a hundred busy cores.
+- [Incremental builds](game/incremental.md) · [Multiprocessor builds](game/parallel-builds.md)
+- [Which cache?](terms/caches.md) · [Why don’t you set up a cache?](game/cache-operations.md)
+- Git and Perforce: [on a workstation](game/git-perforce.md) · [in CI](game/ci-workspaces.md) · [P4 client types](game/p4-clients.md)
+
+## Automated game testing
+
+- [Automating the New Player Experience](game/new-player.md)
+- [What can we test without a GPU?](game/headless.md)
+- [The door opened. For which player?](game/multiplayer-tests.md)
+- [Testing latency, jitter and packet loss](game/network-tests.md)
+- [What can a cloud GPU tell us about player performance?](game/client-performance.md)
 
 ## Working across teams
 

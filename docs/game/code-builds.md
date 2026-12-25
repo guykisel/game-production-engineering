@@ -19,6 +19,8 @@ When someone reports that “the build passed,” ask for the target name alongs
 
 ## Foundations
 
+[Incremental builds](incremental.md) · [Multiprocessor builds](parallel-builds.md)
+
 [Build targets and dependency graphs](../concepts/build-graph.md) · [Version control](../concepts/version-control.md)
 
 ## Further reading

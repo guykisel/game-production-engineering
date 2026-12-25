@@ -22,6 +22,6 @@ Define exclusions before looking at the results. Audit correctness separately wh
 
 Choose a target by comparing the consequences of late or wrong answers with the cost of improving them. [Google SRE’s monitoring chapter](https://sre.google/sre-book/monitoring-distributed-systems/) includes incorrect responses among errors even when the request appears successful.
 
-[Failure terminology](../terms/failure.md) · [Goal–Question–Metric](../concepts/measurement.md) · [Turn off the farm](../shutdown.md) · [Testing a KPI](../metrics-test.md)
+[Failure terminology](../terms/failure.md) · [Goal–Question–Metric](../concepts/measurement.md) · [Turn off the farm](../shutdown.md) · [Testing a KPI](../metrics-test.md) · [Missing cache clients](../cache-coverage.md)
 
 <!-- AUTHOR NOTES: Hypothetical service target. Count demand independently, retain unknowns, and distinguish a delayed verdict from an incorrect one. -->

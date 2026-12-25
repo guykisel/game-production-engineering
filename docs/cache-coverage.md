@@ -1,0 +1,30 @@
+---
+tags: [Worked example, Measurement, Operations]
+---
+
+# The cache hit rate went up. Why did builds get slower?
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A shared cache reports a jump from 80% hits to 90%. The build team says the new worker image made every clean cook slower.
+
+Suppose the new image omitted the shared cache configuration. Workers still finish their jobs by regenerating the missing data. The cache server never hears from them.
+
+| Shared cache activity | Before | After |
+| --- | ---: | ---: |
+| Editor hits / requests | 810 / 900 | 810 / 900 |
+| Worker hits / requests | 70 / 200 | 0 / 0 |
+| Server hit rate | 880 / 1,100 = 80% | 810 / 900 = 90% |
+
+The workers’ hit rate is **undefined**, not zero. They made no requests. The server’s number improved because it lost the clients with the lower hit rate.
+
+## What would have caught it?
+
+Count eligible clean cooks at the scheduler. For each worker image, ask how many of those cooks used the expected backend. Compare regeneration time and time to a usable package. Distinguish a lookup that missed from one that failed or never happened.
+
+No shared reads can also be good news. Maybe a newly prewarmed local cache served every request. Check which path supplied the data before trying to drive traffic back to the server.
+
+[Operating a DDC](game/cache-operations.md) · [Workload mix](mix.md) · [The shutdown test](shutdown.md)
+
+<!-- AUTHOR NOTES: Synthetic server-side request counts. Fewer hits do not by themselves establish latency or the cause of a slowdown. -->
