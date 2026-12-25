@@ -59,6 +59,7 @@ nav = [
       "game/indicators.md",
     ] },
     { "Distributed production" = [
+      "game/distributed-dependencies.md",
       "game/distributed.md",
       "game/perforce.md",
       "game/git-perforce.md",

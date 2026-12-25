@@ -28,6 +28,6 @@ Some dependencies aren’t downloads. A host might synchronize its clock with an
 
 A reporting outage might delay a dashboard. A required signing service can stop a release. Mark which steps can wait, which must succeed and who can verify the difference. If an external approval is mandatory, state that limit rather than promising offline delivery.
 
-[Vendoring](../terms/toolchains.md) · [Hermetic builds](../concepts/reproducibility.md) · [Third-party dependencies](supply-chain.md) · [Worker images](worker-images.md)
+[The game runs offline. Does the studio?](distributed-dependencies.md) · [Vendoring](../terms/toolchains.md) · [Hermetic builds](../concepts/reproducibility.md) · [Third-party dependencies](supply-chain.md) · [Worker images](worker-images.md)
 
 <!-- AUTHOR NOTES: Independent examples of service dependencies. No universal claim about signing, time synchronization or package management. A local proxy does not imply all required packages are already stored or reviewed. -->
