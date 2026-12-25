@@ -25,6 +25,6 @@ A [client running without graphics](headless.md) can exercise real networking if
 
 Keep the quick server test for the rule. For the late-join bug, join after the door opens and check from the newcomer’s side.
 
-[Epic’s networking overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) · [Gauntlet session automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Matchmaking](matchmaking.md) · [Network conditions](network-tests.md) · [Client performance](client-performance.md) · [Crossplay](../crossplay.md)
+[Epic’s networking overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) · [Gauntlet session automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Where the test lives](test-packaging.md) · [Matchmaking](matchmaking.md) · [Network conditions](network-tests.md) · [Client performance](client-performance.md) · [Crossplay](../crossplay.md)
 
 <!-- AUTHOR NOTES: The setup enables an observation; the test must actually assert it. Distinguish process roles from physical hosting and from headless rendering. -->

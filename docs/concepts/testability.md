@@ -21,6 +21,6 @@ A test runner can launch the game a thousand times. It can’t guarantee a fresh
 
 When designing a feature, ask who can arrange the starting state, observe the outcome and prepare for another run after a crash. The missing capability might belong in the game, a service or a lab tool. Sometimes a small test of the underlying rule is enough.
 
-[Software testability](https://en.wikipedia.org/wiki/Software_testability) · [Verification and validation](verification.md) · [Automated checks without a GPU](../game/headless.md)
+[Do I have to rebuild the game to change the test?](../game/test-packaging.md) · [Software testability](https://en.wikipedia.org/wiki/Software_testability) · [Verification and validation](verification.md) · [Automated checks without a GPU](../game/headless.md)
 
 <!-- AUTHOR NOTES: Controllability and observability are two dimensions, not an exhaustive definition. Examples describe capabilities, not permission to alter live state. -->

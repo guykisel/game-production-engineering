@@ -15,6 +15,8 @@ Locking solves a different problem. If two edits to a scene can’t be merged, e
 
 A useful test for a submission: can a second workspace open the changed scene from the submitted revision alone, with the documented tools installed?
 
+[Reviewing tests stored in Blueprints](test-packaging.md)
+
 ## Foundations
 
 [Git and P4 at the workstation](git-perforce.md) · [CI checkouts](ci-workspaces.md)

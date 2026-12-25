@@ -40,6 +40,7 @@ nav = [
       "game/playtests.md",
     ] },
     { "Automated game testing" = [
+      "game/test-packaging.md",
       "game/new-player.md",
       "game/console-lab.md",
       "game/headless.md",

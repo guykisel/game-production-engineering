@@ -32,6 +32,7 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 [Testability](concepts/testability.md): can the game, services and tools set up the situation and tell us what happened?
 
+- [Do I have to rebuild the game to change the test?](game/test-packaging.md)
 - [New Player Experience: where do we get fresh accounts?](game/new-player.md)
 - [The pipeline is in the cloud. Where’s the console?](game/console-lab.md)
 - [What can we test without a GPU?](game/headless.md)
