@@ -22,6 +22,8 @@ Pick a recent release and a live change that didn’t go through the same path. 
 
 For example, [GitHub environments](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments) have distinct settings for preventing self-review and controlling administrator bypass. A reviewer list alone doesn’t answer either question. Check what your plan and environment actually enforce.
 
+[When to use emergency authority](../role/authority.md)
+
 In an authorized nonproduction rehearsal with equivalent controls, verify an allowed release succeeds and a request without the required approval is denied. Check the audit records for both. Record differences from production. Don’t experiment on players.
 
 ## What happens when a credential must change?

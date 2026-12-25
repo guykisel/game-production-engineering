@@ -13,4 +13,6 @@ Consider an automated packaging tool. It might reduce a two-hour packaging task 
 
 [Brooks’s original report (PDF)](https://www.cs.unc.edu/techreports/86-020.pdf) · [Published paper](https://doi.org/10.1109/MC.1987.1663532) · [Amdahl’s law](amdahls-law.md) · [Crossplay](../crossplay.md) · [Moving the bottleneck](../bottleneck.md)
 
+[Related essays on complexity and coordination](../sources/judgment.md)
+
 <!-- AUTHOR NOTES: Brooks made a time-bounded prediction about software engineering. Don’t present the game example as his or use the essay to dismiss new tools. -->

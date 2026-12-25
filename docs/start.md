@@ -44,4 +44,11 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 | I have to make the case for engineering time. | [Find the break-even point](value.md) |
 | The fix worked here. Will it help another project? | [Describe the differences that matter](terms/index.md) |
 
+## I need to explain the job
+
+- [What does a game production engineer do?](role/index.md)
+- [I’m writing a job description. Which skills matter?](role/hiring.md)
+- [Support keeps interrupting projects. How do I plan for both?](role/operations.md)
+- [I need to raise the alarm. Is it my call to act?](role/authority.md)
+
 Missing your situation? [Suggest a question](https://github.com/guykisel/game-production-engineering/issues/new) using a public or invented example. Don’t paste a real incident report.

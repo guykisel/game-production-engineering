@@ -5,6 +5,11 @@
 
 Start with a question. Follow it into a paper, a game team’s account, a disagreement or the actual test code. Each page points back to examples in the guide.
 
+## The discipline and the job
+
+- [Read public job descriptions alongside operational guidance](discipline.md)
+- [Essays to disagree with](judgment.md)
+
 ## Building and shipping
 
 - [What has to run again?](builds.md)

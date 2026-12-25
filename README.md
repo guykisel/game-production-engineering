@@ -20,6 +20,7 @@ Start with concrete facts. Explain how they combine in game production, then sho
 
 ## Ways in
 
+- [The discipline and the job](docs/role/index.md) · [Hiring a build engineer](docs/role/hiring.md)
 - [Start with your situation](docs/start.md): find an entry point even if you don’t know what to call the problem.
 - [Decision worksheet](docs/decision.md): compare alternatives, try a change and check the result.
 - [Maturity matrix](docs/maturity.md): assess a particular workflow using evidence, not a studio-wide score.

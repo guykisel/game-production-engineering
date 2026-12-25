@@ -13,6 +13,8 @@ Imagine a mission test that leaves a checkpoint behind. A second test expects a 
 
 Keep the first failure. Try both orders on fresh fixtures, then repeat with shared state. If only one ordering fails, you have a more specific lead than “flaky.”
 
+[Keep and report the evidence from retries](role/retries.md)
+
 ## Background
 
 [Suite size and false alarms](suite.md)

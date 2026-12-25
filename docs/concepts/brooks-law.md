@@ -15,4 +15,6 @@ The useful question is **what work can the new person take off the critical path
 
 [Brooks’s law and qualifications](https://en.wikipedia.org/wiki/Brooks%27s_law) · [Critical path](critical-path.md) · [Onboarding](../onboarding.md) · [No Silver Bullet](no-silver-bullet.md)
 
+[Related essays on complexity and coordination](../sources/judgment.md)
+
 <!-- AUTHOR NOTES: A schedule heuristic about adding people late, not a rule against hiring or collaborating. -->

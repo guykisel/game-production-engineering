@@ -26,6 +26,8 @@ These are overlapping capabilities, not a proposed org chart. A team can own the
 
 **Game production engineering** is this guide’s umbrella term. It doesn’t imply one engineer should do every job.
 
+[A playtest decision](../role/index.md) · [Writing the job description](../role/hiring.md)
+
 [Conway’s law](../concepts/conways-law.md) · [Scope](../scope.md) · [Studio structure](studio.md) · [The arrows between the boxes](../arrows.md) · [Google SRE: one model of operations](https://sre.google/sre-book/introduction/)
 
 <!-- AUTHOR NOTES: These are examples of scope, not estimates of title prevalence. Keep role descriptions separate from staffing advice. -->

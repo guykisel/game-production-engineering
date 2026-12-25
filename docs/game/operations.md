@@ -17,6 +17,8 @@ See also: [operating the game itself](../terms/operations.md) and [describing th
 
 [Assess the workflow](../maturity.md) · [From main to playtest](assessment.md) · [Live access and credentials](live-access.md)
 
+[Planning for interruptions and small fixes](../role/operations.md)
+
 ## Foundations
 
 [The build system’s own lifecycle](build-system-sdlc.md) · [Measuring a build farm](indicators.md) · [The live service behind the game](../service-behind.md)

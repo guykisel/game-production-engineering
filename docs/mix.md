@@ -19,6 +19,8 @@ Did a change safely move more work onto the quick path? Or did full builds stop 
 
 [Check the data behind a conclusion](practice/evidence.md)
 
+[A median that jumps from three minutes to seventeen](role/math.md)
+
 ## Background
 
 [Goal, question, metric](concepts/measurement.md) · [When a failure rate rises](failure-rate.md)

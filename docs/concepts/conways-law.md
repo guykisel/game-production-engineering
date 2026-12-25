@@ -17,4 +17,6 @@ An interface between teams can be useful. The observation doesn’t tell you to 
 
 [Conway: How Do Committees Invent?](https://www.melconway.com/Home/Committees_Paper.html) · [Fowler’s discussion](https://martinfowler.com/bliki/ConwaysLaw.html) · [The Arrows Between the Boxes](../arrows.md)
 
+[Related essays on complexity and coordination](../sources/judgment.md)
+
 <!-- AUTHOR NOTES: Organizational observation, not a formula. Keep the hypothetical separate from the original examples. -->
