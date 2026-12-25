@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Measurement, Capacity]
+defines: [workload, game size, build size]
 ---
 
 # Game size and production workload

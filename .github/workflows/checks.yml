@@ -19,26 +19,10 @@ jobs:
           python3 -m venv .venv
           .venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
-      - name: Markdown
-        run: rumdl check docs ./*.md
-      - name: Typos
-        if: ${{ !cancelled() }}
-        run: typos docs ./*.md
-      - name: Parse and render Mermaid diagrams
-        if: ${{ !cancelled() }}
+      - name: Check guide, tools and rendered pages
         run: |
           npm ci --ignore-scripts --no-fund --no-audit
-          npm run lint:mermaid
-      - name: Check links and build
-        if: ${{ !cancelled() }}
-        run: zensical build --clean --strict
-      - name: Check rendered pages and search for drafting notes
-        run: |
-          test -s site/index.html
-          test -s site/search.json
-          status=0
-          grep -rFl --include='*.html' --include='*.json' 'AUTHOR NOTES' site/ || status=$?
-          test "$status" -eq 1
+          npm run check
       - name: Package the checked site
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1

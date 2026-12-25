@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Workspaces, Content, Operations]
+defines: [DDC, Derived Data Cache]
 ---
 
 # Why don’t you set up a cache?

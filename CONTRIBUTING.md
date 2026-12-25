@@ -1,6 +1,8 @@
 # Contributing
 
-Working draft for future collaboration. Not open for submissions yet.
+[Open an issue](https://github.com/guykisel/game-production-engineering/issues/new) for feedback, missing topics or public references. A page link and a sentence are enough. Issues and attachments are public. Don’t include anything confidential.
+
+Feedback is welcome now. The editing notes below are for maintainers and future contributors. There is no general reuse license yet. See [rights and credits](RIGHTS.md) before supplying anyone else’s material.
 
 ## Fix a word
 
@@ -16,6 +18,10 @@ cannot help a job still waiting for its inputs. Which kind of wait did the page 
 
 Use only material you can share. No studio incidents, internal numbers, private links, screenshots or logs,
 even in comments or review discussions. Label invented examples. Credit sources and distinguish assumptions from results.
+
+## Plain English is fine
+
+Write the point in your own words. If you use an assistant, ask for [format and link only](EDITING.md#format-and-link-only). You don’t need an assistant to contribute.
 
 ## Add a page
 

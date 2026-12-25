@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Workspaces]
+defines: [workspace, workspaces, derived data]
 ---
 
 # Game workspaces and derived data

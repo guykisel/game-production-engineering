@@ -1,5 +1,6 @@
 ---
 tags: [Model, Economics]
+defines: [economies of scale]
 ---
 
 # Economies of scale

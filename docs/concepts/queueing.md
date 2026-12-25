@@ -1,5 +1,6 @@
 ---
 tags: [Model, Capacity]
+defines: [queuing, queueing, utilization, queue]
 ---
 
 # The queueing rule of thumb

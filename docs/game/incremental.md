@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Builds, Content]
+defines: [incremental build, incremental builds]
 ---
 
 # Incremental builds
@@ -19,7 +20,7 @@ An **incremental build** uses previous state to decide which work still needs do
 | Has someone already made the result I need? | Retrieve a matching [cached result](../terms/caches.md) |
 | Can I do the remaining work at the same time? | Run [independent actions in parallel](parallel-builds.md) |
 
-A fresh workspace can hit a shared cache. A warm incremental build can skip work without contacting one. Say which state you kept when you call a build “clean.”
+A fresh workspace can hit a shared cache. A warm incremental build can skip work without contacting one. Say which state you kept when you call a [build “clean”](../terms/clean.md).
 
 ## The edit that breaks the shortcut
 

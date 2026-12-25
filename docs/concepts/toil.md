@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Operations]
+defines: [toil, operational toil]
 ---
 
 # Operational toil

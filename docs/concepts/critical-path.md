@@ -1,5 +1,6 @@
 ---
 tags: [Model, Builds]
+defines: [critical path]
 ---
 
 # Critical path

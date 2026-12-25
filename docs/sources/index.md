@@ -29,6 +29,10 @@ Start with a question. Follow it into a paper, a game team’s account, a disagr
 - [Did the agent solve the task, or pass the test?](agents.md)
 - [Who tests the tools, and who uses them?](tools.md)
 
+## About the guide
+
+- [Can an agent draft a useful reference page?](writing.md)
+
 ## How to read the evidence
 
 - **Code links** point to specific revisions where practical. Read them as examples, not installation recommendations or claims about a project’s current deployment.

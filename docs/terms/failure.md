@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Measurement, Verification]
+defines: [build failure, correct rejection, false positive, false negative, escape, inconclusive run]
 ---
 
 # Build failure, rejection and escape

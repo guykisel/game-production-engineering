@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Verification]
+defines: [static analysis]
 ---
 
 # Static analysis

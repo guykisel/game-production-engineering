@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Systems, Collaboration]
+defines: [build engineer, build engineering, release engineering, release management]
 ---
 
 # Build engineer and related roles

@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Workspaces, Capacity]
+defines: [P4 Proxy, commit–edge]
 ---
 
 # Perforce topology and production workloads

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Verification]
+defines: [linter, linters, linting, formatter, autofix]
 ---
 
 # Linter, formatter, autofix and gate

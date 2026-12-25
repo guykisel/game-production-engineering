@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Content, Delivery]
+defines: [data-only]
 ---
 
 # Code, content and data-only updates

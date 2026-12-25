@@ -4,6 +4,8 @@
 
 Public work in progress. Generated drafts still need human review. This independent guide does not represent an employer.
 
+[Give feedback or suggest a topic](https://github.com/guykisel/game-production-engineering/issues/new) · [Editorial workflow](EDITING.md) · [Rights and credits](RIGHTS.md)
+
 ## What belongs here
 
 This is a field guide to **game DevOps and game production engineering** for practitioners and people in adjacent disciplines. The aim is a broadly useful shared reference. Connect knowledge scattered across manuals, articles, talks and individual experience. Explain conflicting terms and practices without inventing a consensus. See [purpose and scope](docs/scope.md).
@@ -59,16 +61,19 @@ The published site also includes unfinished pages. Comments are public in the re
 
 ## Checks
 
-With the environment active, run these commands from the repository root:
+For the same full check as CI, activate the preview environment, run `npm ci --ignore-scripts` once and then `npm run check` from the repository root. Stop the preview first so both builds don’t write the same files. To run just the Python-side checks:
 
 ```sh
-rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md
-typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md
+rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md
+typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md
+rumdl check-assets docs
+python -m unittest discover -s tools
 zensical build --clean --strict
+python tools/check_site.py
 ```
 
 For Mermaid diagrams, use Node.js 22.12+ and run `npm ci --ignore-scripts` once, then `npm run lint:mermaid`.
 This checks tracked Markdown and diagram files with [mermaid-lint](https://github.com/jasonworden/mermaid-lint) and renders diagrams locally. Add new files to Git first. GitHub may use a different Mermaid version.
 
-[CI](.github/workflows/checks.yml) also checks the built pages and search for the note marker.
+[CI](.github/workflows/checks.yml) runs the same checks, including search coverage and the absence of drafting notes from rendered pages.
 Successful pushes to `main` deploy `site/` to GitHub Pages. Pull requests run checks without deploying. Never include private information, even in comments or commit history.

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Builds, Workspaces]
+defines: [cache, caches, compiler cache, build cache, dependency cache]
 ---
 
 # Which cache?
@@ -19,6 +20,8 @@ tags: [Reference, Builds, Workspaces]
 | CI workspace contents | [GitHub Actions dependency caching](https://docs.github.com/en/actions/concepts/workflows-and-actions/dependency-caching) | Recreating selected directories on a fresh runner |
 
 These overlap. A CI cache might transport a compiler cache. Restoring the archive successfully doesn’t tell you whether the compiler found a single usable result inside.
+
+[Clean, fresh and cold](clean.md) describe different kinds of starting state.
 
 **Local, shared and regional** describe where the data is available. **Memory, disk and object storage** describe where it’s kept. Neither tells you what makes an entry valid.
 

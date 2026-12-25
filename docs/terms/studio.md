@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Economics, Operations]
+defines: [studio, studios, publisher, project team, co-development]
 ---
 
 # Studios, partners and portfolios

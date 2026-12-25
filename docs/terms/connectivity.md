@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Operations, Playtesting]
+defines: [offline-capable, online required, online features optional]
 ---
 
 # Connectivity and multiplayer

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Delivery, Operations]
+defines: [early access, soft launch, alpha, beta, retirement]
 ---
 
 # Release and support states

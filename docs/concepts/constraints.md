@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Capacity]
+defines: [bottleneck, bottlenecks, constraint]
 ---
 
 # Bottlenecks and constraints

@@ -13,6 +13,16 @@ Some of this knowledge lives in engine manuals. Some turns up in talks, articles
 
 Start with what practitioners using different tools can broadly agree on. Where practices differ, describe the conditions that make each one reasonable. A [local definition](terms/index.md) is a reading aid, not a proposed industry standard.
 
+## Why pick a definition?
+
+If one person times “the build” until compilation finishes and another stops the clock when QA can play, they can spend an hour disagreeing about a number that both measured correctly.
+
+We give those events different names so we can talk about the gap. Your team doesn’t need to rename anything. When quoting a tool or a source, we keep its vocabulary and explain how it maps to ours.
+
+Some choices are deliberately arbitrary. Our [team size bands](terms/size.md) put 99 and 100 people in different groups. That’s convenient for comparison, not evidence that hiring one more person changes how a studio works. If the distinction matters, use the actual count and say who was included.
+
+A term earns a page when two plausible meanings would change a decision. Otherwise a sentence where the term comes up is usually enough.
+
 ## Where we draw the boundary
 
 [DevOps](https://learn.microsoft.com/en-us/devops/what-is-devops) connects development and operations. Here, **game DevOps** includes build and test automation, version control, tools and infrastructure. We use **game production engineering** to put the whole process of making, testing and delivering a change in view. These names overlap. Neither implies a particular [job title or department](terms/roles.md).
@@ -26,6 +36,10 @@ Start with what practitioners using different tools can broadly agree on. Where 
 [References](concepts/index.md) point to existing explanations. [Game systems](index.md#game-production-systems) connect the pieces. [Worked examples](cases.md) test a decision against a specific set of assumptions. A [viewpoint](factory.md) makes an argument the reader is free to reject.
 
 The guide is independent, incomplete and open to correction. A generated draft hasn’t yet had a human take responsibility for its wording or conclusions.
+
+See [how agents can help draft a page](sources/writing.md) and [how to read the evidence](sources/index.md#how-to-read-the-evidence). A human decides whether to accept the result.
+
+[Suggest a correction or a new topic](https://github.com/guykisel/game-production-engineering/issues/new). If a definition doesn’t work in your context, a public counterexample helps. Please don’t post private material.
 
 ## Other useful starting points
 

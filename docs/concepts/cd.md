@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Delivery]
+defines: [CD, continuous delivery, continuous deployment]
 ---
 
 # Continuous delivery and deployment

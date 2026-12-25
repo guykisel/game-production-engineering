@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Economics, Measurement]
+defines: [unit cost, cost transfer]
 ---
 
 # Unit cost and cost transfer

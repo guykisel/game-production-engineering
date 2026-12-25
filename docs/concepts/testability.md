@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Verification, Systems]
+defines: [testability, controllability, observability]
 ---
 
 # Testability

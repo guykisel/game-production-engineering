@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Delivery, Content]
+defines: [download size, installed size, patch size, patch download, peak additional space]
 ---
 
 # Download, install and patch sizes

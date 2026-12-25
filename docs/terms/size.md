@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Measurement, Economics]
+defines: [team size, headcount, indie, AAA]
 ---
 
 # Team size, indie and AAA

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Operations]
+defines: [SLO, SLI, service level objective, service level indicator]
 ---
 
 # Service level objectives

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Verification, Measurement]
+defines: [precision, recall]
 ---
 
 # Precision and recall

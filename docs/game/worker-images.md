@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Builds, Capacity, Operations]
+defines: [worker image, worker images]
 ---
 
 # What does it take to update a build worker?

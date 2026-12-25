@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Builds, Capacity]
+defines: [fan-out, fan-in]
 ---
 
 # How much work is one build?

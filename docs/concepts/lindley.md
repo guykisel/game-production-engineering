@@ -1,5 +1,6 @@
 ---
 tags: [Model, Capacity]
+defines: [queue overload, Lindley’s equation]
 ---
 
 # Queue overload and Lindley’s equation

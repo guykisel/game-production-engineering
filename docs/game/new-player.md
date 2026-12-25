@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Verification, Playtesting]
+defines: [NPE, new player experience]
 ---
 
 # Where do we get a new player for every test?

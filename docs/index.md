@@ -5,11 +5,13 @@
 
 A field guide to **game DevOps and game production engineering** for people who make, test and deliver games, and those who work alongside them.
 
-The goal is to collect what practitioners can broadly agree on, explain where practices differ and untangle terms like [build](terms/build.md) that mean different things across tools and teams. [Purpose and scope](scope.md)
+The goal is to collect what practitioners can broadly agree on, explain where practices differ and untangle terms like [build](terms/build.md) that mean different things across tools and teams. [How the guide works and why we choose local definitions](scope.md#why-pick-a-definition)
 
 [Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 
 [Explore the source trails](sources/index.md): papers, studio talks, public discussions and code behind the examples.
+
+**Found a mistake or have a suggestion?** [Open a GitHub issue](https://github.com/guykisel/game-production-engineering/issues/new). A page link and a sentence are enough. Issues are public. Please leave out private details.
 
 ## Game production systems
 

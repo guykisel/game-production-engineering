@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Builds, Delivery]
+defines: [build, builds, build run, job run, artifact, artifacts, package, packages, installed version, CI job, job, jobs]
 ---
 
 # Build, build run and artifact

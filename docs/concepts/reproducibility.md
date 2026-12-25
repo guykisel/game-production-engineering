@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Builds, Workspaces]
+defines: [hermeticity, reproducibility, reproducible builds]
 ---
 
 # Hermetic and reproducible builds

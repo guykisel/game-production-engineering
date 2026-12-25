@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Operations, Delivery]
+defines: [live service, live services, LiveOps, GaaS, release-led, update-led]
 ---
 
 # Operating model and LiveOps

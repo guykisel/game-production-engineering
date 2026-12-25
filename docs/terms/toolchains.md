@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Workspaces, Builds]
+defines: [vendoring, pinning, provisioning, bootstrapping, self-contained workspace]
 ---
 
 # Vendoring, pinning and provisioning

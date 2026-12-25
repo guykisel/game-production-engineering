@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Builds, Capacity]
+defines: [multiprocessor builds]
 ---
 
 # Multiprocessor builds

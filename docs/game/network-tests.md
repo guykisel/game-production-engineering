@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Verification, Measurement]
+defines: [latency, jitter, packet loss]
 ---
 
 # Testing latency, jitter and packet loss

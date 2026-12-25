@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Builds, Capacity]
+defines: [build farm, build farms, build worker, build workers, worker, workers, eligible worker, eligible workers]
 ---
 
 # Game build farms
@@ -7,7 +8,7 @@ tags: [Explainer, Builds, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A build farm assigns [jobs](../terms/build.md) to machines called workers. A job might need a particular toolchain, target SDK, operating system or amount of memory. Only a subset of the farm can run it.
+A build farm assigns [jobs](../terms/build.md) to machines called workers. A job might need a particular toolchain, target SDK, operating system or amount of memory. An **eligible worker** meets those requirements. It might still be busy.
 
 Imagine ten workers. Eight can compile desktop code. The remaining two are the only ones set up to cook for a second target. When those two are busy, another cook waits even if all eight desktop workers are idle.
 

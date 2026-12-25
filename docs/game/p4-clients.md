@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Workspaces, Capacity]
+defines: [have list, partitioned workspace]
 ---
 
 # Choosing a P4 workspace type for CI

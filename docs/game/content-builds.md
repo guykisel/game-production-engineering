@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Content]
+defines: [cook, content build, cooking]
 ---
 
 # Game content builds and cooks

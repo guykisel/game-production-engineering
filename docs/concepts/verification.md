@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Verification, Playtesting]
+defines: [verification, validation]
 ---
 
 # Verification and validation

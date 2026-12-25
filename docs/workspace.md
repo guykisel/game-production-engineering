@@ -7,7 +7,7 @@ tags: [Worked example, Workspaces, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A fresh worker can take a job immediately. It needs 16 minutes to prepare the workspace and 12 to run the job. A compatible worker with the inputs already present will be free in six minutes.
+A [fresh worker](terms/clean.md) can take a job immediately. It needs 16 minutes to prepare the workspace and 12 to run the job. A compatible worker with the inputs already present will be free in six minutes.
 
 With no overlap, **starting now finishes in 28 minutes; waiting finishes in 18**.
 

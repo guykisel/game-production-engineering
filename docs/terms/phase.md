@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Delivery, Playtesting]
+defines: [pre-production, production phase, stabilization, prototype, vertical slice, R&D]
 ---
 
 # Production phases and prototypes

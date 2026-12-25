@@ -2,6 +2,7 @@
   "name": "guide-diagram-checks",
   "private": true,
   "scripts": {
+    "check": "rumdl check docs AGENTS.md CONTRIBUTING.md EDITING.md GRAPH.md README.md RIGHTS.md && typos docs AGENTS.md CONTRIBUTING.md EDITING.md GRAPH.md README.md RIGHTS.md && rumdl check-assets docs && python -m unittest discover -s tools && npm run lint:mermaid && zensical build --clean --strict && python tools/check_site.py",
     "lint:mermaid": "mermaid-lint --render"
   },
   "devDependencies": {

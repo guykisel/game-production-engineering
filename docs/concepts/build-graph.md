@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Builds]
+defines: [build graph, dependency graph, build target, dependency edge, target, targets]
 ---
 
 # Build targets and dependency graphs

@@ -1,5 +1,6 @@
 ---
 tags: [Reference, Measurement]
+defines: [Goal–Question–Metric, GQM]
 ---
 
 # Goal, question, metric

@@ -24,6 +24,7 @@ nav = [
     "sources/measurement.md",
     "sources/agents.md",
     "sources/tools.md",
+    "sources/writing.md",
   ] },
   { "Terminology" = [
     "terms/index.md",
@@ -39,6 +40,7 @@ nav = [
     "terms/failure.md",
     "terms/lint.md",
     "terms/caches.md",
+    "terms/clean.md",
     "terms/toolchains.md",
     "terms/updates.md",
     "terms/downloads.md",
