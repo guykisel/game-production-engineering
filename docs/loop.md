@@ -15,6 +15,8 @@ That’s 29 minutes **after** the check finished. Seventeen went into getting th
 
 Try putting the target and failing asset in the notification. Then ask when the recipient knew what to do next. A timestamp for opening the message can’t tell you that.
 
+[Follow the team through a change to its alerts](decision.md#a-completed-round) and see what it investigated next.
+
 ## Background
 
 [Playtest builds](game/playtests.md) · [Operating a game pipeline](game/operations.md) · [Distributed traces](concepts/traces.md)

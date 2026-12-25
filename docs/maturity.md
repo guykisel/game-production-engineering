@@ -20,6 +20,8 @@ Choose a target, workflow and time period. Pick the rows that matter to that pro
 
 Read across a row for progressively stronger evidence. **Unknown** means you haven’t checked. **Not applicable** needs a reason. If the examples don’t fit neatly, write down what you saw. Don’t average the columns into a studio score. A fast pipeline can still give the wrong job permission to deploy.
 
+Use the [decision worksheet](decision.md) to turn one gap into a change you can try and a result you can check.
+
 ## From change to play
 
 | Capability | Works in one case | Repeatable in normal use | Holds up when conditions change |
@@ -43,6 +45,16 @@ Read across a row for progressively stronger evidence. **Unknown** means you hav
 | [Tool maintenance](game/build-system-sdlc.md) | A maintainer can change the pipeline. | The change can be tested before affecting other teams. | A failed rollout can be contained and reversed while other teams keep working. |
 
 The first column describes limited evidence, **not a minimum safety standard**. Don’t defer required security controls until a team reaches a particular stage.
+
+## Across teams and over time
+
+| Capability | Works in one case | Repeatable in normal use | Holds up when conditions change |
+| --- | --- | --- | --- |
+| [Onboarding](onboarding.md) | A new starter opens the project with help. | They can make and verify a small change using the documented setup. | Someone at another site can do it while the usual helper is away. |
+| [Partner access](game/partners.md) | A partner delivers a usable asset. | The partner can verify changes with access limited to the work agreed. | The team can change or end access and check what happens to scheduled deliveries. |
+| [Dependencies](game/offline-builds.md) | Today’s build resolves the packages it needs. | A fresh machine can restore the inputs for a supported release. | A rehearsal with an unavailable upstream identifies which release steps can still run. |
+| [Cost attribution](cost-transfer.md) | Someone can explain last month’s farm bill. | The team can estimate cost per usable result by workflow, including retries. | A cost-cutting trial also checks for displaced labor and missed sessions. |
+| [Agent-assisted changes](agent-feedback.md) | An agent proposes a patch and reports a passing check. | A reviewer can reproduce the check and tell what the agent couldn’t verify. | A deliberately incomplete test exposes whether review catches a plausible but wrong fix. |
 
 ## Pick an improvement
 

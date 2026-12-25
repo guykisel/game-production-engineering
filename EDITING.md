@@ -121,7 +121,7 @@ python -X utf8 tools/guide.py checklist
 python -X utf8 tools/guide.py sources
 python -X utf8 tools/guide.py research "shared cache"
 rumdl fmt --diff docs/game/incremental.md
-rumdl check-assets docs
+rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
 ```
 
 These reports don’t edit pages. `suggest` accepts a plain text file or `-` for standard input. It favors longer matches, skips destinations already linked and suggests topics from matching pages. Pick the [page type](docs/topics.md) yourself. The tool can’t infer intent, distinguish every acronym or find every synonym.

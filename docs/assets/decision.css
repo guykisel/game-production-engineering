@@ -1,0 +1,27 @@
+/* SPDX-License-Identifier: MIT */
+.decision-sheet label, .decision-calc label { display: block; margin-top: 1em; }
+.decision-sheet textarea, .decision-calc input[type=number] {
+  display: block;
+  margin-top: .35em;
+  width: 100%;
+  padding: .5em;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: .25em;
+  font: inherit;
+  resize: vertical;
+}
+.decision-sheet textarea:focus, .decision-calc input:focus { outline: 2px solid var(--md-accent-fg-color); }
+.decision-sheet details, .decision-calc { margin: .5em 0 1em; }
+.decision-sheet summary, .decision-calc summary { cursor: pointer; font-weight: bold; }
+.decision-calc fieldset {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+  gap: .5em;
+  min-width: 0;
+  padding: 1em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+}
+.decision-calc legend { font-weight: bold; }
+.decision-calc output { grid-column: 1 / -1; }

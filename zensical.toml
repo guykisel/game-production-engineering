@@ -4,9 +4,12 @@ site_name = "Game Production Engineering"
 site_url = "https://guykisel.github.io/game-production-engineering/"
 repo_url = "https://github.com/guykisel/game-production-engineering"
 edit_uri = "edit/main/docs/"
+extra_javascript = ["assets/decision.js"]
+extra_css = ["assets/decision.css"]
 nav = [
   { "Field guide" = "index.md" },
   "scope.md",
+  "decision.md",
   "maturity.md",
   "topics.md",
   { "Source trails" = [

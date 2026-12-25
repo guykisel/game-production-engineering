@@ -29,6 +29,8 @@ Suppose a small change could save 20 seconds on 300 daily editor iterations. Tha
 
 Compare the likely benefit and upkeep with [the next best use of the time](../margin.md). A cheap fix to a frequent delay can beat an expensive fix to the longest step. That’s why it helps to [explain the original problem](../concepts/xy-problem.md) alongside the proposed fix.
 
+[Compare the options and record a follow-up](../decision.md) if the investment is still in doubt.
+
 ## Profiling the compiler
 
 If the timings point to code, separate compilation from linking and waiting for remote work. For compilation:

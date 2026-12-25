@@ -15,6 +15,8 @@ Suppose a better diagnostic costs twelve engineer-hours to build and maintain th
 
 Count investigations, not log messages. A thousand copies of one error might represent one person debugging one issue. And if an earlier answer rescues a scheduled session, the value of that session is missing from this calculation.
 
+[Try different costs and savings](decision.md#try-the-numbers) before committing the time.
+
 ## Background
 
 [A paid QA shift without a working build](qa-shift.md) · [The return on cutting costs](cost-cutting.md)

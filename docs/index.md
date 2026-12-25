@@ -9,7 +9,7 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 **Trying to fix something?** [Start with the symptom](cases.md#what-can-i-check-first). For example, [the editor shows the new texture but the console doesn’t](game/stale-content.md).
 
-**Deciding what to improve?** Use the [maturity matrix](maturity.md) to examine how often main is built, how soon someone can play a change, who can deploy to live and what happens when a credential expires.
+**Deciding what to improve?** Try the [decision worksheet](decision.md) to compare fixes and check the result. Use the [maturity matrix](maturity.md) to examine how often main is built, how soon someone can play a change, who can deploy to live and what happens when a credential expires.
 
 [Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 

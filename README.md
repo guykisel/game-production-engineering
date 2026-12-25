@@ -20,6 +20,7 @@ Start with concrete facts. Explain how they combine in game production, then sho
 
 ## Ways in
 
+- [Decision worksheet](docs/decision.md): compare alternatives, try a change and check the result.
 - [Maturity matrix](docs/maturity.md): assess a particular workflow using evidence, not a studio-wide score.
 - [Source trails](docs/sources/index.md): follow a claim to papers, slides, code and disagreements.
 - [Reference catalog](docs/concepts/index.md): short definitions, assumptions and external sources.
@@ -69,11 +70,13 @@ For the same full check as CI, activate the preview environment, run `npm ci --i
 ```sh
 rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
 typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
-rumdl check-assets docs
+rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
 python -m unittest discover -s tools
 zensical build --clean --strict
 python tools/check_site.py
 ```
+
+The full check also runs `node --test tools/decision.test.cjs` for the calculator and Markdown export. The two worksheet assets are referenced by Zensical configuration rather than Markdown, so `check_site.py` checks the rendered asset links instead.
 
 For Mermaid diagrams, use Node.js 22.12+ and run `npm ci --ignore-scripts` once, then `npm run lint:mermaid`.
 This checks tracked Markdown and diagram files with [mermaid-lint](https://github.com/jasonworden/mermaid-lint) and renders diagrams locally. Add new files to Git first. GitHub may use a different Mermaid version.
