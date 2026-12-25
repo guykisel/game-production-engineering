@@ -41,6 +41,12 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 - [Testing latency, jitter and packet loss](game/network-tests.md)
 - [What can a cloud GPU tell us about player performance?](game/client-performance.md)
 
+## Changing the tools and build system
+
+- [We released the tool. Who has it?](game/tool-releases.md)
+- [Who builds the build system?](game/build-system-sdlc.md)
+- [The rollback job needs the build server that just broke](rollback.md)
+
 ## Working across teams
 
 - [Who uses the pipeline?](game/customers.md) · [Roles and responsibilities](terms/roles.md) · [Measuring the service](game/indicators.md)

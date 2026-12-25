@@ -52,6 +52,8 @@ nav = [
     { "Operating the pipeline" = [
       "game/customers.md",
       "game/operations.md",
+      "game/build-system-sdlc.md",
+      "game/tool-releases.md",
       "game/cache-operations.md",
       "game/indicators.md",
     ] },
@@ -135,6 +137,7 @@ nav = [
     ] },
     { "Trust and operations" = [
       "service.md",
+      "rollback.md",
       "flaky.md",
       "diagnosis.md",
       "incidents.md",

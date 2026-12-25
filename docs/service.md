@@ -19,6 +19,7 @@ If the teams can stagger requests, the cheapest change may be to the schedule. I
 
 ## Related questions
 
+- [Who builds the build system?](game/build-system-sdlc.md)
 - [Would another build worker save this playtest?](workers.md)
 - [When is an internal failure an incident?](incidents.md)
 - [Why does recovery keep displacing prevention?](toil.md)
