@@ -10,7 +10,7 @@ tags: [Explainer, Collaboration, Operations]
 
 ## Example: successful package, launch failure
 
-A successful packaging job establishes that the package was produced. A launch check covers the version and type of machine on which it ran.
+A **green build** means the job passed its configured checks. If the game crashes on launch, check whether the job started the [installed game](../game/packaging.md) or stopped after creating the package.
 
 Twelve people are about to try a new level. The game crashes on launch. QA confirms the installed package ID. The build job compiled and packaged the game successfully but never started it.
 

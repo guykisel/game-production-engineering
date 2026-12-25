@@ -10,7 +10,10 @@ These links group common questions by the work involved. The [glossary](glossary
 | --- | --- |
 | Someone wants me to make an urgent release change. | [Verify the request](game/trusted-requests.md) |
 | Something broke. Everyone’s upset. | [Coordinate the response and send a first update](practice/incident.md) |
-| The build is green but it crashes on launch. | [Find out what actually ran](role/index.md) |
+| The build passed but the game crashes on launch. | [Check whether the job tested the installer](role/index.md#example-successful-package-launch-failure) |
+| Why is my build waiting when machines are idle? | [Check which workers can run it](game/build-farms.md) |
+| The console shows the wrong texture. | [Compare the installed version with the editor](game/stale-content.md) |
+| A test failed, then passed without a code change. | [Compare the two attempts](flaky.md) |
 | The dashboard is green but QA is stuck. | [Follow one change across the handoffs](game/distributed-dependencies.md) |
 | I can describe the symptom but don’t know what to check. | [Start with the symptom](cases.md#what-can-i-check-first) |
 | We restored service. What now? | [Check what’s still broken and learn from the incident](practice/after.md) |

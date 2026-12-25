@@ -79,6 +79,12 @@ Cut chat residue, inflated claims of importance, generic openings, unnamed “ex
 
 Prefer “Check the mounted content before clearing the cache” to “Follow best practices.” Give the reason, the observation that would change your mind and a safe next step. Link to the specific manual section or diagnostic tool and say what it can’t tell you. Keep a reference short when a recommendation would be forced. Use tables to compare like things, numbered steps for order and ordinary sentences for everything else.
 
+### Related terms and search
+
+Use the wording someone might know before learning the technical name. Put a symptom in the [FAQ](docs/start.md) or a worked example. For a genuine alternative name, give it beside the definition. A short **Related terms** section helps when similar expressions lead to different checks. For example, a [flaky test](docs/flaky.md#related-terms-intermittent-test-failures) and a false positive are different claims. Link to the exact meaning. Reserve `defines` for terms the page actually defines.
+
+[Google’s search guidance](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) recommends anticipating different reader vocabularies. Avoid [lists of keywords without context](https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing). Test the guide’s [own search](https://zensical.org/docs/setup/search/) separately. Check a symptom, a technical term and a phrase not used to write the page. Read the returned section and check the next link. A match alone doesn’t establish usefulness or predict web ranking.
+
 ### Engine and tool differences
 
 Describe the shared task, then identify where the procedure or evidence changes. For example, [exporting a Godot resource pack](docs/game/packaging.md) produces a different deliverable from exporting a runnable game. Use the product’s term for the operation. Link the relevant manual section or worked tutorial, including the version or platform when it matters. A documented option isn’t evidence that a project enabled it. Avoid a generic disclaimer or a fixed list of engines on every page.

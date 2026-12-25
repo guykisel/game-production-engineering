@@ -1,5 +1,6 @@
 ---
 tags: [Explainer, Content, Verification, Workspaces]
+defines: [stale assets, stale content]
 ---
 
 # Diagnosing stale content in a game build
@@ -8,7 +9,13 @@ tags: [Explainer, Content, Verification, Workspaces]
 
 Keep the failing package for comparison. Start at the device and work backwards until the installed data differs from the expected version.
 
-For example, the editor shows an updated blue sign while a console still displays the original red sign. Clearing the shared [cache](../terms/caches.md) before comparing the two can remove evidence.
+An old texture on a console is one example of **stale content**. The editor shows an updated blue sign, but the game still displays the original red sign. Clearing the shared [cache](../terms/caches.md) before comparing the two can remove evidence.
+
+## Related terms: stale assets and wrong variants
+
+- **Stale assets** are older versions of the intended files. Compare the [installed package and mounted content](packaging.md) with the requested revision.
+- **Wrong asset selection** can show the wrong texture even on a console with an up-to-date package. Check which [variant](selection.md) the material references.
+- A **stale cache entry** can supply an old result for changed inputs. Check [which inputs the cache key covers](../cache.md) before discarding the entry.
 
 ## What can you check before rebuilding?
 

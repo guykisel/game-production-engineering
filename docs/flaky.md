@@ -1,18 +1,25 @@
 ---
 tags: [Worked example, Verification, Operations]
+defines: [flaky test, intermittent failure, test order dependency]
 ---
 
 # Interpreting a passing retry
 
 > **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)
 
-A passing retry establishes the result of the second attempt. Test order and saved state may differ from the first attempt.
+If a test failed and then passed on a rerun, compare the two attempts. A change in test order or saved state can explain the difference even when the code is identical.
 
 For example, a mission test leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
 
 Keep the first failure. Try both orders on fresh fixtures, then repeat with shared state. If only one ordering fails, you have a more specific lead than “flaky.”
 
 [Keep and report the evidence from retries](role/retries.md)
+
+## Related terms: intermittent test failures
+
+- **Intermittent failure:** the failure occurs on some runs. A **flaky test** gives inconsistent results under apparently identical conditions. The cause can be in the game, the test or its environment.
+- **Test order dependency:** the outcome depends on which tests ran first. A fixed order can reproduce the failure every time.
+- **[False positive](terms/failure.md):** a check rejects a valid change. A passing retry alone does not establish that the first result was wrong.
 
 ## Background
 

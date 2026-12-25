@@ -1,6 +1,6 @@
 ---
 tags: [Explainer, Builds, Content]
-defines: [incremental build, incremental builds]
+defines: [incremental build, incremental builds, incremental compilation]
 ---
 
 # Incremental builds
@@ -13,18 +13,18 @@ For reuse of a result from a different build, see [build caches](../concepts/cac
 
 ## Related mechanisms
 
-| Purpose | Mechanism |
+| Related term | What changes |
 | --- | --- |
-| Reusing existing output | Check dependencies and skip tasks whose outputs are current |
-| Reusing a result from elsewhere | Retrieve a matching [cached result](../terms/caches.md) |
-| Running work concurrently | Run [independent actions in parallel](parallel-builds.md) |
+| Incremental compilation | Recompile affected units of code. A unit can be larger than the edited file. |
+| [Cache hit](../terms/clean.md) | A lookup finds a previous result. [Retrieving it](../slow-hit.md) still takes time. |
+| [Parallel build](parallel-builds.md) | Independent actions can run at the same time, even on a clean build. |
 
 A fresh [workspace](../terms/worker.md) can reuse a shared cache. A warm incremental build can skip work without contacting one. A [clean build](../terms/clean.md) may clear local outputs without clearing the shared cache.
 
 ## Incremental compilation by engine
 
 - **Godot engine source.** Godot uses [SCons](https://docs.godotengine.org/en/stable/engine_details/development/compiling/introduction_to_the_buildsystem.html). The [SCons dependency guide](https://scons.org/doc/production/HTML/scons-user/ch06.html) explains how it determines which targets need rebuilding. Godot’s single compilation unit option groups source files. This concerns compiling the engine, not importing project assets.
-- **Unity scripts.** [Assembly definitions](https://docs.unity3d.com/6000.0/Documentation/Manual/assembly-definitions-intro.html) separate C# scripts into assemblies. A change can require recompilation of the affected assembly and others that depend on it. The [incremental player build pipeline](https://docs.unity3d.com/2022.3/Documentation/Manual/incremental-build-pipeline.html) handles other work, including assets. A changed build callback can require a [clean build](../terms/clean.md).
+- **Unity scripts.** [Assembly definitions](https://docs.unity3d.com/6000.0/Documentation/Manual/assembly-definitions-intro.html) separate C# scripts into assemblies. Editing one script can make Unity recompile other scripts in the same assembly and in assemblies that depend on it. See [script compilation](code-builds.md#script-compilation). The [incremental player build pipeline](https://docs.unity3d.com/2022.3/Documentation/Manual/incremental-build-pipeline.html) handles other work, including assets. A changed build callback can require a [clean build](../terms/clean.md).
 - **Unreal Engine C++.** The [Unreal Build Tool settings](https://dev.epicgames.com/documentation/en-us/unreal-engine/build-configuration-for-unreal-engine) describe `bUseUBTMakefiles` for reusing target information and `bUseAdaptiveUnityBuild` for excluding files under active development from groups compiled together. Here “unity” means combining source files. [Iterative cooking](https://dev.epicgames.com/documentation/en-us/unreal-engine/cooking-content-in-unreal-engine) is a separate option for content.
 
 [C++ profiling examples](profiling-builds.md#profiling-the-compiler) · [CppCast: C++ Build Insights](https://cppcast.com/cpp-build-insights/) (podcast listing, MSVC build performance)

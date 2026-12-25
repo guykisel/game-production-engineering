@@ -1,6 +1,6 @@
 ---
 tags: [Explainer, Builds, Capacity]
-defines: [build farm, build farms, eligible worker, eligible workers]
+defines: [build farm, build farms, eligible worker, eligible workers, build queue, worker pool]
 ---
 
 # Game build farms
@@ -11,7 +11,11 @@ A build farm assigns [jobs](../terms/build.md) to [workers](../terms/worker.md).
 
 A farm has ten workers in this example. Eight can compile desktop code. The remaining two are the only ones set up to [cook](content-builds.md) for a second target. When those two are busy, another cook waits even if all eight desktop workers are idle.
 
-For a useful capacity chart, start with a waiting job. Count workers eligible to run it. Then separate time spent waiting for one from time spent preparing its [workspace](../terms/worker.md).
+## Related terms: build queues and worker pools
+
+- **Build queue:** jobs waiting for a worker. Measure queue time separately from [workspace setup](../terms/worker.md#where-does-the-work-happen) after assignment.
+- **Worker pool:** a group of workers available to the scheduler. An idle worker may lack the required SDK.
+- **Runner, agent and executor:** [tool-specific terms](../terms/worker.md#what-runs-the-work) for different parts of the execution system. An offline runner cannot start a new job from the scheduler. A busy executor already has one.
 
 For sizing a pool, use the [workload](../terms/workload.md) of the jobs it can run rather than [team size](../terms/size.md).
 
