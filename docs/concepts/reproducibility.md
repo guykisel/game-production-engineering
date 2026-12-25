@@ -13,6 +13,6 @@ A compiler that consults an undeclared system library can happen to give identic
 
 “Can we make a working patch for last year’s branch?” is a useful, separate question. Name the outcome you need before comparing results.
 
-[Bazel: Hermeticity](https://bazel.build/basics/hermeticity) · [Reproducible Builds definition](https://reproducible-builds.org/docs/definition/) · [Toolchain distribution](../game/toolchains.md)
+[Bazel: Hermeticity](https://bazel.build/basics/hermeticity) · [Reproducible Builds definition](https://reproducible-builds.org/docs/definition/) · [Offline delivery](../game/offline-builds.md) · [Toolchain distribution](../game/toolchains.md)
 
 <!-- AUTHOR NOTES: Avoid treating a successful historical launch as a byte-level comparison. -->

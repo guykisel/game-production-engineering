@@ -67,6 +67,7 @@ nav = [
       "game/toolchains.md",
       "game/partners.md",
       "game/supply-chain.md",
+      "game/offline-builds.md",
     ] },
     { "Shipping to players" = [
       "game/selection.md",

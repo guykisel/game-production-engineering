@@ -54,6 +54,7 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 - [Who uses the pipeline?](game/customers.md) · [Roles and responsibilities](terms/roles.md) · [Measuring the service](game/indicators.md)
 - [Distributed workers](game/distributed.md) · [Perforce topology](game/perforce.md) · [Toolchain distribution](game/toolchains.md)
 - [Partner access](game/partners.md) · [External dependencies](game/supply-chain.md)
+- [We vendored everything. Can we ship without internet access?](game/offline-builds.md)
 
 ## Reaching the player
 

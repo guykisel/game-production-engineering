@@ -20,6 +20,6 @@ A supplier can finish its contract years before the last game update that includ
 
 For a proposed engine upgrade, draw two paths. Which components have to change? Who can supply, verify and approve each change? The longest wait may sit outside the studio even when the code change is small.
 
-[Provenance](../concepts/provenance.md) · [Critical path](../concepts/critical-path.md) · [Time zones](../handoff.md)
+[Dependencies behind a service](offline-builds.md) · [Provenance](../concepts/provenance.md) · [Critical path](../concepts/critical-path.md) · [Time zones](../handoff.md)
 
 <!-- AUTHOR NOTES: A compatibility check and a rights decision require different evidence. Do not infer license conditions from availability. -->

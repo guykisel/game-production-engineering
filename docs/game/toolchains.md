@@ -15,6 +15,6 @@ One option is to keep permitted binaries, scripts, plugins and tools in version 
 
 Try the old branch on a fresh, authorized machine. Record which steps needed a previously installed tool, a still-available download, an entitlement or a compatible host. An engineer’s warm workspace can hide every one of those requirements.
 
-[Releasing a tool to multiple games](tool-releases.md) · [Vendoring and pinning](../terms/toolchains.md) · [Reproducibility](../concepts/reproducibility.md) · [P4 topology](perforce.md)
+[Can we ship offline?](offline-builds.md) · [Releasing a tool to multiple games](tool-releases.md) · [Vendoring and pinning](../terms/toolchains.md) · [Reproducibility](../concepts/reproducibility.md) · [P4 topology](perforce.md)
 
 <!-- AUTHOR NOTES: Contrast two projects with the same pinned versions and different distribution mechanisms. Never assume redistribution rights. -->
