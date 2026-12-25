@@ -13,7 +13,11 @@ In this example, the incremental path already exists. Nobody connected it to the
 
 The compiler team could halve compile time. Someone else could add an incremental preview option, provided it gives the artist the evidence they need. It wouldn’t replace a clean release build.
 
-For each handoff, ask what the next person or tool receives, what information gets lost and who can tell whether the result was useful. A scope of attention can be wider than a scope of ownership.
+For each handoff, ask what the next person or tool receives, what information gets lost and who can tell whether the result was useful. You don’t have to own every system to follow the work through it.
+
+An incremental preview is a shortcut. That’s the point. The artist can check the lighting without waiting for a release package. Someone still has to check that the lighting data makes it into the release.
+
+The same question comes up when a team [vendors a dependency](game/package-management.md) or [skips rendering in a test](game/headless.md): **What did we stop doing here, and where, if anywhere, does it still need to happen?**
 
 [Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Who uses the pipeline?](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
 
