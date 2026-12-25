@@ -21,7 +21,7 @@ even in comments or review discussions. Label invented examples. Credit sources 
 
 ## Plain English is fine
 
-Write the point in your own words. If you use an assistant, ask for [format and link only](EDITING.md#format-and-link-only). You don’t need an assistant to contribute.
+Write the point in your own words. If you use an assistant, ask for [format and link only](EDITING.md#format-and-link-only). You can also leave [a request or review note](EDITING.md#requests-and-review-comments) beside a paragraph. You don’t need an assistant to contribute. See the [prose and visual style guide](EDITING.md#style-guide) for examples.
 
 ## Add a page
 

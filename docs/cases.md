@@ -5,6 +5,19 @@
 
 These are hypothetical cases. The numbers illustrate a mechanism or a decision, not benchmarks for a studio.
 
+## What can I check first?
+
+| What you see | First check |
+| --- | --- |
+| The console still shows yesterday’s art | [Compare the launched package and mounted content](game/stale-content.md) before clearing a cache. |
+| A playtest is about to start on a fallback build | [Can this version answer today’s question?](playtest.md#before-the-session) |
+| A job is waiting while machines sit idle | [Which workers can actually run it?](game/build-farms.md) |
+| A cache hit takes longer than rebuilding | [Compare transfer and unpacking time with local work](slow-hit.md). |
+| A test passes on retry | [What changed between attempts?](flaky.md) Keep the first failure. |
+| A fresh install skips the tutorial | [Check the account and saved profile](game/new-player.md), not just the device. |
+| Two players see different things | [Check what the second client observed](game/multiplayer-tests.md), not just server state. |
+| The QA shift has started but nobody can play | [Check what testing can still go ahead](qa-shift.md) while waiting for the candidate. |
+
 ## Playtests and feedback
 
 - [What counts as a successful playtest build?](playtest.md)

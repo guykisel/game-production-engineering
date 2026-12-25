@@ -10,6 +10,8 @@ defines: [cache, caches, compiler cache, build cache, dependency cache]
 
 “We cleared the cache” isn’t enough information to reproduce a build problem. Start with what was reused and which work that avoided.
 
+A **cache** can mean the place storing results, the mechanism deciding whether to reuse one, or the copy itself. “The cache is down” might mean the service is unreachable. “The cache is wrong” might mean the lookup chose a perfectly good result for the wrong inputs.
+
 | Kind of reuse | Example | Work a hit can avoid |
 | --- | --- | --- |
 | File revision | [P4 Proxy](../game/perforce.md) | Transferring a depot revision over a distant link |
@@ -26,6 +28,8 @@ These overlap. A CI cache might transport a compiler cache. Restoring the archiv
 **Local, shared and regional** describe where the data is available. **Memory, disk and object storage** describe where it’s kept. Neither tells you what makes an entry valid.
 
 An [incremental build](../game/incremental.md) may skip a step because its output is still current. A release artifact you must retain shouldn’t exist only in an evictable cache.
+
+When someone reports a hit, ask: **Which client asked for what, which layer answered, and which work didn’t run?** If you’re chasing [an old texture](../game/stale-content.md), first check that the device loaded the package you’re investigating.
 
 [Build cache keys](../concepts/cache.md) · [Cache coverage](../cache-coverage.md) · [Cold workers](../elastic.md)
 

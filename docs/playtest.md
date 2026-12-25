@@ -13,6 +13,14 @@ Before shortening the cue, check the installed version. If the group played yest
 
 Record two outcomes separately: **the session ran** and **the group encountered the intended change**. Falling back to a known good build can save the first while giving up the second.
 
+## Before the session
+
+1. **What decision will we make?** For example, should we move the warning cue earlier?
+2. **Can we confirm the change is present?** Have someone outside the test group reach the encounter on the installed candidate. If it’s missing, [check the content that actually loaded](game/stale-content.md).
+3. **What can the fallback tell us?** Yesterday’s build might let us measure how often people missed the old cue. It can’t show whether the new cue helped.
+
+If the group switches to the old build, change the question in the session notes too. That way nobody reads “seven out of eight missed it” as a result for the new cue.
+
 ## Background
 
 [Playtest builds](game/playtests.md) · [Packaging and installing a game](game/packaging.md) · [Service level objectives](concepts/slo.md)

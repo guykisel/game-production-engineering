@@ -13,7 +13,7 @@ A successful package doesn’t guarantee a successful install. Suppose a new pac
 
 ![Code and content follow separate paths into one package. The launched version depends on the installation.](../figures/package.svg)
 
-Which version did they run? A package identifier recorded at launch answers a different question from the latest successful upload. If content updates separately, record the loaded content version too.
+Which version did they run? If [yesterday’s texture is still there](stale-content.md), check this before rebuilding. A package identifier recorded at launch answers a different question from the latest successful upload. If content updates separately, record the loaded content version too.
 
 ## Foundations
 

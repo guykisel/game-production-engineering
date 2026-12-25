@@ -4,7 +4,7 @@
 
 Public work in progress. Generated drafts still need human review. This independent guide does not represent an employer.
 
-[Give feedback or suggest a topic](https://github.com/guykisel/game-production-engineering/issues/new) · [Editorial workflow](EDITING.md) · [Rights and credits](RIGHTS.md)
+[Give feedback or suggest a topic](https://github.com/guykisel/game-production-engineering/issues/new) · [Editorial workflow](EDITING.md) · [Style guide](EDITING.md#style-guide) · [Rights and credits](RIGHTS.md)
 
 Original guide and illustrations: [CC BY 4.0](LICENSE.md#guide-and-illustrations-cc-by-40). Tooling: [MIT](LICENSES/MIT.txt). [How to credit the guide and what’s excluded](LICENSE.md).
 

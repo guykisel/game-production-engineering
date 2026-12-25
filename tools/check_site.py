@@ -28,7 +28,10 @@ def check(root):
                 or b'/blob/main/LICENSE.md"' not in html):
             raise ValueError(f'Missing guide license or scope link: {page}')
     for path in site.rglob('*'):
-        if path.suffix in {'.html', '.json'} and b'AUTHOR NOTES' in path.read_bytes():
+        if path.suffix not in {'.html', '.json'}:
+            continue
+        content = path.read_bytes()
+        if any(marker in content for marker in (b'AUTHOR NOTES', b'GUIDE REQUEST:', b'GUIDE REVIEW:')):
             raise ValueError(f'Editorial notes exposed in {path}')
     print(f'{len(expected)} pages built and indexed; no editorial note markers found.')
 

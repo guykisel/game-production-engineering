@@ -22,6 +22,7 @@ All seven descriptions could apply to **one hypothetical project at the same tim
 - [Build, local and remote builds, CI jobs, artifacts and packages](build.md)
 - [Game DevOps and game production engineering](../scope.md)
 - [Build engineer and related roles](../terms/roles.md)
+- [Workers, executors, runners and workspaces](worker.md)
 - [Which cache?](caches.md)
 - [Clean builds, fresh workers and cold caches](clean.md)
 - [Linter, formatter, autofix and gate](lint.md)

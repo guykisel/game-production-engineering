@@ -1,6 +1,6 @@
 ---
 tags: [Explainer, Workspaces]
-defines: [workspace, workspaces, derived data]
+defines: [derived data]
 ---
 
 # Game workspaces and derived data
@@ -8,7 +8,7 @@ defines: [workspace, workspaces, derived data]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-Two workspaces at the same revision can take very different amounts of time to open a level. One may already have platform-specific shader data. The other may have to fetch or generate it.
+Two [workspaces](../terms/worker.md) at the same revision can take very different amounts of time to open a level. One may already have platform-specific shader data. The other may have to fetch or generate it.
 
 It helps to separate three kinds of files:
 

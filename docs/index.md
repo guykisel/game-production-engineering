@@ -7,6 +7,8 @@ A field guide to **game DevOps and game production engineering** for people who 
 
 The goal is to collect what practitioners can broadly agree on, explain where practices differ and untangle terms like [build](terms/build.md) that mean different things across tools and teams. [How the guide works and why we choose local definitions](scope.md#why-pick-a-definition)
 
+**Trying to fix something?** [Start with the symptom](cases.md#what-can-i-check-first). For example, [the editor shows the new texture but the console doesn’t](game/stale-content.md).
+
 [Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 
 [Explore the source trails](sources/index.md): papers, studio talks, public discussions and code behind the examples.
