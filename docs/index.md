@@ -30,7 +30,8 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 ## Automated game testing
 
-- [Automating the New Player Experience](game/new-player.md)
+- [New Player Experience: where do we get fresh accounts?](game/new-player.md)
+- [The pipeline is in the cloud. Where’s the console?](game/console-lab.md)
 - [What can we test without a GPU?](game/headless.md)
 - [The door opened. For which player?](game/multiplayer-tests.md)
 - [Testing latency, jitter and packet loss](game/network-tests.md)

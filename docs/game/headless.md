@@ -20,6 +20,6 @@ A **headless** run may have no interactive window. Be more specific about render
 
 A worker with rendering disabled can still test progression, save/load and networking if the relevant code runs. It can’t show that another panel covered the prompt. Route a visual check to a rendering-capable worker. If none is available, report **not run** rather than passing the check on the strength of the trigger alone.
 
-[New Player Experience](new-player.md) · [Multiplayer tests](multiplayer-tests.md) · [Client performance](client-performance.md) · [Worker eligibility](build-farms.md)
+[New Player Experience](new-player.md) · [Multiplayer tests](multiplayer-tests.md) · [Client performance](client-performance.md) · [Console labs](console-lab.md) · [Worker eligibility](build-farms.md)
 
 <!-- AUTHOR NOTES: Check runtime capabilities and actual assertions. Do not infer hardware from a job label or assume all engines interpret headless the same way. -->
