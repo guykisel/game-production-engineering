@@ -25,6 +25,8 @@ Review the false alarms with the people who would have been blocked. You might f
 - [Did the pipeline improve, or did the workload change?](mix.md)
 - [When should an agent’s advice become a rule?](automation.md)
 
+**Source trail:** [Did the agent solve the task, or pass the test?](sources/agents.md)
+
 <!-- AUTHOR NOTES · Practice · proposed, not copy
 What evidence would justify moving from advice to a blocking gate?
 

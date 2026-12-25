@@ -31,4 +31,6 @@ One compromise: keep the observation in the game and the expected result in a se
 
 [Unreal automation test plugins](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) · [Gauntlet](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Testability](../concepts/testability.md) · [Multiplayer tests](multiplayer-tests.md)
 
+**Source trail:** [What does the test see?](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
+
 <!-- AUTHOR NOTES: These are placement choices, not engine requirements. An editor run, an updated content package and a full game rebuild are distinct costs. No claim that test code belongs in player builds. -->

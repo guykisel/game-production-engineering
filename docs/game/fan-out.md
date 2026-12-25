@@ -33,4 +33,6 @@ Count **requests**, **actions ready to run** and **actions actually running** se
 
 [Dean and Barroso: The Tail at Scale](https://research.google/pubs/the-tail-at-scale/) · [Multiprocessor builds](parallel-builds.md) · [Build graphs](../concepts/build-graph.md) · [Build farms](build-farms.md) · [The last platform to finish](../capacity-ceiling.md) · [Amdahl’s law](../concepts/amdahls-law.md)
 
+**Source trail:** [What has to run again?](../sources/builds.md) · [Where is the queue, and who can see it?](../sources/capacity.md)
+
 <!-- AUTHOR NOTES: Synthetic scale, not a benchmark. The diagram shows one target and a single link step. Distinguish graph width from actual concurrency and CPU time from elapsed time. -->

@@ -27,6 +27,8 @@ Give the agent the cheapest check that can answer the question at hand. Ask it t
 - [When should an agent’s advice become a rule?](automation.md)
 - [Do more edits turn into more playable changes?](delivery.md)
 
+**Source trail:** [Did the agent solve the task, or pass the test?](sources/agents.md)
+
 <!-- AUTHOR NOTES · Bridge · proposed, not copy
 What question can the agent ask the tools it already has?
 

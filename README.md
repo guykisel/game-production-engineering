@@ -16,6 +16,7 @@ Start with concrete facts. Explain how they combine in game production, then sho
 
 ## Ways in
 
+- [Source trails](docs/sources/index.md): follow a claim to papers, slides, code and disagreements.
 - [Reference catalog](docs/concepts/index.md): short definitions, assumptions and external sources.
 - [Game production systems](docs/index.md#game-production-systems): start with [code builds](docs/game/code-builds.md), [content cooks](docs/game/content-builds.md) or [version control](docs/game/version-control.md).
 - [Worked examples](docs/cases.md): decisions illustrated with hypothetical cases.

@@ -22,4 +22,6 @@ A worker with rendering disabled can still test progression, save/load and netwo
 
 [New Player Experience](new-player.md) · [Multiplayer tests](multiplayer-tests.md) · [Client performance](client-performance.md) · [Console labs](console-lab.md) · [Worker eligibility](build-farms.md)
 
+**Source trail:** [What does the test see?](../sources/tests.md) · [What makes two frames different enough to investigate?](../sources/visual.md)
+
 <!-- AUTHOR NOTES: Check runtime capabilities and actual assertions. Do not infer hardware from a job label or assume all engines interpret headless the same way. -->

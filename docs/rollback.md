@@ -30,4 +30,6 @@ That exercise can reveal a missing step. It doesn’t prove restoration works. R
 
 [Worker images](game/worker-images.md) · [The build system’s own lifecycle](game/build-system-sdlc.md) · [AWS: Ensuring rollback safety](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) · [Google SRE: Canarying releases](https://sre.google/workbook/canarying-releases/)
 
+**Source trail:** [How do you test the machines that run the tests?](sources/workers.md)
+
 <!-- AUTHOR NOTES: Synthetic circular dependency. No claim that an independent deployment path is sufficient for recovery of mutable state. -->

@@ -30,4 +30,6 @@ Track the path from each supported site, workstation configuration and worker im
 
 [When the hit rate gets better and builds get worse](../cache-coverage.md) · [When a hit costs more than a miss](../slow-hit.md) · [Safe reuse](../cache.md)
 
+**Source trail:** [Where did the cache hit go?](../sources/cache.md)
+
 <!-- AUTHOR NOTES: The three caches are independent examples, not a required stack. An expected local hit can legitimately eliminate all shared reads. Review against current engine behavior. -->

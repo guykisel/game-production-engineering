@@ -22,4 +22,6 @@ Some prerequisites live [outside the build graph](../game/distributed-dependenci
 
 [Game version control](../game/version-control.md) · [Game code builds](../game/code-builds.md) · [Game content builds and cooks](../game/content-builds.md) · [Packaging and installing a game](../game/packaging.md) · [What has to happen before a change is playable?](../artifact.md)
 
+**Source trail:** [What has to run again?](../sources/builds.md)
+
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

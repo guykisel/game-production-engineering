@@ -23,4 +23,6 @@ Record where the delay was added and the observed arrival gaps. Don’t accident
 
 [Unreal network emulation](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine) · [RFC 3393 on packet delay variation](https://www.rfc-editor.org/rfc/rfc3393.html) · [Multiplayer tests](multiplayer-tests.md)
 
+**Source trail:** [A match, an allocation and a connection](../sources/matchmaking.md)
+
 <!-- AUTHOR NOTES: Four synthetic packets, no loss or reordering. The illustration shows delay variation, not an estimate of a standardized jitter statistic. -->

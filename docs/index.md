@@ -9,6 +9,8 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 [Describe a project](terms/index.md) using its operating model, team, production phase and workload. [Browse by topic](topics.md) across definitions, game systems and worked examples.
 
+[Explore the source trails](sources/index.md): papers, studio talks, public discussions and code behind the examples.
+
 ## Game production systems
 
 | Topic | What it covers |

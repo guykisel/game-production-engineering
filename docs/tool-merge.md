@@ -29,4 +29,6 @@ Source delivery lets a team change the tool without waiting for the supplier. Th
 
 [Git merge](https://git-scm.com/docs/git-merge) · [P4 integrate](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_integrate.html) · [We released the tool. Who has it?](game/tool-releases.md) · [Integrating changes](game/integration.md)
 
+**Source trail:** [Who tests the tools, and who uses them?](sources/tools.md)
+
 <!-- AUTHOR NOTES: Invented data contract. No particular engine’s units implied. A textual merge does not establish behavioral compatibility. -->

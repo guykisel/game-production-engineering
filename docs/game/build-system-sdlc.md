@@ -32,4 +32,6 @@ If every experiment waits for a full cook, a smaller test input may pay off. If 
 
 [Developer tool releases](tool-releases.md) · [Enabling systems](../concepts/enabling-systems.md) · [Testability](../concepts/testability.md) · [When the rollback needs the broken pipeline](../rollback.md) · [Operating a game pipeline](operations.md)
 
+**Source trail:** [How do you test the machines that run the tests?](../sources/workers.md) · [Who tests the tools, and who uses them?](../sources/tools.md)
+
 <!-- AUTHOR NOTES: A comparison of hypothetical workflows, not a claim about relative investment across studios. Distinguish source submission, deployment, exposure and recovery. -->

@@ -27,4 +27,6 @@ No shared reads can also be good news. Maybe a newly prewarmed local cache serve
 
 [Operating a DDC](game/cache-operations.md) · [Workload mix](mix.md) · [The shutdown test](shutdown.md)
 
+**Source trail:** [Where did the cache hit go?](sources/cache.md)
+
 <!-- AUTHOR NOTES: Synthetic server-side request counts. Fewer hits do not by themselves establish latency or the cause of a slowdown. -->

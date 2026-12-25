@@ -25,4 +25,6 @@ Count time from reservation until the next test can use the device. Installation
 
 [Multiplayer tests](multiplayer-tests.md) · [Eligible workers](build-farms.md) · [Moving the bottleneck](../bottleneck.md)
 
+**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [How fresh is a fresh test account?](../sources/accounts.md)
+
 <!-- AUTHOR NOTES: Example topology only. No universal claim about cloud offerings, device location or platform-specific access terms. -->

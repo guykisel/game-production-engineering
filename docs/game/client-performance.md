@@ -23,4 +23,6 @@ A cloud test can miss a regression that only appears under a tight memory budget
 
 [Epic’s performance profiling guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine) · [Multiplayer automation](multiplayer-tests.md) · [Player device budgets](player-delivery.md)
 
+**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [What makes two frames different enough to investigate?](../sources/visual.md)
+
 <!-- AUTHOR NOTES: Synthetic timings. Repeated cloud measurements are not guaranteed stable or representative. The relevant distinction is tested configuration versus intended claim. -->

@@ -24,4 +24,6 @@ The same green check can be a complete answer for one person and irrelevant to t
 
 [Playtest builds](playtests.md) · [Feedback loops](../loop.md) · [Roles](../terms/roles.md)
 
+**Source trail:** [What makes two frames different enough to investigate?](../sources/visual.md)
+
 <!-- AUTHOR NOTES: Describe a task and the evidence it needs, not assumptions about a discipline’s technical skill. -->

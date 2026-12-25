@@ -17,4 +17,6 @@ If the new installer looks faster, check whether it moved a download from the st
 
 [Size terminology](../terms/downloads.md) · [One small edit](../patch-size.md) · [Content selection](selection.md)
 
+**Source trail:** [Which files from the last release still matter?](../sources/release.md)
+
 <!-- AUTHOR NOTES: Use supported devices and network conditions, not invented demographics. A smaller initial install can move cost to launch. -->

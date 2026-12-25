@@ -15,4 +15,6 @@ If the burst lasts fifteen minutes and the first new worker becomes ready at min
 
 [A pool at capacity](capacity-ceiling.md) · [Distributed workers](game/distributed.md) · [Perforce topology](game/perforce.md) · [Already warm or available now?](workspace.md)
 
+**Source trail:** [Where is the queue, and who can see it?](sources/capacity.md)
+
 <!-- AUTHOR NOTES: Logical bytes are not billed egress. Prefer measurements of first usable results and the effect on existing users. -->

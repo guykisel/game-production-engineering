@@ -30,4 +30,6 @@ A reporting outage might delay a dashboard. A required signing service can stop 
 
 [The game runs offline. Does the studio?](distributed-dependencies.md) · [Managing vendored packages](package-management.md) · [Vendoring](../terms/toolchains.md) · [Hermetic builds](../concepts/reproducibility.md) · [Third-party dependencies](supply-chain.md) · [Worker images](worker-images.md)
 
+**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+
 <!-- AUTHOR NOTES: Independent examples of service dependencies. No universal claim about signing, time synchronization or package management. A local proxy does not imply all required packages are already stored or reviewed. -->

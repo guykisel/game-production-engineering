@@ -29,4 +29,6 @@ Keep a separate [playtest](playtests.md) question: would someone who has never p
 
 [Testability](../concepts/testability.md) · [What can we test without a GPU?](headless.md) · [Console labs](console-lab.md) · [The green retry](../flaky.md)
 
+**Source trail:** [How fresh is a fresh test account?](../sources/accounts.md)
+
 <!-- AUTHOR NOTES: Invented account lifecycle. Distinguish server-side state from installed state and human familiarity. Never assume permission to create, reset or recycle platform identities. -->

@@ -21,4 +21,6 @@ Don’t predict patch size from bundle size alone. [SteamPipe](https://partner.s
 
 [Player delivery](game/player-delivery.md) · [Size terminology](terms/downloads.md) · [Which content belongs?](game/selection.md)
 
+**Source trail:** [Which files from the last release still matter?](sources/release.md)
+
 <!-- AUTHOR NOTES: Decimal units and one successful transfer per device. Compare player traffic separately from publisher egress and cost. -->

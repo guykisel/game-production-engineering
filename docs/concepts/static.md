@@ -22,4 +22,6 @@ A [linter](../terms/lint.md) is one way to present findings. Static analysis can
 
 [Integrating game changes](../game/integration.md) · [When does a failure become actionable?](../diagnosis.md) · [What can we know before the build?](../preflight.md) · [Can this icon ship on the target?](../rule.md) · [AI wrote the fix. How does it know it worked?](../agent-feedback.md) · [When should an agent’s advice become a rule?](../automation.md)
 
+**Source trail:** [From a CI job to a missing game asset](../sources/lint.md)
+
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

@@ -15,4 +15,6 @@ Permission to use the recording is a separate question. Link to the relevant agr
 
 [W3C: PROV overview](https://www.w3.org/TR/prov-overview/) · [External dependencies](../game/supply-chain.md) · [Tracing changes](../trace.md)
 
+**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+
 <!-- AUTHOR NOTES: Keep attribution, permission and lineage distinct. No claim that provenance records grant rights. -->

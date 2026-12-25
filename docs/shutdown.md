@@ -27,4 +27,6 @@ The fifteen rejections count as useful feedback. None produced a playable build.
 
 [Measuring a build farm](game/indicators.md) · [What failed?](terms/failure.md) · [Cost cutting](cost-cutting.md)
 
+**Source trail:** [What would change the investment decision?](sources/measurement.md)
+
 <!-- AUTHOR NOTES: Thought experiment only. No outage claim. Count requests outside the service being evaluated and distinguish avoidable spend from commitments. -->

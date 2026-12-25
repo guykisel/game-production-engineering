@@ -29,6 +29,8 @@ One more test belongs elsewhere: a perfectly loadable icon that says “Quit” 
 - [What can we know before the build?](preflight.md)
 - [Who checks the validator?](validation.md)
 
+**Source trail:** [From a CI job to a missing game asset](sources/lint.md)
+
 <!-- AUTHOR NOTES · Worked example · proposed, not copy
 How would a precise asset rule avoid blocking a legitimate change?
 

@@ -26,4 +26,6 @@ An [incremental build](../game/incremental.md) may skip a step because its outpu
 
 [Build cache keys](../concepts/cache.md) · [Cache coverage](../cache-coverage.md) · [Cold workers](../elastic.md)
 
+**Source trail:** [Where did the cache hit go?](../sources/cache.md)
+
 <!-- AUTHOR NOTES: Categories describe what gets reused, not mutually exclusive products. Distinguish restoring a directory from validating its contents. -->

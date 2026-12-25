@@ -22,4 +22,6 @@ Disabling an encounter doesn’t remove its assets from a package. Check the fin
 
 [Epic: cooking and chunks](https://dev.epicgames.com/documentation/en-us/unreal-engine/cooking-content-and-creating-chunks-in-unreal-engine) · [Provenance](../concepts/provenance.md) · [Target rules](../rule.md) · [Patch size](../patch-size.md)
 
+**Source trail:** [Which files from the last release still matter?](../sources/release.md)
+
 <!-- AUTHOR NOTES: Use invented content only. Selection, confidentiality and permission to distribute are different from technical reachability. -->

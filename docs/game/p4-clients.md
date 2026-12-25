@@ -33,4 +33,6 @@ If file transfer dominates, investigate [proxy placement](perforce.md) instead. 
 
 [CI workspace setup](ci-workspaces.md) · [Cold workers](../elastic.md)
 
+**Source trail:** [How do you test the machines that run the tests?](../sources/workers.md)
+
 <!-- AUTHOR NOTES: Check version-specific support, replication and recovery in the deployed topology. Recovery column refers to have-list records, not unsaved edits or depot file durability. -->

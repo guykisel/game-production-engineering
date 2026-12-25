@@ -25,6 +25,8 @@ Follow a sample of changes through to the playable version. Count attempts separ
 - [Can a faster build leave throughput unchanged?](flow.md)
 - [When should we stop optimizing?](margin.md)
 
+**Source trail:** [Did the agent solve the task, or pass the test?](sources/agents.md)
+
 <!-- AUTHOR NOTES · Synthesis · proposed, not copy
 What changes when the cost of drafting falls?
 

@@ -24,4 +24,6 @@ Real tests share machines, fixtures and outages. If one failure takes down every
 
 [The green retry](flaky.md) · [False positives](concepts/precision.md) · [Meta: estimating test flakiness](https://engineering.fb.com/2020/12/10/developer-tools/probabilistic-flakiness/)
 
+**Source trail:** [What does the test see?](sources/tests.md)
+
 <!-- AUTHOR NOTES: Model independent false alarms on a correct candidate, not the probability of product defects. Round to one decimal point. -->

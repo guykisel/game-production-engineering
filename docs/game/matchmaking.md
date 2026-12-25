@@ -27,4 +27,6 @@ A match can form successfully and still land on the wrong server version for the
 
 [Testability](../concepts/testability.md) · [Multiplayer tests](multiplayer-tests.md) · [Fresh accounts](new-player.md) · [Crossplay](../crossplay.md)
 
+**Source trail:** [A match, an allocation and a connection](../sources/matchmaking.md)
+
 <!-- AUTHOR NOTES: Invented rating rule, not a vendor default. Test-only setup assumes authorized, isolated environments. Eligibility is not a guarantee of selection. -->

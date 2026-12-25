@@ -23,4 +23,6 @@ Language, territory, publisher, rating and geographic availability aren’t inte
 
 [Release states](../terms/release.md) · [Data-only updates](../terms/updates.md) · [Crossplay](../crossplay.md) · [Rollout versus experiment](../rollout.md)
 
+**Source trail:** [Which files from the last release still matter?](../sources/release.md)
+
 <!-- AUTHOR NOTES: Do not publish private certification details or assume a particular platform cadence. Verify public requirements for the actual product and region. -->

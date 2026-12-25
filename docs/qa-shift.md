@@ -29,4 +29,6 @@ Track when the partner could start the assigned test, not just when CI finished 
 
 [Partner workspaces](game/partners.md) · [Playtest readiness](game/playtests.md) · [Cost transfer](concepts/unit-cost.md) · [The value of a deadline](playtest.md)
 
+**Source trail:** [What would change the investment decision?](sources/measurement.md)
+
 <!-- AUTHOR NOTES: Synthetic paid reservation with a fixed eight-hour window. Contract terms, alternatives and opportunities to reschedule vary. No assumption that completed tests scale linearly with person-hours. -->

@@ -21,4 +21,6 @@ The same question comes up when a team [vendors a dependency](game/package-manag
 
 [Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Who uses the pipeline?](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
 
+**Source trail:** [Who tests the tools, and who uses them?](sources/tools.md)
+
 <!-- AUTHOR NOTES: Keep this an argument for following an outcome across teams, not an argument that everyone should be a generalist. -->

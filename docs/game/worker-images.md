@@ -34,4 +34,6 @@ Keep the previous image identifiable and check that it can still launch. An old 
 
 [The build system’s own lifecycle](build-system-sdlc.md) · [The queue after lunch](../capacity-ceiling.md) · [Rollback](../rollback.md) · [Cache coverage](../cache-coverage.md)
 
+**Source trail:** [How do you test the machines that run the tests?](../sources/workers.md)
+
 <!-- AUTHOR NOTES: Historical compatibility example, not current release guidance. The missing runtime and capacity calculation are separate synthetic scenarios. No claim about any particular image vendor or OS removing a dependency. -->

@@ -25,4 +25,6 @@ When designing a feature, ask who can arrange the starting state, observe the ou
 
 [Do I have to rebuild the game to change the test?](../game/test-packaging.md) · [Software testability](https://en.wikipedia.org/wiki/Software_testability) · [Verification and validation](verification.md) · [Automated checks without a GPU](../game/headless.md)
 
+**Source trail:** [A match, an allocation and a connection](../sources/matchmaking.md) · [How fresh is a fresh test account?](../sources/accounts.md)
+
 <!-- AUTHOR NOTES: Controllability and observability are two dimensions, not an exhaustive definition. Examples describe capabilities, not permission to alter live state. -->

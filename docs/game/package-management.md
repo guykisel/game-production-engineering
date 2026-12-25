@@ -28,4 +28,6 @@ A useful test of the process: if a new advisory arrived today, would it reach so
 
 [Vendoring and pinning](../terms/toolchains.md) · [Offline delivery](offline-builds.md) · [Project customizations](../tool-merge.md) · [Provenance](../concepts/provenance.md)
 
+**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+
 <!-- AUTHOR NOTES: Synthetic advisory. A package manager does not guarantee safe inputs, and manual management is possible. Separate artifact identity, review, inventory and rollout. -->

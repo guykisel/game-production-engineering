@@ -33,4 +33,6 @@ To check this explanation on a real farm, plot requests, starts and finishes by 
 
 [But the build will catch that](build-will-catch-it.md) · [The queue arithmetic](concepts/lindley.md) · [Waiting below capacity](concepts/queueing.md) · [Moving the bottleneck](bottleneck.md) · [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements)
 
+**Source trail:** [Where is the queue, and who can see it?](sources/capacity.md)
+
 <!-- AUTHOR NOTES: Synthetic synchronized batches, FIFO, no retries or cancellations. At each ten-minute boundary finish previous work, admit the next batch, then start up to two jobs. The chart samples just before each new batch. -->

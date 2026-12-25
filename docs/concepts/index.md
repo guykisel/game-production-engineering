@@ -5,6 +5,8 @@
 
 Short definitions and sources for established concepts. Each entry links to the parts of the guide that use it.
 
+[Source trails](../sources/index.md) connect these concepts to studio accounts, slide decks, code and counterexamples.
+
 ## Laws and rules of thumb
 
 | If you’re asking… | Start here | What kind of claim? |

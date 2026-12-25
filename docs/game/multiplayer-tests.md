@@ -27,4 +27,6 @@ Keep the quick server test for the rule. For the late-join bug, join after the d
 
 [Epic’s networking overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) · [Gauntlet session automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Where the test lives](test-packaging.md) · [Matchmaking](matchmaking.md) · [Network conditions](network-tests.md) · [Client performance](client-performance.md) · [Crossplay](../crossplay.md)
 
+**Source trail:** [What does the test see?](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
+
 <!-- AUTHOR NOTES: The setup enables an observation; the test must actually assert it. Distinguish process roles from physical hosting and from headless rendering. -->

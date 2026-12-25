@@ -21,4 +21,6 @@ We use **self-contained workspace** relative to a task. Running a prebuilt edito
 
 [Package management](../game/package-management.md) · [What vendoring doesn’t cover](../game/offline-builds.md) · [Re-vendoring a tool](../game/tool-releases.md) · [Hermeticity and reproducibility](../concepts/reproducibility.md) · [Toolchain distribution](../game/toolchains.md) · [Epic: Turnkey file sources](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-turnkey-for-your-organization-in-unreal-engine)
 
+**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+
 <!-- AUTHOR NOTES: Test the difference with an unavailable dependency on a historical branch. -->

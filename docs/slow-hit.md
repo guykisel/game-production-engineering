@@ -24,4 +24,6 @@ Finally, time the task the user cares about. If something else kept the level fr
 
 [Cache operations](game/cache-operations.md) · [Critical path](path.md) · [Epic on shared DDC and slow connections](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-derived-data-cache-in-unreal-engine)
 
+**Source trail:** [Where did the cache hit go?](sources/cache.md)
+
 <!-- AUTHOR NOTES: Synthetic decimal MB and effective throughput. The miss comparison assumes a cheap negative lookup, not a timeout. -->

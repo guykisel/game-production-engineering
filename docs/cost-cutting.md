@@ -21,4 +21,6 @@ Compare the invoice, blocked decisions and extra interventions before and after.
 
 [Unit costs](concepts/unit-cost.md) · [Time and attention](attention.md) · [The cost that moved](cost-transfer.md) · [FinOps principles](https://www.finops.org/framework/principles/)
 
+**Source trail:** [What would change the investment decision?](sources/measurement.md)
+
 <!-- AUTHOR NOTES: Check 200000 × 3600 ÷ (500 × 220 × 100). Keep marginal productive capacity distinct from payroll and avoid double-counting missed deadlines. -->

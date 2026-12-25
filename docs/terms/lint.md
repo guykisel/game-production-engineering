@@ -22,4 +22,6 @@ Rule selection and enforcement are separate decisions. [ESLint](https://eslint.o
 
 [Prettier’s comparison](https://prettier.io/docs/comparison) · [Static analysis](../concepts/static.md) · [But the build will catch that](../build-will-catch-it.md)
 
+**Source trail:** [From a CI job to a missing game asset](../sources/lint.md)
+
 <!-- AUTHOR NOTES: Illustrate functions, not exclusive product categories. Prefer a specific rule over a general endorsement of a tool. -->

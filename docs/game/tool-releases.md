@@ -37,4 +37,6 @@ A versioned copy alongside a game can be exactly what a release branch needs. If
 
 [Vendoring and pinning](../terms/toolchains.md) · [Toolchain distribution](toolchains.md) · [The build system’s lifecycle](build-system-sdlc.md) · [Rollback](../rollback.md)
 
+**Source trail:** [Who tests the tools, and who uses them?](../sources/tools.md)
+
 <!-- AUTHOR NOTES: Fictional projects. Distinguish publication, project adoption, workspace update and actual invocation. A configuration diagnostic should identify sources without disclosing secrets. -->

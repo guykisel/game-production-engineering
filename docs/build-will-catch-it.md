@@ -27,4 +27,6 @@ Try one rule without blocking anyone. Look at how often people can act on it soo
 
 [Linting versus formatting](terms/lint.md) · [What can we know before the build?](preflight.md) · [Who checks the validator?](validation.md) · [Software Engineering at Google: Static Analysis](https://abseil.io/resources/swe-book/html/ch20.html)
 
+**Source trail:** [From a CI job to a missing game asset](sources/lint.md)
+
 <!-- AUTHOR NOTES: Fictional manifest. Keep the late check authoritative. Evaluate latency, false alarms and the maintenance cost of duplicated logic separately. -->

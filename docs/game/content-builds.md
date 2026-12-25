@@ -32,4 +32,6 @@ A missing texture and a blurry texture can start with the same source image. For
 
 [Can this icon ship on the target?](../rule.md) · [What can we know before the build?](../preflight.md)
 
+**Source trail:** [What has to run again?](../sources/builds.md)
+
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

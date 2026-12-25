@@ -21,4 +21,6 @@ If B can no longer speak the old protocol, a feature flag alone won’t restore 
 
 [Testing matchmaking](game/matchmaking.md) · [Testing a late join](game/multiplayer-tests.md) · [Release channels](game/releases.md) · [Data-only changes](terms/updates.md) · [Experiments](rollout.md)
 
+**Source trail:** [A match, an allocation and a connection](sources/matchmaking.md)
+
 <!-- AUTHOR NOTES: Synthetic mixed-version case. Assume persistent state stays compatible. Separate actual vendor rules from scenario assumptions. -->
