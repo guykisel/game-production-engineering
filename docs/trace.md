@@ -4,7 +4,7 @@ tags: [Worked example, Playtesting, Measurement]
 
 # Tracing a change across production tools
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/trace.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/trace.md)</span>
 
 A batch can contain several edits and one edit can affect several packages. A trace links a specific change to the version someone actually ran.
 

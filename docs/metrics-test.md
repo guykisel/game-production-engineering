@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Verification]
 
 # Limits of dashboard metrics
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/metrics-test.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/metrics-test.md)</span>
 
 A useful performance indicator should distinguish a better outcome from a change in what gets counted. A lower failure count can simply mean fewer checks ran.
 

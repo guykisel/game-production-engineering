@@ -5,7 +5,7 @@ defines: [enabling system]
 
 # Enabling systems
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/enabling-systems.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/enabling-systems.md)</span>
 
 An **enabling system** helps people develop, test, deliver or maintain another system. Which system you’re studying matters.
 

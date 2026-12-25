@@ -5,7 +5,7 @@ defines: [stale assets, stale content]
 
 # Diagnosing stale content in a game build
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/stale-content.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/stale-content.md)</span>
 
 Keep the failing package for comparison. Start at the device and work backwards until the installed data differs from the expected version.
 

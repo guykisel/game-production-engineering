@@ -4,7 +4,7 @@ tags: [Worked example, Delivery, Content]
 
 # Patch size and asset layout
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/patch-size.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/patch-size.md)</span>
 
 The size of a source edit can differ substantially from the amount a player downloads. The updater may replace a whole bundle to deliver one changed file.
 

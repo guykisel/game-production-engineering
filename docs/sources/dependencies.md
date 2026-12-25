@@ -4,7 +4,7 @@ tags: [Reference, Supply chain, Builds]
 
 # Lock files and reproducible builds
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/dependencies.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/dependencies.md)</span>
 
 A locked dependency list does not by itself fix the tools, environment or steps needed to reproduce a build.
 

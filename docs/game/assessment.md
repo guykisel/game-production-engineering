@@ -4,7 +4,7 @@ tags: [Explainer, Measurement, Builds, Playtesting]
 
 # Measuring the path from main to playtest
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/assessment.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/assessment.md)</span>
 
 Measure from a change reaching the main branch to confirmation that the intended version is playable. The fastest observed time describes only one change.
 

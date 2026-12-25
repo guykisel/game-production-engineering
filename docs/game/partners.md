@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Workspaces]
 
 # Partner workspaces and access
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/partners.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/partners.md)</span>
 
 Start with the work a partner needs to finish and verify. An art partner might need editable assets and a matching editor. A test partner might need a packaged game and diagnostics. A porting team might need source and an independently licensed SDK. These are examples, not permission templates.
 

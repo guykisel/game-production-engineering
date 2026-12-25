@@ -4,7 +4,7 @@ tags: [Worked example, AI, Measurement, Playtesting]
 
 # Coding time and time to playtest
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-impact.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-impact.md)</span>
 
 Faster coding can bring a change forward to an earlier playtest. If both versions meet the same cutoff, the team saves preparation time but receives player feedback at the same time.
 

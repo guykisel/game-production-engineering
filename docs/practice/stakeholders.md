@@ -5,7 +5,7 @@ defines: [stakeholder, stakeholders]
 
 # Identifying stakeholders
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/stakeholders.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/stakeholders.md)</span>
 
 Stakeholders include people affected by a decision, not only the people who request, approve or implement it. The owner of a failing service may have no authority over the playtest schedule.
 

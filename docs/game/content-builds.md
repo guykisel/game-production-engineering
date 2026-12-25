@@ -5,7 +5,7 @@ defines: [cook, content build, cooking]
 
 # Game content builds and cooks
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/content-builds.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/content-builds.md)</span>
 
 A content build turns authored assets into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
 

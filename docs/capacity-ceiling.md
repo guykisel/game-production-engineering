@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Builds]
 
 # Build queues during peak demand
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/capacity-ceiling.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/capacity-ceiling.md)</span>
 
 A longer wait for a build can come from a queue even when the build itself runs at the same speed. Capacity depends on which workers can run the waiting job.
 

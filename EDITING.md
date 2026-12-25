@@ -85,6 +85,12 @@ Use the wording someone might know before learning the technical name. Put a sym
 
 [Google’s search guidance](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) recommends anticipating different reader vocabularies. Avoid [lists of keywords without context](https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing). Test the guide’s [own search](https://zensical.org/docs/setup/search/) separately. Check a symptom, a technical term and a phrase not used to write the page. Read the returned section and check the next link. A match alone doesn’t establish usefulness or predict web ranking.
 
+### Empty search results
+
+Zensical owns the results, filters and keyboard controls. When an unfiltered search returns nothing, `docs/assets/search-help.js` offers links to the FAQ and glossary. A few subject and symptom pairs also suggest a related article. These are navigation aids, not matches. They do not collect searches, rewrite the query or call another service.
+
+Check this after a Zensical update. The enhancement uses the English “No results” status in the search dialog’s open shadow root. If that interface changes, prefer dropping the enhancement over replacing the search widget. Try `build stuck in queue`, an unrelated nonsense phrase, an active tag filter and a successful search such as `idempotent`. Verify that suggestions disappear on success and that Tab reaches the links on an empty result. Check links from a nested page on the deployed subpath. Avoid adding a phrase for every query. Use reader evidence to justify new routes.
+
 ### Engine and tool differences
 
 Describe the shared task, then identify where the procedure or evidence changes. For example, [exporting a Godot resource pack](docs/game/packaging.md) produces a different deliverable from exporting a runnable game. Use the product’s term for the operation. Link the relevant manual section or worked tutorial, including the version or platform when it matters. A documented option isn’t evidence that a project enabled it. Avoid a generic disclaimer or a fixed list of engines on every page.
@@ -146,7 +152,7 @@ python -X utf8 tools/guide.py checklist
 python -X utf8 tools/guide.py sources
 python -X utf8 tools/guide.py research "shared cache"
 rumdl fmt --diff docs/game/incremental.md
-rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
+rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css --exclude assets/search-help.js
 ```
 
 `readability` reports an approximate English [Automated Readability Index](https://en.wikipedia.org/wiki/Automated_readability_index), highest first. It uses 4.71 × letters and digits per word + 0.5 × words per sentence − 21.43. It samples paragraphs and list items with sentence punctuation, not headings, tables, code or draft notices. A paragraph boundary ends a sentence. Abbreviations, fragments, technical names and short samples can distort the result. Check sample sizes. A score is a prompt to inspect wording, not a grade requirement, a comprehension test or a publication gate. See the [comparison of prose checks](docs/sources/writing.md#local-prose-checks).

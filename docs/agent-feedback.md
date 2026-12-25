@@ -4,7 +4,7 @@ tags: [Worked example, Verification, AI]
 
 # Verification of agent-generated changes
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-feedback.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-feedback.md)</span>
 
 A passing test only covers the behavior it checks. For a change to a warning icon, the asset reference, packaged image and player response each require different evidence.
 

@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Operations]
 
 # Planning time for investigation
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/mandate.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/mandate.md)</span>
 
 An investigation can have an agreed time limit and expected result before the cause or the fix is known. The result may be a measurement, a decision or evidence that further work is unnecessary.
 

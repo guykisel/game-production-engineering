@@ -4,7 +4,7 @@ tags: [Worked example, Operations]
 
 # Incident response for internal services
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/incidents.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/incidents.md)</span>
 
 An internal failure may need a coordinated response when it blocks time-sensitive work or affects several teams. [Incident response steps](practice/incident.md).
 

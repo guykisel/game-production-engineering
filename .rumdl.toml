@@ -1,3 +1,8 @@
 [global]
 # Allow paragraphs to soft-wrap, including source URLs in drafting comments.
 disable = ["MD013"]
+
+[MD033]
+# Only the draft notice needs an inline wrapper: Zensical can skip it in
+# search without exposing attribute syntax as text on GitHub.
+allowed-elements = ["span"]

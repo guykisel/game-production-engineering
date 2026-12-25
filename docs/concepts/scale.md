@@ -5,7 +5,7 @@ defines: [economies of scale]
 
 # Economies of scale
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/scale.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/scale.md)</span>
 
 Average cost falls with output under economies of scale. Rising average cost indicates diseconomies of scale. Coordination and operating costs belong in the comparison alongside implementation.
 

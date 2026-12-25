@@ -5,7 +5,7 @@ defines: [worker image, worker images]
 
 # Updating a build worker image
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/worker-images.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/worker-images.md)</span>
 
 A successful image build confirms that the image was created. A representative job on a fresh worker tests whether the toolchain works for the project.
 

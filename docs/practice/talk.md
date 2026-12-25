@@ -5,7 +5,7 @@ defines: [Don’t ask to ask]
 
 # Reporting a problem to another team
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/talk.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/talk.md)</span>
 
 State the observed result, the expected result, the deadline and the help needed. A request for a decision needs different information from a request to investigate.
 

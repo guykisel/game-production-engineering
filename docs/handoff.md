@@ -4,7 +4,7 @@ tags: [Worked example, Collaboration, Operations]
 
 # Handoff delays across time zones
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/handoff.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/handoff.md)</span>
 
 Elapsed time includes the wait for the next person who can act. A short repair can take a working day when teams have little overlap.
 

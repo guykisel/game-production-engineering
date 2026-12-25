@@ -4,7 +4,7 @@ tags: [Worked example, Delivery, Operations]
 
 # Release readiness and version compatibility
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/release.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/release.md)</span>
 
 A working prototype establishes little about compatibility with older clients, existing saves or the previous release.
 

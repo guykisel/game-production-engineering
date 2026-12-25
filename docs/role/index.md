@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Operations]
 
 # Game production engineering roles and responsibilities
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/index.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/index.md)</span>
 
 **Game production engineers** build, operate and improve the systems people use to make, test and deliver games. Responsibilities can include development tools, build services and delivery to test devices.
 

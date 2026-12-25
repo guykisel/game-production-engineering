@@ -5,7 +5,7 @@ defines: [bottleneck, bottlenecks, constraint]
 
 # Bottlenecks and constraints
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/constraints.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/constraints.md)</span>
 
 A **bottleneck** limits the rate at which a particular flow can finish. A **constraint** can also be a rule or a scarce opportunity, such as a single weekly review window.
 

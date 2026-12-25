@@ -4,7 +4,7 @@ tags: [Worked example, Collaboration, Operations]
 
 # Unreported workflow problems
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/friction.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/friction.md)</span>
 
 A quiet support queue can mean a tool works well, people stopped using it or someone fixes it manually each morning.
 

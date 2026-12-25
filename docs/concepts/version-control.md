@@ -5,7 +5,7 @@ defines: [version control]
 
 # Version control
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/version-control.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/version-control.md)</span>
 
 A version control system records revisions of files so you can inspect or recover earlier states. A revision identifies the files the system tracks. It says nothing about untracked files on the author’s machine.
 

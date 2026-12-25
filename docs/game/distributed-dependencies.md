@@ -4,7 +4,7 @@ tags: [Explainer, Systems, Operations]
 
 # Network dependencies in game development
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed-dependencies.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed-dependencies.md)</span>
 
 An offline game can depend on network services during development, testing and distribution.
 

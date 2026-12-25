@@ -5,7 +5,7 @@ defines: [incremental build, incremental builds, incremental compilation]
 
 # Incremental builds
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/incremental.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/incremental.md)</span>
 
 **Incremental builds** reuse previous work and update outputs affected by a change. A dialogue edit may require new subtitles, a localization table and a package index while leaving textures unchanged.
 

@@ -4,7 +4,7 @@ tags: [Worked example, Content, Capacity]
 
 # Time cost of a cache hit
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/slow-hit.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/slow-hit.md)</span>
 
 A [cache hit](terms/clean.md) saves elapsed time only when lookup, transfer and unpacking take less time than the work they replace on the relevant path.
 

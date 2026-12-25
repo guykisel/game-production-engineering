@@ -5,7 +5,7 @@ defines: [SLO, SLI, service level objective, service level indicator]
 
 # Service level objectives
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/slo.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/slo.md)</span>
 
 A service level indicator measures some aspect of service. A service level objective sets a target for that measure over a specified period. Both need a clear definition of which events count.
 

@@ -5,7 +5,7 @@ defines: [team size, headcount, indie, AAA]
 
 # Team size, indie and AAA
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/size.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/size.md)</span>
 
 Use an approximate count of **people regularly working on the named project during a stated period**. Include design, art, audio, engineering, QA, production and regular external contributors. Count people once within that project. Say if you only know part of the team.
 

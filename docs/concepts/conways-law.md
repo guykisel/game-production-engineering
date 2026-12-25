@@ -4,7 +4,7 @@ tags: [Reference, Collaboration, Systems]
 
 # Conway’s law
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/conways-law.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/conways-law.md)</span>
 
 Mel Conway argued that the ways people communicate constrain the designs they can produce. Look for places where a boundary between teams has become a boundary in the tools.
 

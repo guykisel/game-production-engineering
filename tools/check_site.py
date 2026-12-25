@@ -40,18 +40,25 @@ def check(root):
     if '' not in expected or expected != actual:
         raise ValueError(f'Search coverage: missing {sorted(expected - actual)}, '
                          f'unexpected {sorted(actual - expected)}')
+    if any('Edits welcome. Edit this page on GitHub' in item.get('text', '')
+           for item in index['items']):
+        raise ValueError('Draft notice in search results')
+    if not (site / 'assets/search-help.js').stat().st_size:
+        raise ValueError('Missing search help')
     for slug in sorted(expected):
         page = site / slug / 'index.html'
         if not page.is_file() or not page.stat().st_size:
             raise ValueError(f'Missing or empty: {page}')
         html = page.read_bytes()
+        if b'assets/search-help.js"' not in html:
+            raise ValueError(f'Missing search help on {page}')
         source = sources[slug]
         raw = source.read_text(encoding='utf-8')
-        if '> **AI-generated' in raw:
+        if '**AI-generated** · Edits welcome.' in raw:
             edit = ('https://github.com/guykisel/game-production-engineering/edit/main/'
                     + source.relative_to(root).as_posix())
-            notice = ('> **AI-generated** · Edits welcome. '
-                      f'[Edit this page on GitHub]({edit})')
+            notice = ('> <span data-search-exclude>**AI-generated** · Edits welcome. '
+                      f'[Edit this page on GitHub]({edit})</span>')
             if (not re.search(r'^# [^\n]+\n\n' + re.escape(notice) + r'$', raw, re.M)
                     or raw.count(notice) != 1
                     or '<strong>AI-generated</strong> · Edits welcome.'.encode() not in html

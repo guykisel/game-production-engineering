@@ -5,7 +5,7 @@ defines: [data-only]
 
 # Code, content and data-only updates
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/updates.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/updates.md)</span>
 
 “Data-only” might mean no new client executable, no installation through a store, or no change to game behavior. Those are three different claims.
 

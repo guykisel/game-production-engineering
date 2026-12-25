@@ -5,7 +5,7 @@ defines: [Einstellung effect, law of the instrument, Maslow’s hammer, attribut
 
 # Common errors in problem framing
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traps.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traps.md)</span>
 
 A familiar solution can narrow the search for causes. In the [XY problem](xy-problem.md), the proposed fix replaces the original problem in a request for help.
 

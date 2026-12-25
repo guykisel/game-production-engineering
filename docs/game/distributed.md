@@ -4,7 +4,7 @@ tags: [Explainer, Capacity, Collaboration]
 
 # Distributed development and build farms
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed.md)</span>
 
 A remote build moves work between machines. Its cost includes moving the inputs and results between locations.
 

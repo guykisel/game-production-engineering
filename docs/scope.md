@@ -1,6 +1,6 @@
 # Purpose and scope
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/scope.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/scope.md)</span>
 
 Game production engineering covers the systems used to make, test, deliver and support games. This guide describes those systems for people who operate them and people who depend on them.
 

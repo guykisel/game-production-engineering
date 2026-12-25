@@ -4,7 +4,7 @@ tags: [Explainer, Delivery, Operations, Collaboration]
 
 # Preparing an R&D project for release
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/launch.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/launch.md)</span>
 
 Release requirements depend on the audience, distribution method and support commitments. A supervised demo can hide setup steps a player at home cannot perform.
 

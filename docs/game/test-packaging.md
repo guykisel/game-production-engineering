@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Builds]
 
 # Embedded and external game tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/test-packaging.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/test-packaging.md)</span>
 
 Changing an embedded test may require a new game build. An external test can change independently within the limits of the controls and observations the game exposes.
 

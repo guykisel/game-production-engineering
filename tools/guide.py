@@ -55,9 +55,9 @@ class Article(HTMLParser):
         self.prose = []
         self.paragraph = None
         raw = re.sub(r'<!--.*?(?:-->|\Z)', '', raw, flags=re.S)
-        raw, notices = re.subn(r'^> \*\*AI-generated\*\* · Edits '
+        raw, notices = re.subn(r'^> (?:<span data-search-exclude>)?\*\*AI-generated\*\* · Edits '
                                r'welcome\. \[Edit this page on GitHub\]\(https://github\.com/'
-                               r'guykisel/game-production-engineering/edit/main/[^)\n]+\)$',
+                               r'guykisel/game-production-engineering/edit/main/[^)\n]+\)(?:</span>)?$',
                                '', raw, flags=re.M)
         self.draft = bool(notices)
         self.feed(markdown.markdown(raw, extensions=['tables', 'fenced_code']))

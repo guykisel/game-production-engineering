@@ -4,7 +4,7 @@ tags: [Explainer, Content, Delivery]
 
 # Packaging and installing a game
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/packaging.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/packaging.md)</span>
 
 A [packaged game](../terms/build.md) brings together compatible executables, runtime libraries, configuration and content. Staging collects the files. Packaging arranges them for distribution. Installing puts a particular version on a device.
 

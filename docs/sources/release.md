@@ -4,7 +4,7 @@ tags: [Reference, Delivery, Content]
 
 # Rebuilding and updating earlier releases
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/release.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/release.md)</span>
 
 Recreating an old package and delivering an update to existing installations require different information about the earlier release.
 

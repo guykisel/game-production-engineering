@@ -5,7 +5,7 @@ defines: [flaky test, intermittent failure, test order dependency]
 
 # Interpreting a passing retry
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)</span>
 
 If a test failed and then passed on a rerun, compare the two attempts. A change in test order or saved state can explain the difference even when the code is identical.
 

@@ -4,7 +4,7 @@ tags: [Worked example, Economics]
 
 # Break-even analysis for engineering time
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/value.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/value.md)</span>
 
 An improvement pays back its cost in engineering time once the useful work it saves covers implementation and upkeep.
 

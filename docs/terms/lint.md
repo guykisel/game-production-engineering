@@ -5,7 +5,7 @@ defines: [linter, linters, linting, formatter, autofix]
 
 # Linter, formatter, autofix and gate
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/lint.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/lint.md)</span>
 
 A linter can check for [a repeated condition](https://eslint.org/docs/latest/rules/no-dupe-else-if) in an `if` chain independently of formatting choices such as brace placement.
 

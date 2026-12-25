@@ -5,7 +5,7 @@ defines: [live service, live services, LiveOps, GaaS, release-led, update-led]
 
 # Operating model and LiveOps
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/operations.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/operations.md)</span>
 
 For production planning, describe the **ongoing work the game promises players**.
 

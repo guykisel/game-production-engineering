@@ -4,7 +4,7 @@ tags: [Worked example, Economics, Collaboration]
 
 # Costs transferred between teams
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-transfer.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-transfer.md)</span>
 
 Faster packaging can move work to another team. The comparison needs to include that work as well as the time saved.
 

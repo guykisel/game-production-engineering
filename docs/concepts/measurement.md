@@ -5,7 +5,7 @@ defines: [Goal–Question–Metric, GQM]
 
 # Goal, question, metric
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/measurement.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/measurement.md)</span>
 
 The **Goal–Question–Metric** approach starts with a decision or purpose. Derive questions from that goal, then choose measurements that can answer them.
 

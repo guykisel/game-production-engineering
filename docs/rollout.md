@@ -4,7 +4,7 @@ tags: [Worked example, Delivery, Measurement]
 
 # Staged rollouts and A/B tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rollout.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rollout.md)</span>
 
 A staged rollout limits exposure to a change. An A/B test compares outcomes between groups. A rollout need not include a valid comparison group.
 

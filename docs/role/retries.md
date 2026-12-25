@@ -4,7 +4,7 @@ tags: [Worked example, Verification, Measurement, Operations]
 
 # Reporting failures and retries
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/retries.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/retries.md)</span>
 
 Record first-attempt failures separately from final results. A passing retry does not establish whether the first failure was a false alarm.
 

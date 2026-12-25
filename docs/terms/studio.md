@@ -5,7 +5,7 @@ defines: [studio, studios, publisher, project team, co-development]
 
 # Studios, partners and portfolios
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/studio.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/studio.md)</span>
 
 A **studio** is the development organization under discussion. Name the boundary: one site, a distributed studio or a group of studios. A **project team** can span several studios. A **publisher** may fund, market or distribute the game, and might also develop it.
 

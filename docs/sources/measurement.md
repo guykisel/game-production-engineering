@@ -4,7 +4,7 @@ tags: [Reference, Economics, Measurement]
 
 # Evidence for engineering investments
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/measurement.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/measurement.md)</span>
 
 Costs and benefits can move between people and budgets. A lower infrastructure bill alone does not establish a net saving.
 

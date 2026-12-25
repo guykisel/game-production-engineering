@@ -4,7 +4,7 @@ tags: [Explainer, Builds, Operations, Verification]
 
 # Development and testing of the build system
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/build-system-sdlc.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/build-system-sdlc.md)</span>
 
 Changes to build scripts and services need a way to test, release and revert them without disrupting the teams that depend on them.
 

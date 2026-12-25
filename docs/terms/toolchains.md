@@ -5,7 +5,7 @@ defines: [vendoring, pinning, provisioning, bootstrapping, self-contained worksp
 
 # Vendoring, pinning and provisioning
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/toolchains.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/toolchains.md)</span>
 
 A project can specify the exact compiler it needs without storing a copy, or store three compilers without telling you which one to use.
 

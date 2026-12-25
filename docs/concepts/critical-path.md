@@ -5,7 +5,7 @@ defines: [critical path]
 
 # Critical path
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/critical-path.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/critical-path.md)</span>
 
 The **critical path** is the longest chain of tasks that have to run in order. If you speed up a task outside that chain, the finish time can stay the same. Several paths can tie. This assumes enough resources to run independent tasks together.
 

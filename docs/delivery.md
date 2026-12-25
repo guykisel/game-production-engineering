@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Delivery, AI]
 
 # Change volume and verification capacity
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/delivery.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/delivery.md)</span>
 
 More submitted edits can increase the verification backlog without increasing the number of playable changes. One change can trigger several jobs or retries.
 

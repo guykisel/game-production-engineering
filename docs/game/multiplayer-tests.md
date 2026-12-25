@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Playtesting]
 
 # Multiplayer state on the server and clients
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/multiplayer-tests.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/multiplayer-tests.md)</span>
 
 Server state alone cannot establish what each player sees. A server can record an open door while a second client still displays it as closed.
 

@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Capacity]
 
 # Testing without a display or GPU
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/headless.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/headless.md)</span>
 
 A test can check a game event without checking its appearance on screen. A **headless** process runs without an interactive display and may still render frames.
 

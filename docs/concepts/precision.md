@@ -5,7 +5,7 @@ defines: [precision, recall]
 
 # Precision and recall
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/precision.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/precision.md)</span>
 
 **Precision** is the fraction of positive predictions that are correct. **Recall** is the fraction of actual positives found. Define the positive class first. A checker that never flags anything has undefined precision.
 

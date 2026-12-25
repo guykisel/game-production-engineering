@@ -4,7 +4,7 @@ tags: [Explainer, Content, Delivery]
 
 # Selecting content for an artifact
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/selection.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/selection.md)</span>
 
 The same workspace might contain a live level, the next patch, a preview for a partner and an experimental character. A source revision identifies the inputs. It doesn’t specify which of them belong in a particular package.
 

@@ -5,7 +5,7 @@ defines: [build, builds, build run, job run, artifact, artifacts, package, packa
 
 # Build, build run and artifact
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/build.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/build.md)</span>
 
 A build can mean a command, a job, a stage or its output. The distinction affects what a successful result establishes.
 

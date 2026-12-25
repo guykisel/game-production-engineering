@@ -4,7 +4,7 @@ tags: [Explainer, Supply chain, Delivery, Operations]
 
 # Network requirements for offline builds and releases
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/offline-builds.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/offline-builds.md)</span>
 
 Keeping source dependencies locally does not establish that a clean machine can build, sign and distribute a release without network access.
 

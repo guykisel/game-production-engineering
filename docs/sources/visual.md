@@ -4,7 +4,7 @@ tags: [Reference, Verification, Content]
 
 # Visual differences between frames
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/visual.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/visual.md)</span>
 
 A difference between screenshots can reflect rendering variation or a visible defect. The comparison method affects which differences are reported.
 

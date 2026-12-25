@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Operations]
 
 # Maintenance of production pipelines
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service.md)</span>
 
 A pipeline can take longer to deliver useful results even when its scripts remain unchanged. Input volume, tool versions and available capacity can change independently.
 

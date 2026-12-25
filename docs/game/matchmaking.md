@@ -4,7 +4,7 @@ tags: [Explainer, Verification, Playtesting]
 
 # Matchmaking and session placement tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/matchmaking.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/matchmaking.md)</span>
 
 A test that puts two clients in the same session can verify connectivity without testing whether the matchmaker would select those players.
 

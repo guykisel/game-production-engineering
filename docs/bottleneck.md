@@ -4,7 +4,7 @@ tags: [Worked example, Capacity, Measurement]
 
 # Changes in the limiting stage of a pipeline
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/bottleneck.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/bottleneck.md)</span>
 
 Increasing capacity at one stage can raise output until a different stage limits it.
 

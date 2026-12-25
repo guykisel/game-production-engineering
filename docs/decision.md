@@ -4,7 +4,7 @@ tags: [Explainer, Systems, Measurement, Economics]
 
 # Choosing a production improvement
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/decision.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/decision.md)</span>
 
 Compare possible changes by the result they would improve. For a failed check, the main delay may be notification or diagnosis rather than execution.
 

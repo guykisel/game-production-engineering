@@ -5,7 +5,7 @@ defines: [NPE, new player experience]
 
 # Account state in new player tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/new-player.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/new-player.md)</span>
 
 A fresh profile and a first-time player are different test conditions. Reinstalling the game can leave server data intact. A returning tester may remember the tutorial.
 

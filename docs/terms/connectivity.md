@@ -5,7 +5,7 @@ defines: [offline-capable, online required, online features optional]
 
 # Connectivity and multiplayer
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/connectivity.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/connectivity.md)</span>
 
 Describe a **mode on a platform**, not necessarily the whole game.
 

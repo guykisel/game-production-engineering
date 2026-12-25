@@ -4,7 +4,7 @@ tags: [Worked example, Verification, Measurement]
 
 # Suite size and intermittent failures
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/suite.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/suite.md)</span>
 
 A larger suite has more opportunities for an intermittent failure, even when each test keeps the same failure rate.
 

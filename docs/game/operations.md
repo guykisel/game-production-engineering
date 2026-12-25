@@ -4,7 +4,7 @@ tags: [Explainer, Operations]
 
 # Operating a game pipeline
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/operations.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/operations.md)</span>
 
 A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A [release](../terms/release.md) team may need to reproduce an older build.
 

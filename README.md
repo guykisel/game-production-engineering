@@ -38,14 +38,14 @@ See the [knowledge map and editorial guide](GRAPH.md) for page types, examples a
 
 ## Write a page
 
-[Find drafts on GitHub](https://github.com/guykisel/game-production-engineering/search?q=%22AI-generated%22+path%3Adocs&type=code) or search `docs/` locally for `> **AI-generated**`.
+[Find drafts on GitHub](https://github.com/guykisel/game-production-engineering/search?q=%22AI-generated%22+path%3Adocs&type=code) or search `docs/` locally for `**AI-generated** · Edits welcome.`.
 For a generated draft, put this notice immediately below the title. Replace `docs/index.md` with the actual file path:
 
 ```markdown
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)</span>
 ```
 
-The notice covers the page and its figures until a human accepts responsibility for them. Check claims, citations and examples. Keep accurate wording or revise it as needed. Small fixes don’t change review status. Only a human may approve removing the notice.
+The span keeps repeated edit invitations out of the local search index without hiding them on the page. The notice covers the page and its figures until a human accepts responsibility for them. Check claims, citations and examples. Keep accurate wording or revise it as needed. Small fixes don’t change review status. Only a human may approve removing the notice.
 Use or discard the `<!-- AUTHOR NOTES` block at the end. Keep citations in the visible text.
 Comments are readable in source and history. Never put anything confidential there.
 
@@ -79,13 +79,13 @@ For the same full check as CI, activate the preview environment, run `npm ci --i
 ```sh
 rumdl check docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
 typos docs README.md CONTRIBUTING.md AGENTS.md GRAPH.md EDITING.md RIGHTS.md LICENSE.md
-rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
+rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css --exclude assets/search-help.js
 python -m unittest discover -s tools
 zensical build --clean --strict
 python tools/check_site.py
 ```
 
-The full check also runs `node --test tools/decision.test.cjs` for the calculator and Markdown export. The two worksheet assets are referenced by Zensical configuration rather than Markdown, so `check_site.py` checks the rendered asset links instead.
+The full check also runs `node --test tools/decision.test.cjs tools/search-help.test.cjs` for the calculator, Markdown export and search suggestions. The worksheet and search assets are referenced by Zensical configuration rather than Markdown, so `check_site.py` checks the rendered asset links instead.
 
 For Mermaid diagrams, use Node.js 22.12+ and run `npm ci --ignore-scripts` once, then `npm run lint:mermaid`.
 This checks tracked Markdown and diagram files with [mermaid-lint](https://github.com/jasonworden/mermaid-lint) and renders diagrams locally. Add new files to Git first. GitHub may use a different Mermaid version.

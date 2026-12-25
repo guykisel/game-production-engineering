@@ -4,7 +4,7 @@ tags: [Reference, Workspaces, Operations]
 
 # Validation of build worker images
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/workers.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/workers.md)</span>
 
 A successful image build and a successful game build on that image are different checks.
 

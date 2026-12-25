@@ -4,7 +4,7 @@ tags: [Reference, Verification, Capacity, Playtesting]
 
 # Evidence from multiplayer tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/multiplayer.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/multiplayer.md)</span>
 
 A server-side test can establish what the server recorded. Some questions about another player’s experience require an observation on a second client.
 

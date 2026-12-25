@@ -4,7 +4,7 @@ tags: [Reference, AI, Verification]
 
 # Checking AI-generated reference material
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/writing.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/writing.md)</span>
 
 An AI-generated article needs checks at the level of individual claims. A citation can support only part of a sentence. Two sources may describe the same incident.
 

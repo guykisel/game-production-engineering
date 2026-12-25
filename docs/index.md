@@ -1,6 +1,6 @@
 # Game Production Engineering
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/index.md)</span>
 
 A field guide to **game DevOps and game production engineering** for people who make, test and deliver games, and those who work alongside them.
 

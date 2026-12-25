@@ -4,7 +4,7 @@ tags: [Explainer, Delivery, Operations, Supply chain]
 
 # Live deployment access and secrets
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/live-access.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/live-access.md)</span>
 
 The ability to change the live game can extend beyond deployment permissions. Configuration, event rewards and release workflows can affect players independently of a new client build.
 

@@ -4,7 +4,7 @@ tags: [Explainer, Builds]
 
 # Game code builds
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/code-builds.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/code-builds.md)</span>
 
 A native game [code build](../terms/build.md) compiles and links code for a particular target, platform and configuration. One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
 

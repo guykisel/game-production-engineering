@@ -5,7 +5,7 @@ defines: [early access, soft launch, alpha, beta, retirement]
 
 # Release and support states
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/release.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/release.md)</span>
 
 Record **who can play** and **what the team still supports** separately, by platform or region where necessary.
 

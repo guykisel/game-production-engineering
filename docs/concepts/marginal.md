@@ -4,7 +4,7 @@ tags: [Model, Economics]
 
 # Marginal analysis
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/marginal.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/marginal.md)</span>
 
 Marginal analysis compares the added benefit and cost of the next increment. Opportunity cost is the value of the best alternative forgone. A switching value is the estimate at which the preferred choice changes.
 

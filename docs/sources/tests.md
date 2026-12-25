@@ -4,7 +4,7 @@ tags: [Reference, Verification, Playtesting]
 
 # Observations available to automated tests
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tests.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tests.md)</span>
 
 A test can pass even when a button is hidden or a client displays stale state. Its coverage depends on what it can observe.
 

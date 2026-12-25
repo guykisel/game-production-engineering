@@ -5,7 +5,7 @@ defines: [P4 Proxy, commit–edge]
 
 # Perforce topology and production workloads
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/perforce.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/perforce.md)</span>
 
 Yesterday’s sync was fast. This morning everyone needs the new editor archive. A small metadata request and a multi-gigabyte file transfer both appear to users as “waiting for Perforce.”
 

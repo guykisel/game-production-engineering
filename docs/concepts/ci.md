@@ -3,9 +3,9 @@ tags: [Reference, Verification]
 defines: [CI, continuous integration]
 ---
 
-# Continuous integration
+# Continuous integration (CI)
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/ci.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/ci.md)</span>
 
 **Continuous integration (CI)** means merging changes into a shared main branch frequently. An automated build and tests check each merge. Tests on separate branches do not show how often the changes reach the main branch.
 

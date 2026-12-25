@@ -4,7 +4,7 @@ tags: [Explainer, Verification]
 
 # Integrating game changes
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/integration.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/integration.md)</span>
 
 A level change can break a game without changing a line of code. A designer might rename a spawn point that a mission script still expects to find.
 

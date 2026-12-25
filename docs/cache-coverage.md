@@ -4,7 +4,7 @@ tags: [Worked example, Measurement, Operations]
 
 # Cache hit rate and client coverage
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache-coverage.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache-coverage.md)</span>
 
 The hit rate measures requests that reached the cache. It can rise when clients with frequent misses stop sending requests.
 

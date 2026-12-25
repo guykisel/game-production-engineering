@@ -4,7 +4,7 @@ tags: [Model, Capacity, Builds]
 
 # Amdahl’s law
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/amdahls-law.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/amdahls-law.md)</span>
 
 Amdahl’s law bounds the speedup of a fixed workload. Even removing one step entirely leaves the time spent on the other steps.
 

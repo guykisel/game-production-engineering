@@ -4,7 +4,7 @@ tags: [Worked example, Operations, Builds]
 
 # Recovery when the build service is unavailable
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rollback.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rollback.md)</span>
 
 Recovery can fail if the procedure for reverting a change depends on the service that change has disabled.
 

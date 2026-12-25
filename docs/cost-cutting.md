@@ -4,7 +4,7 @@ tags: [Worked example, Economics, Capacity]
 
 # Build farm savings and developer time
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-cutting.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-cutting.md)</span>
 
 A smaller infrastructure bill can come with longer waits. The example below compares an annual saving of $200,000 with the value of lost working time.
 

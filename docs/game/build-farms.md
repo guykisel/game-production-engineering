@@ -5,7 +5,7 @@ defines: [build farm, build farms, eligible worker, eligible workers, build queu
 
 # Game build farms
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/build-farms.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/build-farms.md)</span>
 
 A build farm assigns [jobs](../terms/build.md) to [workers](../terms/worker.md). A worker might be a whole machine or one of several environments sharing it. A job might need a particular toolchain, target SDK, operating system or amount of memory. An **eligible worker** meets those requirements. It might still be busy.
 

@@ -4,7 +4,7 @@ tags: [Reference, AI, Verification, Measurement]
 
 # Evidence for AI-assisted software development
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/agents.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/agents.md)</span>
 
 A passing patch, an earlier finish for a developer and a playable change reaching QA are different study outcomes.
 

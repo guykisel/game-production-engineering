@@ -4,7 +4,7 @@ tags: [Explainer, Supply chain, Builds]
 
 # Package management for vendored dependencies
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/package-management.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/package-management.md)</span>
 
 Keeping a copy of a dependency in the project leaves the team responsible for version selection, updates and verification.
 

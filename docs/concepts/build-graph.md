@@ -5,7 +5,7 @@ defines: [build graph, dependency graph, build target, dependency edge, target, 
 
 # Build targets and dependency graphs
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/build-graph.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/build-graph.md)</span>
 
 A target names something to build. A dependency edge records a prerequisite. A graph of declared dependencies can miss inputs that the tools actually read.
 

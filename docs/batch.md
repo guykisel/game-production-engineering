@@ -4,7 +4,7 @@ tags: [Worked example, Builds, Verification]
 
 # Batch size and failure diagnosis
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/batch.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/batch.md)</span>
 
 A larger batch can reduce setup costs while increasing the number of changes to investigate after a failure.
 

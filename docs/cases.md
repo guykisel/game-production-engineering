@@ -1,6 +1,6 @@
 # Troubleshooting and worked examples
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cases.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cases.md)</span>
 
 The questions below link to individual examples and diagnostic procedures. These are hypothetical cases. The numbers illustrate a mechanism or a decision, not benchmarks for a studio.
 

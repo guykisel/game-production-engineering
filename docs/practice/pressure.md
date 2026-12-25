@@ -4,7 +4,7 @@ tags: [Explainer, Collaboration, Operations]
 
 # Workload, interruptions and stress
 
-> **AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/pressure.md)
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/pressure.md)</span>
 
 An empty queue at 6 p.m. doesn’t show the twelve interruptions it took to keep it empty. It also doesn’t show the evening you’ve kept free in case someone needs you.
 
