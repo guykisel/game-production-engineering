@@ -5,10 +5,9 @@ defines: [workload, game size, build size]
 
 # Game size and production workload
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/workload.md)
 
-“Large game” needs a unit. Choose the measure that describes the part of production under discussion.
+Source size, installed size and the amount of build work are different measures of scale.
 
 | Decision | Useful measures |
 | --- | --- |
@@ -18,7 +17,7 @@ defines: [workload, game size, build size]
 | Schedule installations | Package or patch bytes, devices, copies already present |
 | Plan a release | Supported platform, region and version combinations that must be tested |
 
-Suppose eight people submit four cooks an hour, each occupying a worker for 30 minutes. That’s two worker-hours of demand per hour. Two workers can just match the average. They have no spare capacity to catch up after a delay unless demand falls.
+Suppose eight people submit four [cooks](../game/content-builds.md) an hour, each occupying a worker for 30 minutes. That’s two worker-hours of demand per hour. Two workers can just match the average. They have no spare capacity to catch up after a delay unless demand falls.
 
 A team of eighty might share one nightly cook. [Headcount](size.md) alone puts the projects in the wrong order for this decision.
 

@@ -2,12 +2,11 @@
 tags: [Worked example, Delivery, Operations]
 ---
 
-# What changes between a prototype and a dependable release?
+# Release readiness and version compatibility
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/release.md)
 
-What happens if the new version works perfectly but some players are still on the old one? Check whether older clients can read the new data and whether turning off the event also removes the data they can’t parse.
+A working prototype establishes little about compatibility with older clients, existing saves or the previous release.
 
 A new event configuration loads on the current client. Yesterday’s client doesn’t recognize one of its fields. Both clients are still in use.
 

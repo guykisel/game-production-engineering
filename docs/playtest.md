@@ -2,14 +2,13 @@
 tags: [Worked example, Playtesting]
 ---
 
-# What counts as a successful playtest build?
+# Playtest build readiness
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/playtest.md)
 
-Did everyone get to play, or did they get to try the change you wanted feedback on? Check both the installed version and whether the starting checkpoint skips the part you changed.
+A session can run on time without testing the intended change. Readiness depends on the installed version and whether the session reaches the relevant part of the game.
 
-Imagine a playtest starts on time. Everyone gets through the bridge encounter. Nobody mentions the new warning cue.
+For example, a playtest starts on time. Everyone gets through the bridge encounter. Nobody mentions the new warning cue.
 
 Before shortening the cue, check the installed version. If the group played yesterday’s build, you’ve learned something about yesterday’s encounter. You still don’t know whether the change helped.
 

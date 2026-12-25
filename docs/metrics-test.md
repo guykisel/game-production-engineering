@@ -2,12 +2,11 @@
 tags: [Worked example, Measurement, Verification]
 ---
 
-# Can the dashboard improve while the work gets worse?
+# Limits of dashboard metrics
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/metrics-test.md)
 
-Before adopting a key performance indicator (KPI), try to improve it on paper while making the customer’s day worse. Then ask which observation would reveal the difference. Could the number improve by dropping slow requests or skipping a check that catches real defects?
+A useful performance indicator should distinguish a better outcome from a change in what gets counted. A lower failure count can simply mean fewer checks ran.
 
 | Indicator improves | One possible explanation | Check alongside it |
 | --- | --- | --- |

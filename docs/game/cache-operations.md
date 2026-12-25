@@ -3,12 +3,11 @@ tags: [Explainer, Workspaces, Content, Operations]
 defines: [DDC, Derived Data Cache]
 ---
 
-# Why don’t you set up a cache?
+# Shared cache operation and diagnosis
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/cache-operations.md)
 
-Are we repeating expensive conversions, or waiting for results that already exist? Check whether the client queried the shared store and how long the transfer took. If the wait is in the transfer, a closer copy might help more than [another kind of cache](../terms/caches.md).
+The client may skip the [cache](../concepts/cache.md) or spend longer transferring the result than rebuilding it. The request log and transfer duration distinguish these cases.
 
 Opening a level might involve a [Perforce proxy](perforce.md) serving source files, a [build cache](../concepts/cache.md) supplying compiler outputs and Unreal’s **Derived Data Cache (DDC)** supplying processed textures. Getting a hit in the first says nothing about the other two.
 
@@ -31,6 +30,6 @@ Track the path from each supported site, workstation configuration and worker im
 
 [When the hit rate gets better and builds get worse](../cache-coverage.md) · [When a hit costs more than a miss](../slow-hit.md) · [Safe reuse](../cache.md)
 
-**Source trail:** [Where did the cache hit go?](../sources/cache.md)
+**Source trail:** [Interpreting cache hit rates](../sources/cache.md)
 
 <!-- AUTHOR NOTES: The three caches are independent examples, not a required stack. An expected local hit can legitimately eliminate all shared reads. Review against current engine behavior. -->

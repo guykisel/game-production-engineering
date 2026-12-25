@@ -4,8 +4,7 @@ tags: [Reference, Measurement]
 
 # Distributed traces
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traces.md)
 
 A trace records related operations as spans. A span describes an operation over time. Links can connect spans when work has several causes, such as a batch containing multiple requests.
 
@@ -16,6 +15,6 @@ A trace records related operations as spans. A span describes an operation over 
 
 ## Used in
 
-[Profiling a game build](../game/profiling-builds.md) · [Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Where does the feedback loop actually end?](../loop.md) · [When can someone new make their first verified change?](../onboarding.md) · [How do you follow a change across tools?](../trace.md)
+[Profiling a game build](../game/profiling-builds.md) · [Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Time to useful feedback](../loop.md) · [Time to the first verified change](../onboarding.md) · [Tracing a change across production tools](../trace.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

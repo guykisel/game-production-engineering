@@ -1,25 +1,18 @@
 # Purpose and scope
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/scope.md)
 
-When someone says “the [build](terms/build.md) is ready,” does that mean the code compiled, a package is available, or the requested version is on the test devices? Three people can give three different answers without disagreeing about what happened.
+Game production engineering covers the systems used to make, test, deliver and support games. This guide describes those systems for people who operate them and people who depend on them.
 
-This guide brings together the working knowledge of **game DevOps and game production engineering**. It’s for people who build and run these systems and for the people who depend on them, from a technical artist waiting on a cook to a producer planning a playtest.
-
-## What we’re trying to collect
+## Sources and terminology
 
 Some of this knowledge lives in engine manuals. Some turns up in talks, articles and conversations when a team has to solve a particular problem. The aim here is to connect those pieces, explain the handoffs and give people a way to translate between teams’ vocabularies.
 
 Start with what practitioners using different tools can broadly agree on. Where practices differ, describe the conditions that make each one reasonable. A [local definition](terms/index.md) is a reading aid, not a proposed industry standard.
 
-## Put the useful check first
+## Similar terms {#put-the-useful-check-first}
 
-Sometimes the fastest way to answer is to find out which delay matters. Don’t make someone who already knows the cause hunt for the fix.
-
-“How do I speed up C++ compilation?” might mean “I want to try my edit sooner” or “QA needs a playable build before lunch.” A compiler improvement could help with one and make no difference to the other.
-
-That’s the [XY problem](concepts/xy-problem.md) when the proposed fix hides the original goal. We try to name a couple of things the question might be overlooking, then answer it. You might already have [the measurements that point to compilation](game/profiling-builds.md).
+The same word can refer to different operations. For example, [build](terms/build.md) can mean a job, a step in that job or the package it produces. When the distinction changes the answer, a short note links to the other meaning.
 
 ## Why pick a definition?
 
@@ -41,7 +34,7 @@ A term earns a page when two plausible meanings would change a decision. Otherwi
 
 ## What to expect
 
-[References](concepts/index.md) point to existing explanations. [Game systems](index.md#game-production-systems) connect the pieces. [Worked examples](cases.md) test a decision against a specific set of assumptions. A [viewpoint](factory.md) makes an argument the reader is free to reject.
+[References](concepts/index.md) define terms and link to sources. [Game systems](index.md#game-production-systems) describe how the parts work together. [Worked examples](cases.md) illustrate a result under stated assumptions.
 
 The guide is independent, incomplete and open to correction. A generated draft hasn’t yet had a human take responsibility for its wording or conclusions.
 

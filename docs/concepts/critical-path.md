@@ -5,8 +5,7 @@ defines: [critical path]
 
 # Critical path
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/critical-path.md)
 
 The **critical path** is the longest chain of tasks that have to run in order. If you speed up a task outside that chain, the finish time can stay the same. Several paths can tie. This assumes enough resources to run independent tasks together.
 
@@ -21,6 +20,6 @@ The **critical path** is the longest chain of tasks that have to run in order. I
 
 ## Used in
 
-[Game build farms](../game/build-farms.md) · [Which work actually controls the finish time?](../path.md) · [Would another build worker save this playtest?](../workers.md)
+[Game build farms](../game/build-farms.md) · [Critical path in a game build](../path.md) · [Worker capacity and playtest deadlines](../workers.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

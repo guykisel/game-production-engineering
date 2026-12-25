@@ -5,8 +5,7 @@ defines: [version control]
 
 # Version control
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/version-control.md)
 
 A version control system records revisions of files so you can inspect or recover earlier states. A revision identifies the files the system tracks. It says nothing about untracked files on the author’s machine.
 

@@ -5,10 +5,9 @@ defines: [download size, installed size, patch size, patch download, peak additi
 
 # Download, install and patch sizes
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/downloads.md)
 
-“The game is 30 GB.” Can someone with 10 GB of free space install today’s update? That number doesn’t tell us.
+Download size measures transferred data. Installation can require more free space than the final installed size.
 
 | Measurement | Boundary |
 | --- | --- |

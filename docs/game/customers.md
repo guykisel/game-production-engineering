@@ -2,14 +2,13 @@
 tags: [Explainer, Collaboration, Verification]
 ---
 
-# Who uses the pipeline?
+# Users of the production pipeline
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/customers.md)
 
-Who’s missing from the list if you count only people who press the Build button? A designer may trigger a cook without ever opening CI. A tester can spend the morning waiting for it without submitting anything.
+People who depend on a build include those waiting for it and those who trigger work indirectly through an editor.
 
-[Who else is affected if we change the pipeline?](../practice/stakeholders.md) · [How to explain the problem](../practice/talk.md)
+[Identifying stakeholders](../practice/stakeholders.md) · [How to explain the problem](../practice/talk.md)
 
 A designer changes the warning before a bridge collapses. Several people need an answer about that same change.
 
@@ -28,6 +27,6 @@ The same green check can be a complete answer for one person and irrelevant to t
 
 [Playtest builds](playtests.md) · [Feedback loops](../loop.md) · [Roles](../terms/roles.md)
 
-**Source trail:** [What makes two frames different enough to investigate?](../sources/visual.md)
+**Source trail:** [Visual differences between frames](../sources/visual.md)
 
 <!-- AUTHOR NOTES: Describe a task and the evidence it needs, not assumptions about a discipline’s technical skill. -->

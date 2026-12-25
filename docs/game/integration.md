@@ -4,8 +4,7 @@ tags: [Explainer, Verification]
 
 # Integrating game changes
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/integration.md)
 
 A level change can break a game without changing a line of code. A designer might rename a spawn point that a mission script still expects to find.
 
@@ -35,6 +34,6 @@ A cheap check before submission can catch the rename. A later run on the integra
 
 ## Worked examples
 
-[What did the green retry prove?](../flaky.md) · [Who checks the validator?](../validation.md) · [AI wrote the fix. How does it know it worked?](../agent-feedback.md)
+[Interpreting a passing retry](../flaky.md) · [Validation of automated checks](../validation.md) · [Verification of agent-generated changes](../agent-feedback.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

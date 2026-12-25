@@ -2,14 +2,13 @@
 tags: [Reference, Delivery, Content]
 ---
 
-# Which files from the last release still matter?
+# Rebuilding and updating earlier releases
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/release.md)
 
-Are you rebuilding the old release or making a patch for someone who still has it installed? Check which earlier versions players still have and whether you kept the build metadata needed to patch each one.
+Recreating an old package and delivering an update to existing installations require different information about the earlier release.
 
-A clean build can be reproducible and still leave you unable to make the update your players need.
+A [clean build](../terms/clean.md) can be reproducible and still leave you unable to make the update your players need.
 
 ## Work backward from an installed version
 
@@ -19,12 +18,12 @@ A clean build can be reproducible and still leave you unable to make the update 
 
 These are three separate delivery systems. The common question is what prior state has to survive on the build side or the player’s device.
 
-**Try a release review:** Pick one supported upgrade path. Find the published baseline, the files needed to create its update and a device with that version installed. Which of those can be reconstructed after routine CI cache eviction?
+A release review can check which baseline packages and update inputs would survive routine [CI](../concepts/ci.md) cache eviction. Testing the upgrade requires a device with the earlier version installed.
 
 ## In the guide
 
 - [Getting an update onto a device](../game/player-delivery.md)
-- [How big is a one-megabyte change?](../patch-size.md)
+- [Patch size and asset layout](../patch-size.md)
 - [Selecting content for an artifact](../game/selection.md)
 - [Releases across platforms and regions](../game/releases.md)
 - [All source trails](index.md)

@@ -2,12 +2,11 @@
 tags: [Worked example, Measurement, Operations]
 ---
 
-# The cache hit rate went up. Why did builds get slower?
+# Cache hit rate and client coverage
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache-coverage.md)
 
-Did more requests get hits, or did some machines stop asking? Check whether the new workers still send requests and whether warm local caches are answering them first.
+The hit rate measures requests that reached the cache. It can rise when clients with frequent misses stop sending requests.
 
 A shared cache reports a jump from 80% hits to 90%. The build team says the new worker image made every clean cook slower.
 
@@ -29,6 +28,6 @@ No shared reads can also be good news. Maybe a newly prewarmed local cache serve
 
 [Operating a DDC](game/cache-operations.md) · [Workload mix](mix.md) · [The shutdown test](shutdown.md)
 
-**Source trail:** [Where did the cache hit go?](sources/cache.md)
+**Source trail:** [Interpreting cache hit rates](sources/cache.md)
 
 <!-- AUTHOR NOTES: Synthetic server-side request counts. Fewer hits do not by themselves establish latency or the cause of a slowdown. -->

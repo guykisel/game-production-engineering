@@ -4,10 +4,9 @@ tags: [Explainer, Capacity, Collaboration]
 
 # Distributed development and build farms
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed.md)
 
-“Move the build to the cloud” leaves out where the files start and where the result has to go. Trace one change from the person making it to the device running it.
+A remote build moves work between machines. Its cost includes moving the inputs and results between locations.
 
 | Worker location | Question to measure |
 | --- | --- |

@@ -3,14 +3,13 @@ tags: [Explainer, Operations, Verification]
 defines: [Five Whys, 5 Whys, postmortem]
 ---
 
-# We fixed the incident. What now?
+# Post-incident checks and follow-up
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/after.md)
 
-Did the service recover, or did one team find a workaround? Are queued jobs still stuck? If QA used yesterday’s package, the session may be over and today’s change still untested.
+Confirm recovery with the affected group before closing the incident. A workaround can save a session while leaving queued jobs or untested changes outstanding.
 
-Confirm recovery with the affected group. Tell everyone who changed plans what’s safe to resume, what’s unresolved and who has it. Check temporary permissions, disabled checks and missed work. Arrange relief for responders before asking them to write a detailed report.
+Tell everyone who changed plans what can resume, what remains unresolved and who is responsible. Check temporary permissions, disabled checks and missed work. Arrange relief for responders before asking them to write a detailed report.
 
 ## Why did the wrong build reach the session?
 

@@ -5,8 +5,7 @@ defines: [have list, partitioned workspace]
 
 # Choosing a P4 workspace type for CI
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/p4-clients.md)
 
 P4 keeps a **have list**: the revisions it records as synced to a workspace. When many build clients sync large trees concurrently, updates to the shared `db.have` table can contend. A **partitioned workspace** moves that bookkeeping into a per-client table. It doesn’t split the project into smaller downloads.
 
@@ -34,6 +33,6 @@ If file transfer dominates, investigate [proxy placement](perforce.md) instead. 
 
 [CI workspace setup](ci-workspaces.md) · [Cold workers](../elastic.md)
 
-**Source trail:** [How do you test the machines that run the tests?](../sources/workers.md)
+**Source trail:** [Validation of build worker images](../sources/workers.md)
 
 <!-- AUTHOR NOTES: Check version-specific support, replication and recovery in the deployed topology. Recovery column refers to have-list records, not unsaved edits or depot file durability. -->

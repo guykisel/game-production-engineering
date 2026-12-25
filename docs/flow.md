@@ -2,18 +2,17 @@
 tags: [Worked example, Capacity, Measurement]
 ---
 
-# Can a faster build leave throughput unchanged?
+# Build latency and throughput
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flow.md)
 
-Would you call the change a failure if everyone got an answer sooner but nobody submitted more work? Look at how many changes arrive and how many are still in flight. Neither shows up in a graph of completions alone.
+A change can reduce the time each build spends in the system without increasing the number of builds completed per hour.
 
 A farm finishes four changes an hour. Each change spends an hour and a half in the system on average. In steady state that puts six changes in flight on average.
 
-Now suppose a faster compile cuts the average time to one hour, but the team still submits four changes an hour and all four pass. Throughput stays flat. Average work in flight falls to four.
+Now suppose a faster compile cuts the average time to one hour, but the team still submits four changes an hour and all four pass. [Throughput](concepts/little.md) stays flat. Average work in flight falls to four.
 
-The improvement is real. People get answers earlier. Count changes consistently, though: splitting one build into twenty jobs can make a jobs-per-hour graph look spectacular.
+The average wait fell without an increase in throughput. Counts need a consistent unit: splitting a build into twenty jobs can raise the reported jobs per hour without changing the number of verified changes.
 
 ## Background
 

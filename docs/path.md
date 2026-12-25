@@ -2,12 +2,11 @@
 tags: [Worked example, Builds]
 ---
 
-# Which work actually controls the finish time?
+# Critical path in a game build
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/path.md)
 
-If you could make compilation instantaneous, how much earlier could packaging start? Check what else packaging waits for and whether that work competes with compilation for the same disk.
+Shortening [compilation](game/code-builds.md) may leave packaging time unchanged when packaging also waits for a longer content [cook](game/content-builds.md).
 
 Suppose preparation takes four minutes. Code then compiles in eight while content cooks in fifteen. Packaging needs both and takes another five.
 

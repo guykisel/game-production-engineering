@@ -2,12 +2,11 @@
 tags: [Worked example, AI, Measurement, Playtesting]
 ---
 
-# Did faster coding agents get the game in front of players sooner?
+# Coding time and time to playtest
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-impact.md)
 
-**Time the whole trip from an idea to feedback.** Faster coding can save a playtest if the patch was the last thing people needed. If the patch was ready yesterday, check the wait for review, a free console or a chance to watch someone play.
+Faster coding can bring a change forward to an earlier playtest. If both versions meet the same cutoff, the team saves preparation time but receives player feedback at the same time.
 
 ## Same improvement, three outcomes
 
@@ -32,6 +31,6 @@ The same thirty minutes can buy two hours of earlier feedback or none. Getting t
 
 Follow comparable changes from request to the first useful answer. Keep abandoned changes, rework and missed sessions in view. Ask the people doing the work whether it became less frustrating, too. That’s a valid benefit even if the session didn’t move.
 
-If a change can be tried immediately in the editor, the schedule above is the wrong model. If the new tools eliminate a round trip through the build farm, timing the coding step alone may **understate** their value.
+If a change can be tried immediately in the editor, the schedule above is the wrong model. If the new tools eliminate a round trip through the [build farm](game/build-farms.md), timing the coding step alone may **understate** their value.
 
-[What the studies measured](sources/agents.md) · [Where does the time go?](concepts/critical-path.md) · [Choose what to improve](decision.md)
+[What the studies measured](sources/agents.md) · [Critical path](concepts/critical-path.md) · [Choose what to improve](decision.md)

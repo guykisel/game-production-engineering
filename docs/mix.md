@@ -2,12 +2,11 @@
 tags: [Worked example, Measurement]
 ---
 
-# Did the pipeline improve, or did the workload change?
+# Changes in workload mix and average build time
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/mix.md)
 
-Did the same kinds of jobs get faster, or did we run more of the quick ones? Break the average down by build type and check whether failed or cancelled runs disappeared from the sample.
+Average build time can fall while every type of build gets slower if a greater share of jobs use the faster path.
 
 Suppose the dashboard says mean build time fell from 21 minutes to ten. The people running quick builds say theirs got slower. The people running full builds agree. All three observations can be right.
 

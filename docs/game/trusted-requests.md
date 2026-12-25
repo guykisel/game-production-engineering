@@ -2,10 +2,9 @@
 tags: [Explainer, Operations, Supply chain]
 ---
 
-# A release lead asks for an urgent change. How do I check it’s safe?
+# Verifying urgent release requests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/trusted-requests.md)
 
 **Verify the request through a trusted route you already know before using privileged access.** The message could come from a compromised account. Or the lead might really be asking, but referring to a different candidate or audience.
 
@@ -19,4 +18,4 @@ The [UK National Cyber Security Centre assessment](https://www.ncsc.gov.uk/repor
 
 [CISA’s guidance on phishing-resistant authentication](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) covers options such as FIDO and WebAuthn. They help protect sign-in. They can’t determine whether a signed-in colleague meant to approve this package.
 
-[Who can change the live game?](live-access.md) · [What counts as an incident?](../incidents.md)
+[Live deployment access and secrets](live-access.md) · [Incident response for internal services](../incidents.md)

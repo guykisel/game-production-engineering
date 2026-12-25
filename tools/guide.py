@@ -52,7 +52,14 @@ class Article(HTMLParser):
             self.meta = yaml.safe_load(header) or {}
         self.text, self.sources, self.links = [], set(), set()
         self.skip = 0
+        self.prose = []
+        self.paragraph = None
         raw = re.sub(r'<!--.*?(?:-->|\Z)', '', raw, flags=re.S)
+        raw, notices = re.subn(r'^> \*\*AI-generated draft\*\* · Human edits and rewrites '
+                               r'welcome\. \[Edit this page on GitHub\]\(https://github\.com/'
+                               r'guykisel/game-production-engineering/edit/main/[^)\n]+\)$',
+                               '', raw, flags=re.M)
+        self.draft = bool(notices)
         self.feed(markdown.markdown(raw, extensions=['tables', 'fenced_code']))
         self.close()
         self.paragraphs = []
@@ -62,13 +69,17 @@ class Article(HTMLParser):
                         'Related questions', 'Used in', 'In the guide', 'Foundations',
                         'Worked examples'} or line.startswith('Source trail:'):
                 break
-            if line and line not in {'[!WARNING]', 'Generated draft · needs rewrite'}:
+            if line:
                 self.paragraphs.append(line)
         self.body = '\n'.join(self.paragraphs)
         self.all_text = ''.join(self.text)
-        self.draft = 'Generated draft · needs rewrite' in self.all_text
 
     def handle_starttag(self, tag, attrs):
+        # Markdown emits tight list items without a paragraph wrapper.
+        if tag in {'p', 'li'} and not self.skip:
+            self.paragraph = []
+        if tag == 'code' and self.paragraph is not None:
+            self.paragraph.append(' ')
         if tag in SKIP:
             self.skip += 1
         if tag == 'a' and not self.skip:
@@ -82,6 +93,12 @@ class Article(HTMLParser):
             self.text.append('\n')
 
     def handle_endtag(self, tag):
+        if tag in {'p', 'li'} and self.paragraph is not None:
+            text = ' '.join(''.join(self.paragraph).split())
+            if (text and ' · ' not in text and not text.startswith('Source trail:')
+                    and (tag == 'p' or text.endswith(('.', '!', '?')))):
+                self.prose.append(text)
+            self.paragraph = None
         if tag in SKIP:
             self.skip = max(0, self.skip - 1)
         if tag in BLOCKS:
@@ -90,6 +107,8 @@ class Article(HTMLParser):
     def handle_data(self, text):
         if not self.skip:
             self.text.append(text)
+            if self.paragraph is not None:
+                self.paragraph.append(text)
 
 
 def pages():
@@ -262,9 +281,40 @@ def review(corpus, limit, changed=None):
             print(path.as_posix())
 
 
+def readability(page):
+    """ARI estimate for prose, with counts to show small samples. No cutoffs."""
+    sentences = [words(s) for p in page.prose for s in re.split(r'[.!?]+(?:[”’"\')]*\s+|$)', p)]
+    count = sum(map(len, sentences))
+    if not count:
+        return None
+    chars = sum(c.isalnum() for s in sentences for w in s for c in w)
+    n = sum(bool(s) for s in sentences)
+    return 4.71 * chars / count + 0.5 * count / n - 21.43, count, n
+
+
+def report_readability(corpus, limit):
+    print('Estimated ARI | words | sentences | page (advisory only)')
+    scores = [(score, p) for p, a in corpus.items() if (score := readability(a))]
+    for (ari, count, sentences), path in sorted(scores, reverse=True)[:limit]:
+        print(f'{ari:13.1f} {count:7} {sentences:11}   docs/{path.as_posix()}')
+
+
+def catalog_gaps(corpus):
+    catalog = Path('concepts/index.md')
+    listed = {(DOCS / catalog.parent / link).resolve() for link in corpus[catalog].links}
+    for path, page in corpus.items():
+        reference = page.meta.get('tags', [])[:1] == ['Reference']
+        section = path.parts[0] in {'concepts', 'terms', 'sources'} and path.name != 'index.md'
+        if (reference or section) and (DOCS / path).resolve() not in listed:
+            yield path
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
+    scores = commands.add_parser('readability', help='approximate English ARI for prose paragraphs')
+    scores.add_argument('--limit', type=int, default=15, help='maximum pages, highest scores first')
+    commands.add_parser('catalog', help='suggest unlisted references for the concept catalog')
     terms = commands.add_parser('terms', help='rank possible gaps by distinct pages')
     terms.add_argument('--min-pages', type=int, default=3)
     terms.add_argument('--limit', type=int, default=15, help='rows per group')
@@ -283,7 +333,12 @@ def main():
         parser.error('Counts must be positive')
     try:
         corpus = pages()
-        if args.command == 'terms':
+        if args.command == 'readability':
+            report_readability(corpus, args.limit)
+        elif args.command == 'catalog':
+            for path in catalog_gaps(corpus):
+                print('Consider adding to docs/concepts/index.md:', 'docs/' + path.as_posix())
+        elif args.command == 'terms':
             rows = candidates(corpus, args.min_pages)
             for phrase, label in [(True, 'Phrases'), (False, 'Words')]:
                 print(label, '(pages and up to three examples)')

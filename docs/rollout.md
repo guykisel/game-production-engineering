@@ -2,12 +2,11 @@
 tags: [Worked example, Delivery, Measurement]
 ---
 
-# Is a staged rollout an A/B test?
+# Staged rollouts and A/B tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rollout.md)
 
-Are you trying to limit the harm if something goes wrong, or find out whether the change helped? Look at who got the update first and whether people in the two groups can affect each other in a match.
+A staged rollout limits exposure to a change. An A/B test compares outcomes between groups. A rollout need not include a valid comparison group.
 
 A staged rollout limits exposure. An A/B test compares treatments to learn their effects. A blue-green deployment switches traffic between environments. Each can change what runs, but they answer different questions.
 

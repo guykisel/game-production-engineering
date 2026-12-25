@@ -5,10 +5,9 @@ defines: [linter, linters, linting, formatter, autofix]
 
 # Linter, formatter, autofix and gate
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/lint.md)
 
-“Can we add a linter?” might sound like “Can we make everyone use my preferred brace style?” You can check for [a repeated condition](https://eslint.org/docs/latest/rules/no-dupe-else-if) in an `if` chain without taking a position on braces.
+A linter can check for [a repeated condition](https://eslint.org/docs/latest/rules/no-dupe-else-if) in an `if` chain independently of formatting choices such as brace placement.
 
 | Term | What it does | Example |
 | --- | --- | --- |
@@ -19,9 +18,9 @@ defines: [linter, linters, linting, formatter, autofix]
 
 These functions overlap. A linter can report style issues. A formatter can run in check mode without changing files. A tool can offer fixes you don’t have to apply. [Ruff](https://docs.astral.sh/ruff/linter/) ships both a linter and a [formatter](https://docs.astral.sh/ruff/formatter/) with separate commands.
 
-Rule selection and enforcement are separate decisions. [ESLint](https://eslint.org/docs/latest/use/configure/rules) lets you turn a rule off, report a warning or report an error. Check how CI treats the result, too: a wrapper can make warnings blocking.
+Rule selection and enforcement are separate decisions. [ESLint](https://eslint.org/docs/latest/use/configure/rules) lets you turn a rule off, report a warning or report an error. Check how [CI](../concepts/ci.md) treats the result, too: a wrapper can make warnings blocking.
 
-[Prettier’s comparison](https://prettier.io/docs/comparison) · [Static analysis](../concepts/static.md) · [But the build will catch that](../build-will-catch-it.md)
+[Prettier’s comparison](https://prettier.io/docs/comparison) · [Static analysis](../concepts/static.md) · [Early detection of packaging errors](../build-will-catch-it.md)
 
 **Source trail:** [From a CI job to a missing game asset](../sources/lint.md)
 

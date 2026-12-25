@@ -2,14 +2,13 @@
 tags: [Worked example, Capacity, Delivery, AI]
 ---
 
-# Do more edits turn into more playable changes?
+# Change volume and verification capacity
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/delivery.md)
 
-Which is in short supply right now: changes to try, or answers about the changes already waiting? Count distinct changes, not just jobs. A retry adds work without adding a change, and one change can trigger tests on several platforms.
+More submitted edits can increase the verification backlog without increasing the number of playable changes. One change can trigger several jobs or retries.
 
-Imagine an agent helps a team submit twelve verification jobs an hour to a pool that finishes ten. While those rates hold, two more jobs are waiting or running at the end of each hour.
+For example, an agent helps a team submit twelve verification jobs an hour to a pool that finishes ten. While those rates hold, two more jobs are waiting or running at the end of each hour.
 
 If two submissions are redundant retries, removing them stops the backlog growing at those average rates. It doesn’t clear the existing backlog. If all twelve represent useful experiments, dropping two would mean giving something up.
 

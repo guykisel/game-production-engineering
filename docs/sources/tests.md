@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Playtesting]
 ---
 
-# What does the test see?
+# Observations available to automated tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tests.md)
 
-Would a test still pass if the button were hidden behind another panel or the controller binding were missing? Should it call the button’s handler, simulate input, inspect a rendered frame or do all three?
+A test can pass even when a button is hidden or a client displays stale state. Its coverage depends on what it can observe.
 
 ## Follow one studio over time
 
@@ -27,10 +26,10 @@ For each, ask what could still be wrong with the frame the player sees after the
 
 ## In the guide
 
-- [What can we test without a GPU?](../game/headless.md)
-- [Do I have to rebuild the game to change the test?](../game/test-packaging.md)
-- [The door opened. For which player?](../game/multiplayer-tests.md)
-- [Why did the suite get flakier if no test changed?](../suite.md)
+- [Testing without a display or GPU](../game/headless.md)
+- [Embedded and external game tests](../game/test-packaging.md)
+- [Multiplayer state on the server and clients](../game/multiplayer-tests.md)
+- [Suite size and intermittent failures](../suite.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

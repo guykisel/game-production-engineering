@@ -1,7 +1,6 @@
 # Rights and credits
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/RIGHTS.md)
 
 This is an editorial checklist, not legal advice. [Our licenses](LICENSE.md) are CC BY 4.0 for the original guide and illustrations and MIT for the original tooling. Neither gives us permission to copy someone else’s material.
 

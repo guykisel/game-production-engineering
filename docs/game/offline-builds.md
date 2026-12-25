@@ -2,12 +2,11 @@
 tags: [Explainer, Supply chain, Delivery, Operations]
 ---
 
-# We vendored everything. Can we ship without internet access?
+# Network requirements for offline builds and releases
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/offline-builds.md)
 
-What happens on the first request for a package the mirror doesn’t have? And if every dependency is available, can the studio still sign the result?
+Keeping source dependencies locally does not establish that a clean machine can build, sign and distribute a release without network access.
 
 A clean worker syncs the game, compiler, SDK and plugins from internal storage. It builds a package without contacting the public internet. The next step is signing.
 
@@ -15,7 +14,7 @@ What does the signing service need? If the answer is “another team runs it,”
 
 ## Follow the request past the worker
 
-Imagine a reporting service that creates a fresh Python environment for each job. Unless configured otherwise, [pip uses PyPI](https://pip.pypa.io/en/stable/cli/pip_install/) as its package index. The game repository might contain every dependency the compiler needs and none of the packages that service installs.
+For example, a reporting service creates a fresh Python environment for each job. Unless configured otherwise, [pip uses PyPI](https://pip.pypa.io/en/stable/cli/pip_install/) as its package index. The game repository might contain every dependency the compiler needs and none of the packages that service installs.
 
 An internal repository can help. But an [Artifactory remote repository](https://docs.jfrog.com/artifactory/docs/remote-repositories) is a caching proxy. It fetches artifacts on demand. Yesterday’s successful run might tell you nothing about the first request for a new platform’s package.
 
@@ -30,8 +29,8 @@ Some dependencies aren’t downloads. A host might synchronize its clock with an
 
 A reporting outage might delay a dashboard. A required signing service can stop a release. Mark which steps can wait, which must succeed and who can verify the difference. If an external approval is mandatory, state that limit rather than promising offline delivery.
 
-[The game runs offline. Does the studio?](distributed-dependencies.md) · [Managing vendored packages](package-management.md) · [Vendoring](../terms/toolchains.md) · [Hermetic builds](../concepts/reproducibility.md) · [Third-party dependencies](supply-chain.md) · [Worker images](worker-images.md)
+[Network dependencies in game development](distributed-dependencies.md) · [Managing vendored packages](package-management.md) · [Vendoring](../terms/toolchains.md) · [Hermetic builds](../concepts/reproducibility.md) · [Third-party dependencies](supply-chain.md) · [Worker images](worker-images.md)
 
-**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+**Source trail:** [Lock files and reproducible builds](../sources/dependencies.md)
 
 <!-- AUTHOR NOTES: Independent examples of service dependencies. No universal claim about signing, time synchronization or package management. A local proxy does not imply all required packages are already stored or reviewed. -->

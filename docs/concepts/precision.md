@@ -5,8 +5,7 @@ defines: [precision, recall]
 
 # Precision and recall
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/precision.md)
 
 **Precision** is the fraction of positive predictions that are correct. **Recall** is the fraction of actual positives found. Define the positive class first. A checker that never flags anything has undefined precision.
 
@@ -17,6 +16,6 @@ defines: [precision, recall]
 
 ## Used in
 
-[Who checks the validator?](../validation.md) · [When should an agent’s advice become a rule?](../automation.md)
+[Validation of automated checks](../validation.md) · [Converting code review findings into automated checks](../automation.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

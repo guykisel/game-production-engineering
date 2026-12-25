@@ -2,12 +2,11 @@
 tags: [Explainer, Systems, Measurement, Economics]
 ---
 
-# What should we improve next?
+# Choosing a production improvement
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/decision.md)
 
-“Can we make this check run faster?” It finished at 10:04. The person who could fix the problem saw the alert at 10:21 and figured out which target failed at 10:33. Would you work on the check, the notification or the error message?
+Compare possible changes by the result they would improve. For a failed check, the main delay may be notification or diagnosis rather than execution.
 
 Pick one [symptom](cases.md#what-can-i-check-first) or one row of the [maturity matrix](maturity.md). Work through the questions below. Stop if the current behavior is good enough. A decision to leave it alone is useful if you know what would make you reconsider.
 
@@ -18,8 +17,8 @@ If the problem is still vague, [follow one attempt](practice/investigate.md). If
 Copy these prompts into your own notes or use the browser worksheet. The worksheet keeps entries on this page only. **Download before leaving.** Continue in your own editor at the follow-up. Keep credentials, private logs and sensitive operational details out of the form.
 
 1. **Observe.** Who needs what, by when? Record the current result, the target, the time period and what you couldn’t observe.
-2. **Question the premise.** Which proposed fix are we assuming? Name two other explanations that would lead to different actions.
-3. **Diagnose.** Which observation would distinguish them? Compare an ordinary case with a bad one. What did you find?
+2. **Identify possible causes.** List the explanations that fit the evidence and would change the choice of action.
+3. **Diagnose.** Compare an ordinary case with a bad one. Record which explanations the observations support or rule out.
 4. **Compare alternatives.** Include doing nothing. What benefit, effort, upkeep and risk do you expect for each option? Which assumption could reverse the choice?
 5. **Invest.** Choose the smallest useful change. Who will try it, what’s the effort limit and how will you undo it?
 6. **Verify.** Before starting, choose a success measure and something that mustn’t get worse. Later, record the actual results, including failures and missing observations.
@@ -35,8 +34,8 @@ For a change meant to save **active investigation time**, compare equally valued
 
 This hypothetical team wants actionable answers sooner. Here’s how its thinking changes over two weeks.
 
-1. **Observe.** In ten preflight failures last week, six took more than ten minutes from check completion to identifying the affected target. The team wants at most two in ten. It hasn’t measured time to fix the defect.
-2. **Question the premise.** A faster check would return sooner, but wouldn’t shorten the [delay after completion](loop.md). Did the message go to the wrong person, or did the right person have to dig through logs?
+1. **Observe.** In ten [preflight](preflight.md) failures last week, six took more than ten minutes from check completion to identifying the affected target. The team wants at most two in ten. It hasn’t measured time to fix the defect.
+2. **Identify possible causes.** The [delay after completion](loop.md) could come from late notification or missing information in the alert. A faster check would not reduce either delay.
 3. **Diagnose.** In one quick case, the author saw the target in the alert. In four of the six slow cases, the author saw the alert promptly but opened several logs to identify the target. The other two alerts sat unread.
 4. **Compare alternatives.** Leave it alone, reroute alerts, or add the failed target and a link to the relevant log. Rerouting might help two cases. Improving the message might help four. With one week of evidence, neither estimate is a forecast.
 5. **Invest.** The build engineer spends up to two hours on the message for one job type. Keep the old template available. Don’t change recipients or put private log contents in the alert.
@@ -49,6 +48,6 @@ This hypothetical team wants actionable answers sooner. Here’s how its thinkin
 - **Someone wants to profile C++.** [Would the user actually finish sooner?](game/profiling-builds.md) Check for a parallel cook and remote queue time before buying a faster compiler machine.
 - **A release needs urgent access.** [Is the problem who can approve, or what the job can publish?](game/live-access.md) Test the allowed and denied paths in an authorized rehearsal. Don’t weaken a required control to hit a deadline.
 
-[Revisit the capability you assessed](maturity.md) · [Question the proposed solution](concepts/xy-problem.md) · [Check the workload mix](mix.md)
+[Revisit the capability you assessed](maturity.md) · [The XY problem](concepts/xy-problem.md) · [Check the workload mix](mix.md)
 
 <!-- AUTHOR NOTES: The 12-hour calculator example and two-hour notification pilot are separate. Neither is a measured industry rate. -->

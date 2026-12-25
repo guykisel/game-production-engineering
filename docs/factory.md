@@ -1,23 +1,22 @@
 ---
-tags: [Viewpoint, Playtesting, Economics]
+tags: [Explainer, Playtesting, Economics]
 ---
 
-# The Game Studio as a Factory
+# The game studio as a factory
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/factory.md)
 
-Imagine a factory game with no overhead view. You can see the queue at your station. Someone else can see the cloud bill. The person who knows why the conveyor stopped is asleep in another time zone. It’s very, very multiplayer.
+The factory analogy distinguishes **designing a game** from **maintaining the systems used to produce it**. In car manufacturing, the second responsibility includes the assembly line and its robots. In game development, it includes the tools that export assets, build the game, install it on devices and reset test sessions.
 
-Call it *game factory engineering* if you like. The interesting question is which parts of the work you want to repeat.
+For example, a designer comparing three versions of an encounter needs the same export, build and installation steps for each version. Automating those steps can leave more time to compare designs.
 
-A designer wants to try three versions of an encounter. Every version needs the same sequence of exports, builds, installs and resets. That’s the part of a game studio that looks like a factory.
+## Limits of the analogy
 
-The analogy breaks down when you count what came out. Three builds might let the designer rule out two ideas. Or they might be three attempts to get the first idea onto a device. Only the first group got to compare anything.
+Build count measures activity. Three builds might contain three different designs or three attempts to fix packaging for one design. The build count alone does not distinguish those cases.
 
-Pick one repeated handoff. If it took half as long, what else could someone try?
+[Production engineering roles](role/index.md) · [Enabling systems](concepts/enabling-systems.md) · [Playtest readiness](playtest.md)
 
-[The arrows between the boxes](arrows.md) · [Who paid for the faster package?](cost-transfer.md)
+[Handoffs between production systems](arrows.md) · [Costs transferred between teams](cost-transfer.md)
 
 ## Background
 

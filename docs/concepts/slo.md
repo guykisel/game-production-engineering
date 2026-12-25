@@ -5,8 +5,7 @@ defines: [SLO, SLI, service level objective, service level indicator]
 
 # Service level objectives
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/slo.md)
 
 A service level indicator measures some aspect of service. A service level objective sets a target for that measure over a specified period. Both need a clear definition of which events count.
 
@@ -17,6 +16,6 @@ A service level indicator measures some aspect of service. A service level objec
 
 ## Used in
 
-[Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [What counts as a successful playtest build?](../playtest.md) · [What keeps a working pipeline working?](../service.md) · [When is an internal failure an incident?](../incidents.md)
+[Playtest builds](../game/playtests.md) · [Operating a game pipeline](../game/operations.md) · [Playtest build readiness](../playtest.md) · [Maintenance of production pipelines](../service.md) · [Incident response for internal services](../incidents.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

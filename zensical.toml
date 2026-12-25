@@ -8,7 +8,7 @@ extra_javascript = ["assets/decision.js"]
 extra_css = ["assets/decision.css"]
 nav = [
   { "Field guide" = "index.md" },
-  { "Start with your situation" = [
+  { "FAQ and runbooks" = [
     "start.md",
     "practice/incident.md",
     "practice/after.md",
@@ -252,7 +252,7 @@ nav = [
       "patch-size.md",
     ] },
   ] },
-  { "Viewpoints" = [
+  { "Production systems and responsibilities" = [
     "factory.md",
     "arrows.md",
     "service-behind.md",

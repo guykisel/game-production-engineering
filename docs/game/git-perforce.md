@@ -4,10 +4,9 @@ tags: [Explainer, Workspaces, Collaboration]
 
 # Git and Perforce at the workstation
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/git-perforce.md)
 
-“I checked it out.” In Git that might mean switching branches. In a Perforce editor integration it might mean opening a single asset for edit. Neither tells a teammate where to find the change.
+In Git, checking out a branch selects it and updates tracked files as needed. In a Perforce editor integration, checking out a file may open it for editing.
 
 Consider a shared Git remote and a conventional P4 depot. These are example workflows, not the only ones.
 

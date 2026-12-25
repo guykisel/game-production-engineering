@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d"><title id="t">The average fell. Both paths got slower.</title><desc id="d">Quick: 5 to 6 minutes. Full: 25 to 26. Increasing the quick share from 20 to 80 percent dropped the mean from 21 to 10.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#4b6171"] { fill: #bdcad9; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#c6d0cd"] { fill: #697789; }
+  [fill="#fbfaf6"] { fill: #202631; }
+}
+</style>
 <rect width="720" height="420" rx="12" fill="#fbfaf6"/><g font-family="Segoe UI, Arial, sans-serif">
 <text x="32" y="40" fill="#08675f" font-size="18" font-weight="700" text-anchor="start">ILLUSTRATION  /  SYNTHETIC</text>
 <text x="32" y="83" fill="#193042" font-size="28" font-weight="700" text-anchor="start">The average fell. Both paths got slower.</text>

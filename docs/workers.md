@@ -2,12 +2,11 @@
 tags: [Worked example, Capacity, Playtesting]
 ---
 
-# Would another build worker save this playtest?
+# Worker capacity and playtest deadlines
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workers.md)
 
-It’s 1:40. The playtest starts at 2:00. Two builds each take 30 minutes end to end. How much of each half hour could an idle worker actually eliminate? Separate time waiting for a worker from time running on it. Then leave room to get the result onto the devices.
+An extra [worker](terms/worker.md) can reduce queue time. It does not reduce the time a job spends running. In this example, two builds enter the queue at 1:40 for a 2:00 playtest. Each would normally take 30 minutes including the wait.
 
 - **A** waits 18 minutes and runs for 12. Starting immediately gets it there at 1:52.
 - **B** waits two minutes and runs for 28. Starting immediately gets it there at 2:08.

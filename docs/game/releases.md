@@ -4,8 +4,7 @@ tags: [Explainer, Delivery, Operations]
 
 # Releases across platforms and regions
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/releases.md)
 
 A release candidate can be ready for one channel while another is still awaiting review. Track each supported combination separately: a PC storefront, Android, iOS, Xbox, PlayStation and Switch can each have different tools, packaging, signing, review and delivery steps.
 
@@ -23,6 +22,6 @@ Language, territory, publisher, rating and geographic availability aren’t inte
 
 [Release states](../terms/release.md) · [Data-only updates](../terms/updates.md) · [Crossplay](../crossplay.md) · [Rollout versus experiment](../rollout.md)
 
-**Source trail:** [Which files from the last release still matter?](../sources/release.md)
+**Source trail:** [Rebuilding and updating earlier releases](../sources/release.md)
 
 <!-- AUTHOR NOTES: Do not publish private certification details or assume a particular platform cadence. Verify public requirements for the actual product and region. -->

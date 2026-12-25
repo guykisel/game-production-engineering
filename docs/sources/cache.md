@@ -2,12 +2,11 @@
 tags: [Reference, Builds, Operations, Measurement]
 ---
 
-# Where did the cache hit go?
+# Interpreting cache hit rates
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/cache.md)
 
-The CI cache restored successfully. Did that save a single compilation? An archive can restore to a directory the compiler never reads. Even in the right place, the entries may have been built with different flags.
+A successful [cache](../terms/caches.md) restore identifies a transfer. Its effect on compile time depends on whether the tools could use the restored files.
 
 ## Three caches in one game
 
@@ -29,10 +28,10 @@ The [Remote Execution API](https://github.com/bazelbuild/remote-apis/blob/034bc9
 
 ## In the guide
 
-- [Why don’t you set up a cache?](../game/cache-operations.md)
-- [The cache hit rate went up. Why did builds get slower?](../cache-coverage.md)
+- [Shared cache operation and diagnosis](../game/cache-operations.md)
+- [Cache hit rate and client coverage](../cache-coverage.md)
 - [When a cache hit costs more than a miss](../slow-hit.md)
-- [Which cache?](../terms/caches.md)
+- [Types of cache](../terms/caches.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

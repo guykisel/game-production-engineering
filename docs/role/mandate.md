@@ -2,12 +2,11 @@
 tags: [Explainer, Collaboration, Operations]
 ---
 
-# How do you plan work you haven’t discovered yet?
+# Planning time for investigation
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/mandate.md)
 
-**Agree on the outcome, the time available and when to stop.** Look at a recent interruption. Was it a support duty, a risk to the next release or an interesting idea that could wait?
+An investigation can have an agreed time limit and expected result before the cause or the fix is known. The result may be a measurement, a decision or evidence that further work is unnecessary.
 
 A manager needs to know what will ship. An engineer needs room to find out why an artist spends half an hour checking a lighting change. They can agree to investigate without committing to a fix.
 

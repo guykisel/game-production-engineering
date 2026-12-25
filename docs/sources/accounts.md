@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Playtesting]
 ---
 
-# How fresh is a fresh test account?
+# Test accounts and first-time player state
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/accounts.md)
 
-The test calls `SignInAnonymouslyAsync()` on every run. Does it get a new player every time? Check whether the device retained a sign-in token and whether the backend loaded a profile created by the previous attempt.
+A new sign-in does not necessarily create a new player profile. A device may retain a token and the service may load saved progress.
 
 ## Read the return path
 
@@ -21,15 +20,15 @@ The test calls `SignInAnonymouslyAsync()` on every run. Does it get a new player
 - [Apple’s sandbox settings](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/manage-sandbox-apple-account-settings/) include clearing purchase history. That operation has a narrower scope than resetting a game’s first session.
 - [Firebase’s Authentication emulator](https://firebase.google.com/docs/emulator-suite/connect_auth) can help test an account flow locally, but its documentation lists differences from production, including message delivery and rate limiting.
 
-These are alternatives from different systems. None establishes that a given game has a supported way to provision fresh accounts at CI scale.
+These are alternatives from different systems. None establishes that a given game has a supported way to provision fresh accounts at [CI](../concepts/ci.md) scale.
 
 **Useful failure to rehearse:** the job creates an account, then crashes before recording success. What would the next run need to observe to prove it exercised creation rather than recovery?
 
 ## In the guide
 
-- [Where do we get a new player for every test?](../game/new-player.md)
+- [Account state in new player tests](../game/new-player.md)
 - [Testability](../concepts/testability.md)
-- [The pipeline is in the cloud. Where’s the console?](../game/console-lab.md)
+- [Console test lab capacity](../game/console-lab.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep the evidence tied to the named population and product. -->

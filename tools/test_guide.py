@@ -15,6 +15,40 @@ def capture(fn, *args):
 
 
 class EditorialReports(unittest.TestCase):
+    def test_draft_notice_is_not_prose_or_evidence(self):
+        article = guide.Article(
+            '# Title\n\n> **AI-generated draft** · Human edits and rewrites welcome. '
+            '[Edit this page on GitHub](https://github.com/guykisel/'
+            'game-production-engineering/edit/main/docs/game/example.md)\n\nBody.')
+        self.assertTrue(article.draft)
+        self.assertEqual(article.prose, ['Body.'])
+        self.assertFalse(article.sources)
+        self.assertFalse(guide.Article('About an AI-generated draft.').draft)
+
+    def test_readability_uses_visible_prose(self):
+        page = guide.Article('# Title\n\n[One](test.md) two. `omitted` Three!\n\n'
+                             '| Term |\n| --- |\n| Ignored |')
+        score, count, sentences = guide.readability(page)
+        self.assertEqual((count, sentences), (3, 2))
+        self.assertAlmostEqual(score, 4.71 * 11 / 3 + 0.75 - 21.43)
+        self.assertIsNone(guide.readability(guide.Article('# No prose')))
+        items = guide.Article('- Read [the details](details.md).\n- [Links](index.md)')
+        self.assertEqual(items.prose, ['Read the details.'])
+
+    def test_catalog_suggestions(self):
+        corpus = {Path('concepts/index.md'): guide.Article('[Term](../terms/a.md#use)'),
+                  Path('terms/a.md'): guide.Article('Listed.'),
+                  Path('sources/index.md'): guide.Article('Index.'),
+                  Path('sources/b.md'): guide.Article('Unlisted.'),
+                  Path('game/c.md'): guide.Article('---\ntags: [Reference]\n---\nUnlisted.'),
+                  Path('other.md'): guide.Article('Other.')}
+        corpus[Path('other.md')] = guide.Article('[Other link](sources/b.md)')
+        self.assertEqual(list(guide.catalog_gaps(corpus)),
+                         [Path('sources/b.md'), Path('game/c.md')])
+        corpus[Path('concepts/index.md')] = guide.Article(
+            '[A](../terms/a.md#use) [B](../sources/./b.md) [C](../game/c.md)')
+        self.assertFalse(list(guide.catalog_gaps(corpus)))
+
     def test_distinct_pages_and_plural(self):
         corpus = {Path('a.md'): guide.Article('Shader jobs. Shader jobs.'),
                   Path('b.md'): guide.Article('A shader job.'),

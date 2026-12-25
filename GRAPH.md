@@ -1,7 +1,6 @@
 # Knowledge map
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/GRAPH.md)
 
 Read left to right: established knowledge → game production system → worked example.
 These are sample paths, not prerequisites. The [catalog](docs/concepts/index.md) links to the sources and each entry lists where it is used.
@@ -46,7 +45,7 @@ A reader should be able to land on any page, learn one useful thing and leave. P
 | Several meanings of “live service” | A [terminology entry](docs/terms/operations.md) defining local usage and its limits |
 | What an editor build can establish about a shipping build | A [game-specific explainer](docs/game/code-builds.md) |
 | A calculation showing when a new worker changes a deadline | A [worked example](docs/workers.md) with stated assumptions |
-| An argument for operating pipelines like services | A viewpoint linking to the mechanisms, alternatives and counterexamples |
+| Operating a build pipeline as a service | An explanation of availability, responsibility and recovery |
 
 A synthesis essay is a route through existing material, not a gate to it. A reader who knows game builds might need service operations explained. A service engineer might need the opposite. Avoid assumptions about either reader’s background.
 
@@ -56,7 +55,7 @@ The [reference catalog](docs/concepts/index.md) gives each concept, term page an
 
 - Prefer a primary source for a factual claim. Link it where the reader can see it. Say which product, version or population it covers when that changes the answer. A vendor manual shows what a tool can do; it doesn’t establish how common the practice is.
 - Distinguish an observation from a model, a hypothetical example and a judgment. State what would change the answer. A worked example can establish a possibility without estimating how often it happens.
-- [Give the answer first](EDITING.md#opening-a-question-page), including any condition that makes it unsafe or wrong. Then test the premise: which alternatives matter and what would distinguish them?
+- [Give the answer first](EDITING.md#article-openings), including any condition that makes it unsafe or wrong. Explain meaningful alternatives when they change the action.
 - For tool advice, [start with the cheapest useful check](EDITING.md#before-recommending-an-optimization-tool). Give the method and explain when another change would help more.
 - For an investment argument, compare the next change with an alternative, including doing nothing. Count maintenance, operation and displaced work. For an engineering change, say what to measure and what could get worse.
 - Prefer a concrete puzzle over a claim about what an entire industry gets wrong. Use plain language, preserve each author’s voice and stop when the point is clear. A figure should explain a distinction the reader might otherwise miss.
@@ -78,7 +77,7 @@ tags: [Worked example, Capacity, Playtesting]
 ---
 ```
 
-Use the [topic guide](docs/topics.md) for existing labels. Leave navigation pages untagged. Classify the main contribution, not every paragraph: recommendations in a worked example don’t make it a viewpoint. Mark hypotheses, evidence and recommendations where they appear. Draft status belongs in the separate warning.
+Use the [topic guide](docs/topics.md) for existing labels. Leave navigation pages untagged. Classify the main contribution, not every paragraph: recommendations in a worked example don’t change its main purpose. Mark hypotheses, evidence and recommendations where they appear. Draft status belongs in the separate draft notice.
 
 See [the editing workflow](EDITING.md) for optional definition aliases, source discovery and whole-guide review. [Rights and credits](RIGHTS.md) distinguishes citing a work from reproducing it.
 

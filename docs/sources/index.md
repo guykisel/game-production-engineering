@@ -1,45 +1,44 @@
 # Source trails
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/index.md)
 
-Start with a question. Follow it into a paper, a game team’s account, a disagreement or the actual test code. Each page points back to examples in the guide.
+These pages group source material by subject. Each entry explains what a source establishes, its limitations and where it applies in the guide.
 
 ## The discipline and the job
 
 - [Build, CI, DevOps, tools and release jobs across companies](jobs.md)
 - [Read public job descriptions alongside operational guidance](discipline.md)
-- [Essays to disagree with](judgment.md)
+- [Essays on engineering judgment](judgment.md)
 
 ## Building and shipping
 
-- [What has to run again?](builds.md)
-- [Where did the cache hit go?](cache.md)
-- [How do you test the machines that run the tests?](workers.md)
-- [What does a lock file leave out?](dependencies.md)
-- [Which files from the last release still matter?](release.md)
+- [Incremental build decisions and dependencies](builds.md)
+- [Interpreting cache hit rates](cache.md)
+- [Validation of build worker images](workers.md)
+- [Lock files and reproducible builds](dependencies.md)
+- [Rebuilding and updating earlier releases](release.md)
 
 ## Testing games
 
 - [From a CI job to a missing game asset](lint.md)
-- [What does the test see?](tests.md)
-- [How fresh is a fresh test account?](accounts.md)
+- [Observations available to automated tests](tests.md)
+- [Test accounts and first-time player state](accounts.md)
 - [A match, an allocation and a connection](matchmaking.md)
 - [Paying for the right kind of test](multiplayer.md)
-- [What makes two frames different enough to investigate?](visual.md)
+- [Visual differences between frames](visual.md)
 
 ## Running the service
 
-- [Where is the queue, and who can see it?](capacity.md)
-- [What would change the investment decision?](measurement.md)
-- [Did the agent solve the task, or pass the test?](agents.md)
-- [Who tests the tools, and who uses them?](tools.md)
+- [Build farm capacity and waiting time](capacity.md)
+- [Evidence for engineering investments](measurement.md)
+- [Evidence for AI-assisted software development](agents.md)
+- [Testing and adoption of development tools](tools.md)
 - [Problem framing, human judgment and incident response](people.md)
 - [Evidence behind the maturity matrix](maturity.md)
 
 ## About the guide
 
-- [Can an agent draft a useful reference page?](writing.md)
+- [Checking AI-generated reference material](writing.md)
 
 ## How to read the evidence
 

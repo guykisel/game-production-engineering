@@ -2,12 +2,11 @@
 tags: [Worked example, Content, Verification]
 ---
 
-# Can this icon ship on the target?
+# Platform-specific asset validation
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/rule.md)
 
-Does the target need this particular file, or does the player need a working way to resume the game? Look for a platform-specific substitute or an icon generated later in the build before reporting a missing file.
+A rule about a missing asset depends on whether the target requires that file or supplies a replacement.
 
 Assume the pause menu must always have a resume icon. The target excludes the original asset. Here are three tests for a proposed rule:
 

@@ -2,32 +2,31 @@
 tags: [Explainer, Collaboration, Operations]
 ---
 
-# What does a game production engineer do?
+# Game production engineering roles and responsibilities
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/index.md)
 
-**Game production engineers build, operate and improve the systems people use to make, test and deliver games.** The aim is to give artists more time to make art and designers more chances to try an idea.
+**Game production engineers** build, operate and improve the systems people use to make, test and deliver games. Responsibilities can include development tools, build services and delivery to test devices.
 
-“The build is green but it crashes on launch!”
+## Example: successful package, launch failure
 
-What went green? Did the build job produce a package, or did it also install and launch that package on the kind of machine QA is using? Are we even looking at the same version?
+A successful packaging job establishes that the package was produced. A launch check covers the version and type of machine on which it ran.
 
-Suppose twelve people are about to try a new level. QA confirms the package ID. The job compiled the game and packaged it successfully. It never started the game.
+Twelve people are about to try a new level. The game crashes on launch. QA confirms the installed package ID. The build job compiled and packaged the game successfully but never started it.
 
 The engineer tries the package on a clean test machine and sees the same crash. The startup log names a missing library. It’s already installed on the programmers’ machines along with their development tools. The team left it out of the installer.
 
-Now there are two decisions. Can the group use yesterday’s build? Only if it contains the level they came to try. And how will the team know the installer is fixed? Try the corrected package on a clean machine before sending it to the group.
+An earlier build is a useful fallback only if it includes the level under test. The corrected installer needs a launch check on a clean machine.
 
-## What happens tomorrow?
+## Adding a launch check
 
-The engineer adds a check that installs the package on a fresh test machine and starts the game. The report now distinguishes “packaged” from “reached the main menu.” That won’t tell anyone whether the level is fun. It gives the people who can answer that question a better chance to spend the afternoon playing it.
+The engineer adds a check that installs the package on a fresh test machine and starts the game. The report now distinguishes “packaged” from “reached the main menu.” This check does not cover loading the new level.
 
-If the team designs cars, think of the people who design, run and maintain the [factory and the robots on the assembly line](../factory.md).
+In the [factory analogy](../factory.md), the role corresponds to the engineers who design, run and maintain the assembly line.
 
-Sometimes the job starts before anyone asks for help. [What are people quietly doing to keep the playtest on schedule?](friction.md)
+Investigations can also start with [unreported workflow problems](friction.md), such as recurring manual steps before a playtest.
 
-## Which part of the job are you trying to explain?
+## Related tasks
 
 - **Working together:** [Agree on the outcome and the limits of an investigation](mandate.md).
 - **Hiring:** [Write the job description](hiring.md) around the work your team needs covered.

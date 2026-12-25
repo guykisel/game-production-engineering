@@ -5,8 +5,7 @@ defines: [queuing, queueing, utilization, queue]
 
 # The queueing rule of thumb
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/queueing.md)
 
 **As a busy resource runs out of spare capacity, a small increase in utilization can cause a large increase in waiting.** With variable demand, the last few percent of idle time may be what lets a worker catch up after a burst.
 
@@ -41,6 +40,6 @@ At or above capacity, stop using the steady-state formula. [Track the backlog](l
 
 ## Used in
 
-[Game build farms](../game/build-farms.md) · [Why can a build queue grow before the farm is full?](../queue.md)
+[Game build farms](../game/build-farms.md) · [Queue delays below full utilization](../queue.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

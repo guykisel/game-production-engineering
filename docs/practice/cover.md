@@ -2,12 +2,11 @@
 tags: [Explainer, Operations, Collaboration]
 ---
 
-# How do I hand this off so I can take a vacation?
+# Handoff before planned leave
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/cover.md)
 
-Suppose someone else knows how to run the release but can’t approve it. Or they have permission but every failed upload still pages your phone. A longer runbook won’t solve either problem.
+Confirm that the person covering the work has the necessary access, approval route and alerts. A runbook alone cannot provide them.
 
 **Try a shift where the backup leads and you’re available but quiet.** Pick a normal task and a failure you can safely rehearse. Can your colleague find the current candidate, tell whether it reached QA and decide when to escalate using their own authorized access?
 

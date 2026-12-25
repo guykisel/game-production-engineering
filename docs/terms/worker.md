@@ -5,10 +5,9 @@ defines: [worker, workers, build worker, build workers, executor, Jenkins agent,
 
 # Workers and workspaces
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/worker.md)
 
-“Give each build its own worker.” Would two jobs on the same machine count? What if they run in different containers but write to the same directory?
+A worker runs the job. A workspace contains the files the job uses. Multiple workers can share storage, and one worker can handle multiple workspaces.
 
 ## What runs the work?
 
@@ -30,4 +29,4 @@ We use **workspace** for the files and directories a job or person works in. The
 
 Suppose two builds use separate checkouts but both write to `D:/Staging/Game`. Which job’s textures end up in the package? Give each job a distinct staging path and check the package contents. Buying another machine might hide the collision without fixing the path assumption.
 
-[What did “clean” reset?](clean.md) · [Game workspaces](../game/workspaces.md) · [Concurrent CI jobs](../game/ci-workspaces.md)
+[Clean builds, fresh workers and cold caches](clean.md) · [Game workspaces](../game/workspaces.md) · [Concurrent CI jobs](../game/ci-workspaces.md)

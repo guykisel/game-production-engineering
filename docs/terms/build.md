@@ -5,12 +5,11 @@ defines: [build, builds, build run, job run, artifact, artifacts, package, packa
 
 # Build, build run and artifact
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/build.md)
 
-“I hit Build, the build passed, but I can’t find the build.”
+A build can mean a command, a job, a stage or its output. The distinction affects what a successful result establishes.
 
-That could mean someone invoked a command, a job succeeded, and there’s no package to install. The job might never have been asked to produce one.
+A successful job may produce no installable package. For example, a cleanup job only removes files.
 
 ## What did “build” mean?
 
@@ -24,7 +23,7 @@ That could mean someone invoked a command, a job succeeded, and there’s no pac
 
 ## Local, remote or CI?
 
-Those labels overlap. A developer can start a build from an IDE and [run compilation remotely](https://bazel.build/remote/rbe). A CI job can run the same command entirely on one worker. Say where the request started and where the work ran if either matters.
+Those labels overlap. A developer can start a build from an IDE and [run compilation remotely](https://bazel.build/remote/rbe). A [CI](../concepts/ci.md) job can run the same command entirely on one worker. Say where the request started and where the work ran if either matters.
 
 ## Building the tool that runs the build
 

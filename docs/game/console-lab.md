@@ -2,18 +2,17 @@
 tags: [Explainer, Verification, Capacity]
 ---
 
-# The pipeline is in the cloud. Where’s the console?
+# Console test lab capacity
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/console-lab.md)
 
-Which part of the test actually needs a kit? Reserving one for the whole job might leave it idle while the game builds. Before adding another kit, check for time lost installing packages and reservations left behind by cancelled jobs.
+A console reserved during compilation is unavailable for testing. Installation time and reservations left behind by cancelled jobs can also reduce capacity.
 
 Suppose a release test has to run on a particular console kit. You can start a hundred more cloud workers and still be one console short.
 
 There are three different jobs here:
 
-- **Schedule the test.** A hosted CI service can queue a request and collect the result.
+- **Schedule the test.** A hosted [CI](../concepts/ci.md) service can queue a request and collect the result.
 - **Drive the session.** A lab machine reserves the kit, installs the package, starts the game and retrieves logs.
 - **Run the game.** The physical target exercises the platform build on the hardware the test calls for.
 
@@ -21,12 +20,12 @@ The lab can be somewhere else. What matters is access to an eligible device and 
 
 ## How many tests can the lab actually run?
 
-Imagine four kits. A multiplayer test needs two at once. One kit is awaiting recovery. The lab can run **one** such session, not two. If the test also needs two [unused accounts](new-player.md) and only one is available, it can run **zero**.
+For example, a lab has four kits. A multiplayer test needs two at once. One kit is awaiting recovery. The lab can run **one** such session, not two. If the test also needs two [unused accounts](new-player.md) and only one is available, it can run **zero**.
 
 Count time from reservation until the next test can use the device. Installation, sign-in, log collection and recovery can occupy the kit even when the game isn’t running.
 
 [Multiplayer tests](multiplayer-tests.md) · [Eligible workers](build-farms.md) · [Moving the bottleneck](../bottleneck.md)
 
-**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [How fresh is a fresh test account?](../sources/accounts.md)
+**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [Test accounts and first-time player state](../sources/accounts.md)
 
 <!-- AUTHOR NOTES: Example topology only. No universal claim about cloud offerings, device location or platform-specific access terms. -->

@@ -2,12 +2,11 @@
 tags: [Explainer, Delivery, Operations, Collaboration]
 ---
 
-# How do we get an R&D team ready to ship to players?
+# Preparing an R&D project for release
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/launch.md)
 
-Are you inviting twenty people to a supervised test, selling a downloadable game or opening a service that stores player progress? A demo can succeed because a developer fixes the setup in the room. The first player at home won’t have that person beside them.
+Release requirements depend on the audience, distribution method and support commitments. A supervised demo can hide setup steps a player at home cannot perform.
 
 Start by writing down the promise. For example: “Invited players can install Friday’s build, keep their save through Monday’s patch and reach us if something goes wrong.” If saves will be wiped, say so before anyone invests time in them.
 

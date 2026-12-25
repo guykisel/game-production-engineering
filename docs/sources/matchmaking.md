@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Systems]
 ---
 
-# A match, an allocation and a connection
+# Matchmaking, allocation and connection
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/matchmaking.md)
 
-A matchmaking test can pass without a single game server running. Which result did it check?
+Selecting players, assigning a server and connecting clients are separate operations. Each can succeed while the next fails.
 
 ## Trace the handoffs
 
@@ -24,10 +23,10 @@ Compare Glenn Fiedler’s [deterministic lockstep](https://gafferongames.com/pos
 
 ## In the guide
 
-- [Can we get these two clients into the same match?](../game/matchmaking.md)
+- [Matchmaking and session placement tests](../game/matchmaking.md)
 - [Testability](../concepts/testability.md)
 - [Testing latency, jitter and packet loss](../game/network-tests.md)
-- [Can friends still play together on patch day?](../crossplay.md)
+- [Multiplayer compatibility during updates](../crossplay.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

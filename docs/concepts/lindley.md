@@ -5,8 +5,7 @@ defines: [queue overload, Lindley’s equation]
 
 # Queue overload and Lindley’s equation
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/lindley.md)
 
 Unfinished work carries over. Unused capacity doesn’t. A machine idle at noon can’t spend that spare hour at 2 p.m.
 
@@ -22,6 +21,6 @@ When arrivals consistently exceed capacity, the backlog grows unless work is dro
 
 [Lindley’s original paper](https://doi.org/10.1017/S0305004100027638) · [Queue-length formulation](https://en.wikipedia.org/wiki/Lindley_equation) · [AWS on queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) · [The after-lunch build rush](../capacity-ceiling.md)
 
-**Source trail:** [Where is the queue, and who can see it?](../sources/capacity.md)
+**Source trail:** [Build farm capacity and waiting time](../sources/capacity.md)
 
 <!-- AUTHOR NOTES: Not a general formula for heterogeneous parallel workers. Track work remaining rather than counts for unequal job sizes. -->

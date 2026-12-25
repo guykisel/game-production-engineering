@@ -2,12 +2,11 @@
 tags: [Worked example, Verification, AI]
 ---
 
-# AI wrote the fix. How does it know it worked?
+# Verification of agent-generated changes
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-feedback.md)
 
-An agent changes the warning icon on a bridge and reports that the tests passed. Would they notice if the icon were missing from the package? What if it loaded correctly but nobody saw it?
+A passing test only covers the behavior it checks. For a change to a warning icon, the asset reference, packaged image and player response each require different evidence.
 
 - A reference check: does the saved scene point to an existing asset?
 - A target run: did the packaged game load the intended icon?

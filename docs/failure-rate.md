@@ -2,14 +2,13 @@
 tags: [Worked example, Measurement, Verification]
 ---
 
-# Did the build get worse when failures went up?
+# Build failure rates and defect detection
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/failure-rate.md)
 
-Are people introducing more defects, or are we finally catching the ones we used to ship? Compare the checks that ran and the defects that got past them. A new preflight can also keep faulty changes out of CI altogether.
+More failed builds can indicate more defects, better detection or less reliable infrastructure. The job result alone doesn’t distinguish them.
 
-Take the same 1,000 proposed changes through three hypothetical workflows. Each starts with 100 faulty changes. Every change reaches CI once, after any local correction. Assume checks never flag good changes.
+Take the same 1,000 proposed changes through three hypothetical workflows. Each starts with 100 faulty changes. Every change reaches [CI](concepts/ci.md) once, after any local correction. Assume checks never flag good changes.
 
 | Outcome | Original | Stronger CI | Stronger CI plus local checks |
 | --- | ---: | ---: | ---: |
@@ -22,6 +21,6 @@ The stronger CI check looks worse by pass rate. It lets 70 fewer defects through
 
 Did the local check pay off? Find out how much earlier people could act and what every clean edit now costs. On a real project, you’ll also have to estimate the defects you missed.
 
-[Rejections and escapes](terms/failure.md) · [Who checks the validator?](validation.md) · [Suite reliability](suite.md)
+[Rejections and escapes](terms/failure.md) · [Validation of automated checks](validation.md) · [Suite reliability](suite.md)
 
 <!-- AUTHOR NOTES: Hold defect mix and scope fixed, one run per original candidate and no false positives. Use the same definition of escape in every column. -->

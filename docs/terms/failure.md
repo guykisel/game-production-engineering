@@ -5,8 +5,7 @@ defines: [build failure, correct rejection, false positive, false negative, esca
 
 # Build failure, rejection and escape
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/failure.md)
 
 A red job tells you how a tool classified a run. To interpret it, ask separately **what happened to the candidate** and **whether the check worked**.
 
@@ -21,7 +20,9 @@ A red job tells you how a tool classified a run. To interpret it, ask separately
 
 An escape might have no corresponding check at all. A correct rejection can arrive too late to help. Track timeliness separately.
 
-Name the stage: local, pre-submit, integration, scheduled build, release candidate, submission, deployment or production. [DORA’s change fail rate](https://dora.dev/guides/dora-metrics/) concerns deployments requiring intervention, not failed CI jobs.
+Name the stage: local, pre-submit, integration, scheduled build, release candidate, submission, deployment or production. [DORA’s change fail rate](https://dora.dev/guides/dora-metrics/) concerns deployments requiring intervention, not failed [CI](../concepts/ci.md) jobs.
+
+[Examples of false positives in static checks](../sources/lint.md)
 
 [Build terminology](build.md) · [Useful feedback](../game/indicators.md) · [The green retry](../flaky.md)
 

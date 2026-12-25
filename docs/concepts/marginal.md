@@ -4,8 +4,7 @@ tags: [Model, Economics]
 
 # Marginal analysis
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/marginal.md)
 
 Marginal analysis compares the added benefit and cost of the next increment. Opportunity cost is the value of the best alternative forgone. A switching value is the estimate at which the preferred choice changes.
 
@@ -16,6 +15,6 @@ Marginal analysis compares the added benefit and cost of the next increment. Opp
 
 ## Used in
 
-[The Game Studio as a Factory](../factory.md) · [When is waiting actually expensive?](../attention.md) · [What would make another week of engineering worthwhile?](../value.md) · [When should we stop optimizing?](../margin.md)
+[The game studio as a factory](../factory.md) · [The cost of waiting for feedback](../attention.md) · [Break-even analysis for engineering time](../value.md) · [Marginal returns on optimization](../margin.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

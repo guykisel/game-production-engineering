@@ -2,12 +2,11 @@
 tags: [Worked example, Collaboration, Operations]
 ---
 
-# Why did a five-minute fix take a day?
+# Handoff delays across time zones
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/handoff.md)
 
-Was someone working on the fix for a day, or waiting for the next chance to hand it over? Compare when the report arrived with the publisher’s working hours. Then check whether the report included enough information to reproduce the problem without another round trip.
+Elapsed time includes the wait for the next person who can act. A short repair can take a working day when teams have little overlap.
 
 A partner tests a new editor plugin at 16:05 UTC. The team that can publish a replacement works 08:00–16:00 UTC. The partner works 16:00–00:00 UTC.
 

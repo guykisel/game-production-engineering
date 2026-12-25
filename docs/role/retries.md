@@ -2,14 +2,13 @@
 tags: [Worked example, Verification, Measurement, Operations]
 ---
 
-# The retry trap
+# Reporting failures and retries
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/retries.md)
 
-If repeating the operation is safe and useful, keep the recovery. **Keep the first failure too.** A passing retry tells you the next attempt passed. It doesn’t tell you whether the first failure was a false alarm.
+Record first-attempt failures separately from final results. A passing retry does not establish whether the first failure was a false alarm.
 
-A retry gets QA moving again. Yesterday, six people asked for help. Today, nobody did. Did the underlying problem go away, or did you stop hearing about it?
+A drop in support requests after enabling retries can reflect automatic recovery rather than fewer failures.
 
 ## Which problem should we take to which team?
 
@@ -31,6 +30,6 @@ For a top-ten report, state what you sorted by, show the denominators and link t
 
 If the service had already created the party, repeating the request could have side effects. Agree on how to tell what completed before changing the retry policy. Don’t page someone for every recovered attempt. Escalate promptly if the first failure points to harm the retry could hide.
 
-Retries can increase load or repeat side effects. A new attempt on a clean worker can [erase the conditions that exposed a defect](../flaky.md). If it doesn’t establish the required result, don’t count it as proof.
+Retries can increase load or repeat side effects. An [idempotent](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) operation has the same intended effect when repeated. A new attempt on a clean worker can [remove the conditions that exposed a defect](../flaky.md).
 
-[The playtest decision](index.md) · [Google and AWS on retries](../sources/discipline.md) · [Which data should I trust?](math.md)
+[The playtest decision](index.md) · [Google and AWS on retries](../sources/discipline.md) · [Statistics and mathematics for build engineers](math.md)

@@ -5,8 +5,7 @@ defines: [derived data]
 
 # Game workspaces and derived data
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/workspaces.md)
 
 Two [workspaces](../terms/worker.md) at the same revision can take very different amounts of time to open a level. One may already have platform-specific shader data. The other may have to fetch or generate it.
 
@@ -18,7 +17,7 @@ It helps to separate three kinds of files:
 
 A directory name like `Cache` isn’t proof that every file inside is disposable. To test whether the project is complete, try a fresh workspace alongside the working one. Keep the original intact.
 
-[Why don’t you set up a cache?](cache-operations.md)
+[Shared cache operation and diagnosis](cache-operations.md)
 
 ## Foundations
 
@@ -35,6 +34,6 @@ A directory name like `Cache` isn’t proof that every file inside is disposable
 
 ## Worked examples
 
-[When is a worker actually ready?](../workspace.md) · [When can someone new make their first verified change?](../onboarding.md)
+[Worker readiness and setup time](../workspace.md) · [Time to the first verified change](../onboarding.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

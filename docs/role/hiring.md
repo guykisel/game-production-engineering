@@ -2,14 +2,13 @@
 tags: [Explainer, Collaboration, Operations]
 ---
 
-# How do I write a job description for a build engineer?
+# Writing a build engineer job description
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/hiring.md)
 
-**Describe what the person will own on a bad day and what they’ll improve on a quiet one.** Is one header change rebuilding the whole editor? Did half the workers stop accepting jobs? Did QA get the wrong version again? The same title can cover three different jobs.
+Define which systems the engineer will maintain, what decisions they can make and when they will be on call. Build performance, worker availability and package delivery can fall under the same job title.
 
-Bring three recent requests and a planned improvement to the people doing the work. **Which parts should this hire own, which should they help with, and which should they hand off?** If the same request keeps bouncing between two teams, try agreeing on a handoff before assuming you need another hire.
+Compare recent requests with planned improvements. Identify which tasks belong to the role, which are shared and which require a handoff. Repeated transfers between teams can indicate unclear responsibilities.
 
 [Compare build, CI, DevOps, tools and release jobs across employers](../sources/jobs.md). Try describing the user and the decision before choosing the title.
 

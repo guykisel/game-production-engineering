@@ -1,7 +1,6 @@
 # Editing the field guide
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/EDITING.md)
 
 Write in plain English. Markdown is the source of truth. You don’t have to install anything, maintain a separate database or use an assistant to fix a page. Keep durable knowledge and requests in Markdown. For genuinely tabular data, use a small CSV or TSV if a Markdown table becomes unwieldy. Reports and search indexes are disposable outputs.
 
@@ -18,7 +17,7 @@ A [fresh workspace](../terms/clean.md) can hit a [shared cache](cache-operations
 
 Keep existing links, quoted wording, code and author notes intact. If “build” might mean either a job or its output, ask which one matters rather than guessing. Use an existing phrase for a heading if it fits. Don’t invent a title or turn tentative prose into a table of rules. Compare the rendered reading order and the word diff against the original.
 
-Formatting doesn’t change authorship or review status. Treat a human paragraph on a generated page like any other human paragraph. Leave existing warnings alone. For substantive machine-written additions to a human page, propose the text separately first. Mark generated pages as described in [AGENTS.md](AGENTS.md). A human can accept sound wording after checking it; there’s no reason to rephrase a good sentence just to make it different.
+Formatting doesn’t change authorship or review status. Treat a human paragraph on a generated page like any other human paragraph. Leave existing draft notices alone. For substantive machine-written additions to a human page, propose the text separately first. Mark generated pages as described in [AGENTS.md](AGENTS.md). A human can accept sound wording after checking it; there’s no reason to rephrase a good sentence just to make it different.
 
 ## Requests and review comments
 
@@ -70,7 +69,9 @@ If a person changes “always” to “sometimes” while an agent adds a citati
 
 Use the [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/). Put the answer, decision or safe first action in the first paragraph. Include a caveat there if it changes the answer. Then give the example, explanation and supporting detail in decreasing order of importance. A reader who stops early should still get the point. Don’t save it for a reveal.
 
-Write like a colleague helping someone between meetings. Use everyday verbs and short sentences. Keep the technical term when it distinguishes two things, explain it on first use and link the detail. “Which file did the console load?” beats “Investigate the asset resolution mechanism.” Don’t make someone learn your vocabulary before you help them.
+Use a neutral reference or runbook style. Prefer simple, specific verbs: “Check which file the console loaded.” Avoid rhetorical questions, invitations to imagine a scene, sales language, unsupported absolutes and agent-generated humor. Keep arguments for a particular investment outside the reference.
+
+Explain technical terms briefly. Link the first meaningful use on each page to the applicable definition, even if the term appears in a reading list below. Prefer the exact sense or API section to a general dictionary. Avoid self-links. Keep related pages, primary documentation and useful audio or video easy to find. Label an episode listing as such if the recording hasn’t been checked.
 
 Leave out inspection dates, “at the time of writing” and “as of” by default. Keep a date when the reader needs it to interpret a claim, such as a support deadline, a study period or a change in behavior. Preserve dates that identify a source. Put research housekeeping in working notes.
 
@@ -78,13 +79,11 @@ Cut chat residue, inflated claims of importance, generic openings, unnamed “ex
 
 Prefer “Check the mounted content before clearing the cache” to “Follow best practices.” Give the reason, the observation that would change your mind and a safe next step. Link to the specific manual section or diagnostic tool and say what it can’t tell you. Keep a reference short when a recommendation would be forced. Use tables to compare like things, numbered steps for order and ordinary sentences for everything else.
 
-### Opening a question page
+### Article openings
 
-Test the premise of **every question page**, including our own. Put the useful check first. When the answer depends on circumstances, name the deciding observation and a couple of concrete alternatives. For the [XY problem](docs/concepts/xy-problem.md), define it first, then show how to spot it.
+Use a subject or task for the title: “Cache hit rate and client coverage” or “Diagnosing stale content in a game build.” Keep questions such as “Why did builds get slower?” in the [FAQ](docs/start.md) or [worked example index](docs/cases.md).
 
-“How do I make this test less flaky?” **Compare the failed run with the passing retry before adding more retries.** Did the retry run alone instead of after a test that left a checkpoint? Did the first attempt create an account the second one needed?
-
-Use the reader’s vocabulary. Don’t paste a standard disclaimer onto every page, imply that the reader is confused or claim these are the most frequent causes without evidence. If the reader has already ruled out the alternatives, make the direct answer easy to find. In review, flag a missing alternative as a question rather than rewriting human prose.
+Start with a definition, finding or safe action. Don’t require a premise challenge. If a term has two relevant meanings, a sentence with a link can distinguish them: “For reuse of an earlier result, see [build caches](docs/concepts/cache.md).” Preserve distinctions that affect safety or the interpretation of evidence.
 
 ### The forwarding test
 
@@ -100,9 +99,9 @@ Distinguish a delay on the critical path, a capacity constraint and a good retur
 
 ### Pages and diagrams
 
-Use the site’s system fonts, native [light, dark and automatic palettes](https://zensical.org/docs/setup/colors/) and heading hierarchy. Use one page title. Make link text meaningful outside the sentence. Reserve the generated draft warning for review status. Don’t hide essential instructions in hover text, color or a collapsed panel.
+Use the site’s system fonts, native [light, dark and automatic palettes](https://zensical.org/docs/setup/colors/) and heading hierarchy. Use one page title. Make link text meaningful outside the sentence. Reserve the AI-generated notice for review status. Don’t hide essential instructions in hover text, color or a collapsed panel.
 
-An illustration should answer one question. Use a concrete caption or equivalent nearby text and describe the takeaway in the image’s alt text. For a chart, label the units, scale and assumptions. Distinguish a measured result from a synthetic example. Prefer a small table if the reader needs exact values.
+An illustration should answer one question. Keep a readable SVG fallback palette and test embedded `prefers-color-scheme` styles with both system and manual themes. Use a concrete caption or equivalent nearby text and describe the takeaway in the image’s alt text. For a chart, label the units, scale and assumptions. Distinguish a measured result from a synthetic example. Prefer a small table if the reader needs exact values.
 
 If a relationship is hard to picture, look at how the original sources and other explainers show it. A timeline answers “what overlapped?” better than a dependency graph. Choose the simplest view that answers the question. Check [rights](RIGHTS.md) before using any existing image, including memes. Draw an independent example when rights are unclear.
 
@@ -129,6 +128,8 @@ From the repository root with the [preview environment](README.md) activated:
 ```sh
 python -X utf8 tools/guide.py suggest docs/game/incremental.md
 python -X utf8 tools/guide.py terms --min-pages 3
+python -X utf8 tools/guide.py readability --limit 20
+python -X utf8 tools/guide.py catalog
 python -X utf8 tools/guide.py review
 python -X utf8 tools/guide.py review --since HEAD
 python -X utf8 tools/guide.py checklist
@@ -137,6 +138,10 @@ python -X utf8 tools/guide.py research "shared cache"
 rumdl fmt --diff docs/game/incremental.md
 rumdl check-assets docs --exclude assets/decision.js --exclude assets/decision.css
 ```
+
+`readability` reports an approximate English [Automated Readability Index](https://en.wikipedia.org/wiki/Automated_readability_index), highest first. It uses 4.71 × letters and digits per word + 0.5 × words per sentence − 21.43. It samples paragraphs and list items with sentence punctuation, not headings, tables, code or draft notices. A paragraph boundary ends a sentence. Abbreviations, fragments, technical names and short samples can distort the result. Check sample sizes. A score is a prompt to inspect wording, not a grade requirement, a comprehension test or a publication gate. See the [comparison of prose checks](docs/sources/writing.md#local-prose-checks).
+
+`catalog` lists concept, term, source and Reference pages missing from the [catalog](docs/concepts/index.md). It doesn’t require every term in the selective glossary. For first-use links, `suggest` finds possible destinations, but an existing link anywhere on the page can suppress a suggestion. Check the first use in context.
 
 For a quick scan for draft leftovers and unnecessary date stamps, use Git alone:
 

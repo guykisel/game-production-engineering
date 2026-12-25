@@ -2,12 +2,11 @@
 tags: [Explainer, Verification, Measurement]
 ---
 
-# What can a cloud GPU tell us about player performance?
+# Cloud GPU tests and player hardware
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/client-performance.md)
 
-Are you looking for a slowdown between revisions or trying to predict the frame rate on a player’s machine? A driver change can look like a game regression. A different CPU can also hide a bottleneck players hit before the GPU is busy.
+Cloud tests can show performance changes between revisions on the same setup. Estimates for player hardware require evidence from representative devices.
 
 If the [worker doesn’t render frames](headless.md), it can’t answer a frame-rate question. Suppose we give it a GPU.
 
@@ -25,6 +24,6 @@ A cloud test can miss a regression that only appears under a tight memory budget
 
 [Epic’s performance profiling guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine) · [Multiplayer automation](multiplayer-tests.md) · [Player device budgets](player-delivery.md)
 
-**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [What makes two frames different enough to investigate?](../sources/visual.md)
+**Source trail:** [Paying for the right kind of test](../sources/multiplayer.md) · [Visual differences between frames](../sources/visual.md)
 
 <!-- AUTHOR NOTES: Synthetic timings. Repeated cloud measurements are not guaranteed stable or representative. The relevant distinction is tested configuration versus intended claim. -->

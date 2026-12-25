@@ -2,14 +2,13 @@
 tags: [Explainer, Collaboration, Operations]
 ---
 
-# Why am I so stressed when the queue is empty?
+# Workload, interruptions and stress
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/pressure.md)
 
 An empty queue at 6 p.m. doesn’t show the twelve interruptions it took to keep it empty. It also doesn’t show the evening you’ve kept free in case someone needs you.
 
-If that sounds familiar, you don’t need better metrics to ask for help. If you want to understand what work might be contributing, pick a difficult day and look beyond the amount you finished.
+Support requests, after-hours responsibilities and planned work can overlap. A record of a difficult shift can help identify which demands to change. It isn’t a prerequisite for requesting help.
 
 | What was hard about the day? | A change worth discussing |
 | --- | --- |

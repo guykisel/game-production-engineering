@@ -4,10 +4,9 @@ tags: [Reference, Collaboration, Systems]
 
 # Problem framing, human judgment and incident response
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/people.md)
 
-A chess experiment, a proverb and a studio incident don’t give us the same kind of evidence. Which ideas describe studied behavior, and which are useful prompts for a conversation?
+The evidence ranges from experiments on problem solving to informal advice about communication. These sources support different kinds of claims.
 
 ## A familiar answer can be hard to leave
 
@@ -22,6 +21,8 @@ A chess experiment, a proverb and a studio incident don’t give us the same kin
 - [Chesterton’s fence](https://www.chesterton.org/taking-a-fence-down/), [the FreeBSD bikeshed discussion](https://bikeshed.com/) and [Seth Godin’s yak-shaving example](https://seths.blog/2005/03/dont_shave_that/) are memorable arguments, not empirical laws. [The game examples](../concepts/traps.md) are hypothetical.
 
 ## Asking for help and learning from incidents
+
+[DevOps Paradox 274](https://www.devopsparadox.com/episodes/what-is-the-xy-problem-274/) · [YouTube](https://www.youtube.com/watch?v=ZYoPdCxLqtk). The episode description identifies the XY problem as the topic. The recording was not used as evidence.
 
 [The XY problem](https://xyproblem.info/) asks for the broader goal alongside the attempted fix. [Don’t Ask to Ask](https://dontasktoask.com/) addresses avoidable conversational delay. Neither gives a reason to withhold a direct answer from someone who’s already narrowed the problem down.
 

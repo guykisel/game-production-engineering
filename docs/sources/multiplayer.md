@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Capacity, Playtesting]
 ---
 
-# Paying for the right kind of test
+# Evidence from multiplayer tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/multiplayer.md)
 
-A test that opens a door on the server says little about a second player’s view. What would it cost to add that observation?
+A server-side test can establish what the server recorded. Some questions about another player’s experience require an observation on a second client.
 
 ## Read the test, then read the cost
 
@@ -27,10 +26,10 @@ Compare [Google’s test sizes](https://testing.googleblog.com/2010/12/test-size
 
 ## In the guide
 
-- [The door opened. For which player?](../game/multiplayer-tests.md)
-- [Do I have to rebuild the game to change the test?](../game/test-packaging.md)
-- [The pipeline is in the cloud. Where’s the console?](../game/console-lab.md)
-- [What can a cloud GPU tell us about player performance?](../game/client-performance.md)
+- [Multiplayer state on the server and clients](../game/multiplayer-tests.md)
+- [Embedded and external game tests](../game/test-packaging.md)
+- [Console test lab capacity](../game/console-lab.md)
+- [Cloud GPU tests and player hardware](../game/client-performance.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" width="720" height="412" role="img" aria-labelledby="t d">
   <title id="t">What would offset a $200,000 annual saving?</title>
   <desc id="d">For 500 people over 220 days at 100 dollars per productive hour, the threshold is about 65 seconds of lost productive time per person per day. This is not payroll savings.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [stroke="#193042"] { stroke: #edf2fa; }
+  [stroke="#ad4822"] { stroke: #ffaf83; }
+  [stroke="#fbfaf6"] { stroke: #202631; }
+}
+</style>
   <rect width="720" height="412" rx="12" fill="#fbfaf6"/>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#193042">
     <text x="28" y="38" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / 500 PEOPLE × 220 DAYS × $100 PER HOUR</text>

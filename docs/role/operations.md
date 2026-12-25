@@ -3,14 +3,13 @@ tags: [Explainer, Operations, Collaboration]
 defines: [emergent work]
 ---
 
-# Why can’t we plan a full week of project work?
+# Capacity planning for support and maintenance
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/operations.md)
 
-**Budget for support and small fixes before committing the rest of the week to projects.** If a project slips, check the estimate against actual work. Include the calls about stuck test devices that never became tickets.
+Capacity planning for project work includes the time needed for support and small fixes. Unrecorded calls about stuck test devices can account for gaps between a plan and the work completed.
 
-A CI service can have users around the clock even if the game runs entirely offline. Overnight cooks, remote teams and scheduled tests can all depend on it. **A service that needs to run at 3 a.m. and a fault that needs to wake someone at 3 a.m. are different commitments.**
+A [CI](../concepts/ci.md) service can have users around the clock even if the game runs entirely offline. Overnight [cooks](../game/content-builds.md), remote teams and scheduled tests can all depend on it. **A service that needs to run at 3 a.m. and a fault that needs to wake someone at 3 a.m. are different commitments.**
 
 ## The request that changes while you’re answering it
 

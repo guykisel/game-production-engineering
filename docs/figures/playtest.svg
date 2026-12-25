@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" width="720" height="416" role="img" aria-labelledby="t d">
 <title id="t">Two 30-minute builds. Only one can make the playtest by skipping the queue.</title>
 <desc id="d">Illustration. Both changes are ready to submit at 1:40 for a 2 pm playtest. A waits 18 minutes, then runs for 12. B waits 2 minutes, then runs for 28. Without waiting A would finish at 1:52; B would still finish at 2:08.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#172f40"] { fill: #edf2fa; }
+  [fill="#175e67"] { fill: #80ded0; }
+  [fill="#9e302d"] { fill: #ff9694; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [fill="#fee3aa"] { fill: #583f26; }
+  [fill="white"] { fill: #142032; }
+  [stroke="#75838a"] { stroke: #697789; }
+  [stroke="#9e302d"] { stroke: #ff9694; }
+  [stroke="#ad741c"] { stroke: #ffaf83; }
+  [stroke="#fbfaf6"] { stroke: #202631; }
+}
+</style>
 <defs><pattern id="wait" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="9" height="9" fill="#fee3aa"/><path d="M0 0V9" stroke="#ad741c" stroke-width="2"/></pattern></defs>
 <rect width="720" height="416" rx="10" fill="#fbfaf6"/>
 <g font-family="Segoe UI, Arial, sans-serif" fill="#172f40">

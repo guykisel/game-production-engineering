@@ -2,12 +2,11 @@
 tags: [Worked example, Economics, Collaboration]
 ---
 
-# The QA shift started. Where’s the build?
+# Delayed builds and QA schedules
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/qa-shift.md)
 
-While someone tracks down the build, what can the testers still verify without it? Check whether the package is missing or simply won’t launch. Then find out which checks need the new version and which can use yesterday’s.
+A late build can block part of a test plan without leaving the whole group idle. Record which checks still need the missing candidate.
 
 Suppose a studio books twelve testers from a QA vendor for an eight-hour shift. Under this agreement, the studio pays for the whole shift whether the build arrives or not.
 
@@ -27,10 +26,10 @@ In all three cases, the new candidate missed the same test window. In all three,
 
 A launch check on the vendor’s setup before the shift might buy enough time to replace the package. If not, early notice might let the test lead rearrange the work. A previous build helps only if there’s still something worth testing on it.
 
-Track when the partner could start the assigned test, not just when CI finished uploading the files.
+Track when the partner could start the assigned test, not just when [CI](concepts/ci.md) finished uploading the files.
 
 [Partner workspaces](game/partners.md) · [Playtest readiness](game/playtests.md) · [Cost transfer](concepts/unit-cost.md) · [The value of a deadline](playtest.md)
 
-**Source trail:** [What would change the investment decision?](sources/measurement.md)
+**Source trail:** [Evidence for engineering investments](sources/measurement.md)
 
 <!-- AUTHOR NOTES: Synthetic paid reservation with a fixed eight-hour window. Contract terms, alternatives and opportunities to reschedule vary. No assumption that completed tests scale linearly with person-hours. -->

@@ -5,8 +5,7 @@ defines: [economies of scale]
 
 # Economies of scale
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/scale.md)
 
 Average cost falls with output under economies of scale. Rising average cost indicates diseconomies of scale. Coordination and operating costs belong in the comparison alongside implementation.
 
@@ -17,6 +16,6 @@ Average cost falls with output under economies of scale. Rising average cost ind
 
 ## Used in
 
-[When should teams share the machinery?](../sharing.md)
+[Shared and project-specific production tools](../sharing.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

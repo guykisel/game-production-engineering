@@ -5,8 +5,7 @@ defines: [build graph, dependency graph, build target, dependency edge, target, 
 
 # Build targets and dependency graphs
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/build-graph.md)
 
 A target names something to build. A dependency edge records a prerequisite. A graph of declared dependencies can miss inputs that the tools actually read.
 
@@ -21,8 +20,8 @@ Some prerequisites live [outside the build graph](../game/distributed-dependenci
 
 ## Used in
 
-[Game version control](../game/version-control.md) · [Game code builds](../game/code-builds.md) · [Game content builds and cooks](../game/content-builds.md) · [Packaging and installing a game](../game/packaging.md) · [What has to happen before a change is playable?](../artifact.md)
+[Game version control](../game/version-control.md) · [Game code builds](../game/code-builds.md) · [Game content builds and cooks](../game/content-builds.md) · [Packaging and installing a game](../game/packaging.md) · [From source change to playable build](../artifact.md)
 
-**Source trail:** [What has to run again?](../sources/builds.md)
+**Source trail:** [Incremental build decisions and dependencies](../sources/builds.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

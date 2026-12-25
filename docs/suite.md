@@ -2,14 +2,13 @@
 tags: [Worked example, Verification, Measurement]
 ---
 
-# Why did the suite get flakier if no test changed?
+# Suite size and intermittent failures
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/suite.md)
 
-Did any individual test get less reliable, or are there more chances for one to go wrong? Compare the number of checks per run and look for shared failures, such as several tests losing the same backend.
+A larger suite has more opportunities for an intermittent failure, even when each test keeps the same failure rate.
 
-Imagine every test has a 0.1% chance of failing spuriously on a good candidate. Each result is independent and one failure turns the whole run red.
+For example, every test has a 0.1% chance of failing spuriously on a good candidate. Each result is independent and one failure turns the whole run red.
 
 The probability of a clean run is 0.999 multiplied by itself once per test. The chance of at least one false alarm is **1 − 0.999ⁿ** for *n* tests.
 
@@ -26,6 +25,6 @@ Real tests share machines, fixtures and outages. If one failure takes down every
 
 [The green retry](flaky.md) · [False positives](concepts/precision.md) · [Meta: estimating test flakiness](https://engineering.fb.com/2020/12/10/developer-tools/probabilistic-flakiness/)
 
-**Source trail:** [What does the test see?](sources/tests.md)
+**Source trail:** [Observations available to automated tests](sources/tests.md)
 
 <!-- AUTHOR NOTES: Model independent false alarms on a correct candidate, not the probability of product defects. Round to one decimal point. -->

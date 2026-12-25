@@ -5,8 +5,7 @@ defines: [toil, operational toil]
 
 # Operational toil
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/toil.md)
 
 Google SRE uses toil for recurring operational work that tends to be manual, automatable and of little lasting value. A difficult investigation that yields a durable fix is a different kind of work.
 
@@ -17,6 +16,6 @@ Google SRE uses toil for recurring operational work that tends to be manual, aut
 
 ## Used in
 
-[Operating a game pipeline](../game/operations.md) · [Why does recovery keep displacing prevention?](../toil.md)
+[Operating a game pipeline](../game/operations.md) · [Recurring recovery work and prevention](../toil.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

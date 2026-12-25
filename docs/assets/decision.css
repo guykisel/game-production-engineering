@@ -25,3 +25,7 @@
 }
 .decision-calc legend { font-weight: bold; }
 .decision-calc output { grid-column: 1 / -1; }
+
+/* Embedded SVG media queries follow the selected palette, even on manual override. */
+[data-md-color-scheme="default"] article img { color-scheme: light; }
+[data-md-color-scheme="slate"] article img { color-scheme: dark; }

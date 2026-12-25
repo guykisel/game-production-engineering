@@ -2,18 +2,17 @@
 tags: [Explainer, Content, Verification, Workspaces]
 ---
 
-# Yesterday’s texture is still in the game
+# Diagnosing stale content in a game build
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/stale-content.md)
 
-You replaced the red sign with a blue one. The editor shows blue. QA still sees red on the console. Someone suggests clearing the shared cache.
+Keep the failing package for comparison. Start at the device and work backwards until the installed data differs from the expected version.
 
-**Keep the failing package.** If a rebuild makes the problem disappear, you’ll want something to compare it with. Start at the device and work backwards until you find where the two versions diverge.
+For example, the editor shows an updated blue sign while a console still displays the original red sign. Clearing the shared [cache](../terms/caches.md) before comparing the two can remove evidence.
 
 ## What can you check before rebuilding?
 
-1. **What ran?** Compare the [launched package and mounted content](packaging.md) with the intended versions. Check for an older patch or downloadable pack taking precedence. If the versions differ, investigate delivery before changing the cook.
+1. **What ran?** Compare the [launched package and mounted content](packaging.md) with the intended versions. Check for an older patch or downloadable pack taking precedence. If the versions differ, investigate delivery before changing the [cook](content-builds.md).
 2. **What shipped in that package?** Look up the sign’s asset identifier in the package inventory. Inspect the actual target variant if possible. A matching filename doesn’t prove the pixels changed. If the right asset is present, check which material and variant the game selected.
 3. **What reached staging?** If the package contains red, inspect the corresponding cooked output. Blue in the cook but red in the package? Check the [selection rules](selection.md), staging path and packaging inputs. Two jobs may be [sharing an output directory](../terms/worker.md).
 4. **What did the cook read?** Check the source revision, imported asset, target profile and tool version. Was conversion skipped, restored from a cache or executed? Those are [different paths](incremental.md).
@@ -40,6 +39,6 @@ One variable to change next / what the result would tell us:
 
 For example: “Blue in the handheld cook, red in the package. We saved both inventories. Next: package the same cook into a job-specific staging directory. No recook.”
 
-[Clean builds](../terms/clean.md) · [Which cache?](../terms/caches.md) · [Cache operations](cache-operations.md)
+[Clean builds](../terms/clean.md) · [Types of cache](../terms/caches.md) · [Cache operations](cache-operations.md)
 
 <!-- AUTHOR NOTES: Synthetic scenario, not a report about a particular engine, title or device. -->

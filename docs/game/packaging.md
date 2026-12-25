@@ -4,8 +4,7 @@ tags: [Explainer, Content, Delivery]
 
 # Packaging and installing a game
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/packaging.md)
 
 A [packaged game](../terms/build.md) brings together compatible executables, runtime libraries, configuration and content. Staging collects the files. Packaging arranges them for distribution. Installing puts a particular version on a device.
 
@@ -28,6 +27,6 @@ Which version did they run? If [yesterday’s texture is still there](stale-cont
 
 ## Worked examples
 
-[What has to happen before a change is playable?](../artifact.md) · [What changes between a prototype and a dependable release?](../release.md)
+[From source change to playable build](../artifact.md) · [Release readiness and version compatibility](../release.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

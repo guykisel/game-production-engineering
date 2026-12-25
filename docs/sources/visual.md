@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Content]
 ---
 
-# What makes two frames different enough to investigate?
+# Visual differences between frames
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/visual.md)
 
-A screenshot comparison finds a difference. Is the image wrong, or did the test capture a different moment? Compare the simulation step and the camera position before changing the pixel tolerance.
+A difference between screenshots can reflect rendering variation or a visible defect. The comparison method affects which differences are reported.
 
 ## Follow a tool from a game to the paper
 
@@ -21,9 +20,9 @@ A screenshot comparison finds a difference. Is the image wrong, or did the test 
 
 ## In the guide
 
-- [What can a cloud GPU tell us about player performance?](../game/client-performance.md)
-- [What can we test without a GPU?](../game/headless.md)
-- [Who uses the pipeline?](../game/customers.md)
+- [Cloud GPU tests and player hardware](../game/client-performance.md)
+- [Testing without a display or GPU](../game/headless.md)
+- [Users of the production pipeline](../game/customers.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

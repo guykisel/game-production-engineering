@@ -1,26 +1,21 @@
 ---
-tags: [Viewpoint, Systems, Collaboration]
+tags: [Explainer, Systems, Collaboration]
 ---
 
-# The Arrows Between the Boxes
+# Handoffs between production systems
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/arrows.md)
 
-An artist asks why builds are slow. The compiler takes five minutes. Most of the wait is a clean sync. The scheduler requests a clean worker because the editor submits every preview as a full package job.
+A production workflow can span several tools and teams. A delay in one tool can result from a decision made by another.
 
-In this example, the incremental path already exists. Nobody connected it to the button the artist uses.
+For example, an editor sends every lighting preview to the scheduler as a full package job. The scheduler requests a clean worker. Most of the delay comes from fetching a fresh copy of the project. Compilation takes five minutes.
 
-The compiler team could halve compile time. Someone else could add an incremental preview option, provided it gives the artist the evidence they need. It wouldn’t replace a clean release build.
+Connecting the editor to an existing [incremental build](game/incremental.md) can reduce the wait for a preview. The release process still needs to verify the packaged lighting data.
 
-For each handoff, ask what the next person or tool receives, what information gets lost and who can tell whether the result was useful. You don’t have to own every system to follow the work through it.
+Similar boundaries apply to [vendored dependencies](game/package-management.md) and [tests without rendering](game/headless.md). Omitting a step from one workflow can move its cost or its checks elsewhere.
 
-An incremental preview is a shortcut. That’s the point. The artist can check the lighting without waiting for a release package. Someone still has to check that the lighting data makes it into the release.
+[Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Users of the production pipeline](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
 
-The same question comes up when a team [vendors a dependency](game/package-management.md) or [skips rendering in a test](game/headless.md): **What did we stop doing here, and where, if anywhere, does it still need to happen?**
-
-[Tracing distributed dependencies](game/distributed-dependencies.md) · [Conway’s law](concepts/conways-law.md) · [Roles](terms/roles.md) · [Enabling systems](concepts/enabling-systems.md) · [Who uses the pipeline?](game/customers.md) · [Tanya Reilly on organizational glue](https://www.noidea.dog/glue)
-
-**Source trail:** [Who tests the tools, and who uses them?](sources/tools.md)
+**Source trail:** [Testing and adoption of development tools](sources/tools.md)
 
 <!-- AUTHOR NOTES: Keep this an argument for following an outcome across teams, not an argument that everyone should be a generalist. -->

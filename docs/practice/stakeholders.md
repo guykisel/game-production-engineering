@@ -3,12 +3,11 @@ tags: [Explainer, Collaboration, Systems]
 defines: [stakeholder, stakeholders]
 ---
 
-# Who are my stakeholders?
+# Identifying stakeholders
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/stakeholders.md)
 
-The person who filed the ticket might not be the person losing time. The person who owns the failing service might not be able to change the playtest schedule. Which decision do you need made?
+Stakeholders include people affected by a decision, not only the people who request, approve or implement it. The owner of a failing service may have no authority over the playtest schedule.
 
 Suppose QA needs a console build by 2 p.m. You’re considering giving playtest jobs priority. Follow a job that would move up **and one that would move down**.
 
@@ -27,4 +26,4 @@ If you don’t know who owns the decision, start with the person who can reprodu
 
 For an active outage, use the [incident route](incident.md) rather than waiting to finish this exercise.
 
-[SEBoK: identifying stakeholders](https://sebokwiki.org/wiki/Stakeholder_Needs_Definition) · [Who uses the pipeline?](../game/customers.md) · [How to start the conversation](talk.md)
+[SEBoK: identifying stakeholders](https://sebokwiki.org/wiki/Stakeholder_Needs_Definition) · [Users of the production pipeline](../game/customers.md) · [How to start the conversation](talk.md)

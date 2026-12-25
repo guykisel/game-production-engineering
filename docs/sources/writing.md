@@ -2,16 +2,15 @@
 tags: [Reference, AI, Verification]
 ---
 
-# Can an agent draft a useful reference page?
+# Checking AI-generated reference material
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/writing.md)
 
-An agent can draft an explanation. **Check what each source actually establishes before you use it.** A citation can support half a sentence. A second citation may be another account of the same incident.
+An AI-generated article needs checks at the level of individual claims. A citation can support only part of a sentence. Two sources may describe the same incident.
 
-Suppose an agent writes, “Studios run multiplayer tests on real clients.” A talk shows a test checking the view from a second client. Did it use a separate device? Did the speaker say how common that practice is?
+For example, “Studios run multiplayer tests on real clients” makes a broad claim about practice. A talk about a specific client test at one studio provides narrower evidence.
 
-There’s a narrower sentence worth keeping: [Rare’s presentation](https://gdcvault.com/play/1026366/Automated-Testing-of-Gameplay-Features) (PDF pages 44–49) shows a test switching to the second client to check the angle of a ship’s wheel. That tells us [what was observed](multiplayer.md) without guessing how the lab was set up.
+[Rare’s presentation](https://gdcvault.com/play/1026366/Automated-Testing-of-Gameplay-Features) (PDF pages 44–49) shows a test switching to the second client to check the angle of a ship’s wheel. That tells us [what was observed](multiplayer.md) without guessing how the lab was set up.
 
 ## Before writing
 
@@ -34,7 +33,18 @@ None of these studies establishes how much editing this guide needs. A practical
 
 [Wikipedia’s editing notes](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) describe vague attributions, inflated praise, repeated contrasts and chatbot residue. These are clues for an editor. [Kobak and colleagues](https://arxiv.org/abs/2406.07016) studied changes in word frequency across millions of biomedical abstracts. A trend across a collection doesn’t identify who wrote a sentence.
 
-[Vale](https://vale.sh/docs) lets editors scope rules to parts of Markdown. [Slopless](https://github.com/berelevant-ai/slopless) documents local textlint rules for boilerplate and sweeping claims. Don’t treat a match as a verdict. “Count distinct changes, not just jobs” tells you what to measure. Removing the contrast loses the point.
+### Local prose checks
+
+These examples come from reading the linked implementations. They don’t establish false alarm rates, package safety or editing time saved.
+
+- [Vale metrics](https://vale.sh/docs/checks/metric) support [scoped formulas](https://github.com/vale-cli/vale/blob/e66eb3a1d8d2fe1fb5519d3fc1c380945f0f01a1/internal/check/metric.go). A paragraph of instructions and a table of technical names need different treatment. The [Automated Readability Index](https://en.wikipedia.org/wiki/Automated_readability_index) uses characters per word and words per sentence. Neither measures whether a procedure works.
+- [Slopless](https://github.com/berelevant-ai/slopless/blob/abfe9b99021ccf6d4c1754dc7064364f730d6fb5/src/rules/syntactic-patterns/generalization/universalizing-claims.ts) looks for combinations such as a claim about what everyone knows. The subject and verb matter. “Every worker ran the test” can describe an exact count.
+- [Sloptrim](https://github.com/seyedehsanhadi/sloptrim/blob/4ad3d386aa6129095dd61214c9ccaef8d21399d6/scripts/detect.py#L602-L605) includes patterns for unresolved citation markup. In isolation, the pattern also matches the identifier `contentReference`. Review the rendered text before changing it.
+- [proselint](https://github.com/amperser/proselint/blob/dbed789caae662d06c7c8a5a13dd31f1acd36f5c/proselint/checks/weasel_words.py) flags “very” with an exception for “very well.” A mode named “Very High” may require the exact UI label.
+- [write-good](https://github.com/btford/write-good/blob/6940b034c6f5a7e101c01a24d651a778fc3fe435/lib/lexical-illusions.js) compares adjacent tokens without regard to case. This can catch a repeated word across a line break. Punctuation attached to a word changes the token.
+- [alex](https://github.com/get-alex/alex/blob/9a57595d1050d8fff99dc073670ee2bb41c925f6/index.js) passes extracted prose to language checks for exclusionary terms and profanity. A quotation, a diagnostic message and editorial guidance can require different responses to the same word.
+
+For this guide, an editor can use scores to select paragraphs for inspection. Keep wording that conveys a necessary distinction, such as “Count distinct changes, not just jobs.” A style match does not establish authorship.
 
 [How this guide works](../scope.md) · [Source trails](index.md)
 

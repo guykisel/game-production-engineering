@@ -2,12 +2,11 @@
 tags: [Worked example, Capacity, Operations]
 ---
 
-# What keeps a working pipeline working?
+# Maintenance of production pipelines
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service.md)
 
-What if the build script never gets slower, but the studio outgrows the service running it? Check whether requests have bunched up and whether the teams now compete for the same small set of eligible workers.
+A pipeline can take longer to deliver useful results even when its scripts remain unchanged. Input volume, tool versions and available capacity can change independently.
 
 A build takes twelve minutes. Next month it still takes twelve minutes. The difference is that five teams now request one at the same time before a shared session.
 

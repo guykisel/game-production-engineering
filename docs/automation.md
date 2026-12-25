@@ -2,12 +2,11 @@
 tags: [Worked example, Verification, AI]
 ---
 
-# When should an agent’s advice become a rule?
+# Converting code review findings into automated checks
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/automation.md)
 
-Is the agent catching a real defect every time, or has it learned to complain about a pattern that’s sometimes fine? What would make a shipping menu work even though it references a development-only icon?
+A repeatable check needs a specific failure condition and examples of valid changes it must accept.
 
 Before adding another paragraph to the agent’s instructions, see whether the engine already exposes a check for references to excluded assets.
 

@@ -2,12 +2,11 @@
 tags: [Reference, Workspaces, Operations]
 ---
 
-# How do you test the machines that run the tests?
+# Validation of build worker images
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/workers.md)
 
-The image build passed, but a fresh worker couldn’t run the project. Did qualification build a representative target or only check the compiler version? Did the job actually use the image you just qualified?
+A successful image build and a successful game build on that image are different checks.
 
 ## A public image build
 
@@ -25,9 +24,9 @@ Compare the [P4 server’s client types](https://help.perforce.com/helix-core/se
 
 ## In the guide
 
-- [What does it take to update a build worker?](../game/worker-images.md)
+- [Updating a build worker image](../game/worker-images.md)
 - [Choosing a P4 workspace type for CI](../game/p4-clients.md)
-- [Who builds the build system?](../game/build-system-sdlc.md)
+- [Development and testing of the build system](../game/build-system-sdlc.md)
 - [The rollback job needs the build server that just broke](../rollback.md)
 - [All source trails](index.md)
 

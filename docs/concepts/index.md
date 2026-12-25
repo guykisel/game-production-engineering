@@ -1,7 +1,6 @@
 # Reference catalog
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/index.md)
 
 Find an idea by what you need to do. For a quick definition, use the [A–Z glossary](../glossary.md). Jump to [time and capacity](#time-and-capacity), [delivery](#software-delivery), [measurement](#evidence-and-measurement), [operations](#operations-and-economics), [project terms](#project-and-pipeline-terms) or [papers, talks and code](#source-trails).
 

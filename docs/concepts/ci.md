@@ -5,10 +5,9 @@ defines: [CI, continuous integration]
 
 # Continuous integration
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/ci.md)
 
-Developers integrate changes into a shared mainline frequently and verify each integration with an automated build and tests. Running checks on long-lived branches alone doesn’t establish how often changes are integrated.
+**Continuous integration (CI)** means merging changes into a shared main branch frequently. An automated build and tests check each merge. Tests on separate branches do not show how often the changes reach the main branch.
 
 ## References
 
@@ -17,6 +16,8 @@ Developers integrate changes into a shared mainline frequently and verify each i
 
 ## Used in
 
-[Integrating game changes](../game/integration.md) · [When does batching make failures harder to own?](../batch.md) · [What did the green retry prove?](../flaky.md)
+Examples of CI in practice: [test accounts](../sources/accounts.md), [release inputs](../sources/release.md) and [job responsibilities](../sources/jobs.md).
+
+[Integrating game changes](../game/integration.md) · [Batch size and failure diagnosis](../batch.md) · [Interpreting a passing retry](../flaky.md)
 
 <!-- AUTHOR NOTES: Keep this a reference entry. Put the game-specific interpretation on the linked pages. -->

@@ -4,8 +4,7 @@ tags: [Explainer, Collaboration, Workspaces]
 
 # Partner workspaces and access
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/partners.md)
 
 Start with the work a partner needs to finish and verify. An art partner might need editable assets and a matching editor. A test partner might need a packaged game and diagnostics. A porting team might need source and an independently licensed SDK. These are examples, not permission templates.
 
@@ -17,6 +16,6 @@ Three questions often get bundled together:
 
 Include generated packages and reports in the access review. At handoff, can the partner complete an authorized task without waiting for an unrelated team to copy files each time? At project end, who closes out access?
 
-[The QA shift started. Where’s the build?](../qa-shift.md) · [Studio roles](../terms/studio.md) · [Distributed work](distributed.md) · [Content selection](selection.md)
+[Delayed builds and QA schedules](../qa-shift.md) · [Studio roles](../terms/studio.md) · [Distributed work](distributed.md) · [Content selection](selection.md)
 
 <!-- AUTHOR NOTES: Distinguish authorized access from selection and performance. No real project topology or private policy details. -->

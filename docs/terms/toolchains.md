@@ -5,8 +5,7 @@ defines: [vendoring, pinning, provisioning, bootstrapping, self-contained worksp
 
 # Vendoring, pinning and provisioning
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/toolchains.md)
 
 A project can specify the exact compiler it needs without storing a copy, or store three compilers without telling you which one to use.
 
@@ -18,10 +17,10 @@ A project can specify the exact compiler it needs without storing a copy, or sto
 | Provisioning | How do those versions reach a usable environment? |
 | Bootstrapping | What needs to work first to set up everything else? |
 
-We use **self-contained workspace** relative to a task. Running a prebuilt editor and compiling a console target require different inputs. State what must already be on the host.
+We use **self-contained [workspace](worker.md)** relative to a task. Running a prebuilt editor and compiling a console target require different inputs. State what must already be on the host.
 
 [Package management](../game/package-management.md) · [What vendoring doesn’t cover](../game/offline-builds.md) · [Re-vendoring a tool](../game/tool-releases.md) · [Hermeticity and reproducibility](../concepts/reproducibility.md) · [Toolchain distribution](../game/toolchains.md) · [Epic: Turnkey file sources](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-turnkey-for-your-organization-in-unreal-engine)
 
-**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+**Source trail:** [Lock files and reproducible builds](../sources/dependencies.md)
 
 <!-- AUTHOR NOTES: Test the difference with an unavailable dependency on a historical branch. -->

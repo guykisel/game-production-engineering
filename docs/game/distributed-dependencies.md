@@ -2,12 +2,11 @@
 tags: [Explainer, Systems, Operations]
 ---
 
-# The game runs offline. Does the studio?
+# Network dependencies in game development
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/distributed-dependencies.md)
 
-Can the game start without a connection? Now ask two different questions: can a submission trigger a build, and can QA download it if the identity service is down?
+An offline game can depend on network services during development, testing and distribution.
 
 A level designer submits a change. An hour later, QA is still playing yesterday’s version. The build dashboard shows no failures. In fact, it shows no new build.
 
@@ -27,7 +26,7 @@ Trace the change from the designer’s desk to the test device. At each handoff,
 | The release was published | Can the QA account see it on the right channel? |
 | Installation succeeded | Which version actually launched? |
 
-One missing event can leave the rest of the system idle and apparently healthy. [GitHub’s October 2018 incident report](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/) describes pausing webhook delivery during recovery. A pipeline that relies on those notifications has a dependency outside the build farm.
+One missing event can leave the rest of the system idle and apparently healthy. [GitHub’s October 2018 incident report](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/) describes pausing webhook delivery during recovery. A pipeline that relies on those notifications has a dependency outside the [build farm](build-farms.md).
 
 ## What happens when the dependency comes back?
 
@@ -35,6 +34,6 @@ Suppose ten changes arrived during the interruption. For a preview of the latest
 
 You can have this problem with everyone in the same building, making a single-player game.
 
-[Distributed development](distributed.md) · [Tracing a change](../trace.md) · [Can we ship offline?](offline-builds.md) · [The arrows between the boxes](../arrows.md)
+[Distributed development](distributed.md) · [Tracing a change](../trace.md) · [Network requirements for offline builds and releases](offline-builds.md) · [Handoffs between production systems](../arrows.md)
 
 <!-- AUTHOR NOTES: The level scenario is synthetic. The incident documents notification delivery, not a specific game pipeline. Distinguish event-driven triggering from periodic reconciliation. -->

@@ -2,16 +2,15 @@
 tags: [Worked example, Builds, Content]
 ---
 
-# When is it safe to reuse an artifact?
+# Conditions for artifact reuse
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cache.md)
 
-What could make yesterday’s result wrong today, even if the source file hasn’t changed? Look for a tool upgrade or a different target profile before trusting a key based on source bytes alone.
+An earlier result can be reused when the relevant inputs match and the result comes from a trusted source. A matching source revision alone may omit compiler or environment changes.
 
 Try two edits to a texture build. First change an unrelated sound. Then leave the pixels alone and change the target’s compression settings.
 
-If the sound doesn’t affect the texture, you’d like a cache hit on the first edit. If the new settings change the required output, you need a different result on the second. A cache keyed only on image bytes gets the second case wrong.
+If the sound doesn’t affect the texture, you’d like a [cache hit](terms/clean.md) on the first edit. If the new settings change the required output, you need a different result on the second. A [cache](terms/caches.md) keyed only on image bytes gets the second case wrong.
 
 Compare against a clean conversion. A high hit rate by itself can’t distinguish useful reuse from stale output.
 

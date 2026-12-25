@@ -2,14 +2,13 @@
 tags: [Explainer, Verification, Playtesting]
 ---
 
-# The door opened. For which player?
+# Multiplayer state on the server and clients
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/multiplayer-tests.md)
 
-A player pulls a lever. The server marks a door open. The automated test passes. Another player walks straight into a closed door.
+Server state alone cannot establish what each player sees. A server can record an open door while a second client still displays it as closed.
 
-Did the change reach a client already in the room? Would someone joining later receive the current state if they missed the original event?
+A useful test distinguishes clients already in the room from clients joining after the door opened. The latter may need the current state rather than the original event.
 
 | Test setup | Evidence you can collect |
 | --- | --- |
@@ -27,6 +26,6 @@ Keep the quick server test for the rule. For the late-join bug, join after the d
 
 [Epic’s networking overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) · [Gauntlet session automation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Where the test lives](test-packaging.md) · [Matchmaking](matchmaking.md) · [Network conditions](network-tests.md) · [Client performance](client-performance.md) · [Crossplay](../crossplay.md)
 
-**Source trail:** [What does the test see?](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
+**Source trail:** [Observations available to automated tests](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
 
 <!-- AUTHOR NOTES: The setup enables an observation; the test must actually assert it. Distinguish process roles from physical hosting and from headless rendering. -->

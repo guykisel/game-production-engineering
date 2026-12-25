@@ -4,10 +4,9 @@ tags: [Explainer, Measurement, Builds, Playtesting]
 
 # Measuring the path from main to playtest
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/assessment.md)
 
-A dashboard says “six minutes to playable.” Did the clock start when the change landed or when a worker picked it up? Did it stop at upload or when somebody reached the changed level?
+Measure from a change reaching the main branch to confirmation that the intended version is playable. The fastest observed time describes only one change.
 
 ## What telemetry is available?
 
@@ -15,7 +14,7 @@ Pick one change that made a session and one that missed it. Try to reconstruct b
 
 **Landed on main → requested → queued → started → packaged → installed → reached the intended content.**
 
-- A CI history can give you job and step times. It can’t show a request that never reached CI. Compare it with mainline history.
+- A [CI](../concepts/ci.md) history can give you job and step times. It can’t show a request that never reached CI. Compare it with mainline history.
 - Use revision, attempt, package and content identifiers to [follow the change](../trace.md). Keep waits between jobs. Check that clocks agree before subtracting timestamps from different machines.
 - If you have [OpenTelemetry spans](../concepts/traces.md), check which boundaries the trace crosses. Missing device evidence is still missing if the build has a thousand spans. A facilitator recording the loaded version and time can close that gap.
 
@@ -44,8 +43,8 @@ Suppose ten eligible changes landed last week. By the review cutoff, eight had r
 
 For a lower bound, add up the unavoidable work along the [longest prerequisite chain](../path.md) using defensible minimum durations. Don’t add overlapping stages or assume the fastest stages from incompatible builds can happen together.
 
-Separate warm code edits from full cooks before comparing weeks. To choose what to improve, ask [whether a faster compile would change the outcome](profiling-builds.md).
+Separate warm code edits from full [cooks](content-builds.md) before comparing weeks. To choose what to improve, ask [whether a faster compile would change the outcome](profiling-builds.md).
 
-[Maturity matrix](../maturity.md) · [Evidence and limits](../sources/maturity.md) · [What makes a playtest successful?](../playtest.md)
+[Maturity matrix](../maturity.md) · [Evidence and limits](../sources/maturity.md) · [Playtest build readiness](../playtest.md)
 
 <!-- AUTHOR NOTES: Synthetic cohort, no claim that these timings are benchmarks. -->

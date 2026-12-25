@@ -3,12 +3,11 @@ tags: [Reference, Builds, Workspaces]
 defines: [cache, caches, compiler cache, build cache, dependency cache]
 ---
 
-# Which cache?
+# Types of cache
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/caches.md)
 
-“We cleared the cache” isn’t enough information to reproduce a build problem. What was reused, and which work did that avoid? A proxy hit can save a download without saving a compile. A restored CI archive can contain results for a different target.
+A cache stores results or data for reuse. The type of cache determines what gets reused and what still has to run.
 
 A **cache** can mean the place storing results, the mechanism deciding whether to reuse one, or the copy itself. “The cache is down” might mean the service is unreachable. “The cache is wrong” might mean the lookup chose a perfectly good result for the wrong inputs.
 
@@ -21,7 +20,7 @@ A **cache** can mean the place storing results, the mechanism deciding whether t
 | Derived game data | [Unreal DDC](../game/cache-operations.md) | Regenerating platform-specific data such as a processed texture |
 | CI workspace contents | [GitHub Actions dependency caching](https://docs.github.com/en/actions/concepts/workflows-and-actions/dependency-caching) | Recreating selected directories on a fresh runner |
 
-These overlap. A CI cache might transport a compiler cache. Restoring the archive successfully doesn’t tell you whether the compiler found a single usable result inside.
+These overlap. A [CI](../concepts/ci.md) cache might transport a compiler cache. Restoring the archive successfully doesn’t tell you whether the compiler found a single usable result inside.
 
 [Clean, fresh and cold](clean.md) describe different kinds of starting state.
 
@@ -33,6 +32,6 @@ When someone reports a hit, ask: **Which client asked for what, which layer answ
 
 [Build cache keys](../concepts/cache.md) · [Cache coverage](../cache-coverage.md) · [Cold workers](../elastic.md)
 
-**Source trail:** [Where did the cache hit go?](../sources/cache.md)
+**Source trail:** [Interpreting cache hit rates](../sources/cache.md)
 
 <!-- AUTHOR NOTES: Categories describe what gets reused, not mutually exclusive products. Distinguish restoring a directory from validating its contents. -->

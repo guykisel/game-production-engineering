@@ -5,10 +5,9 @@ defines: [maturity matrix, capability assessment]
 
 # Game production engineering maturity matrix
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/maturity.md)
 
-“We build every commit.” Does that include a level edit that changed no code? Can you tell which of those builds anyone played?
+The matrix describes evidence for a specific capability, such as getting a change onto a console by a deadline. It does not assign a single score to a studio.
 
 “We require approval to deploy.” Does that cover a live configuration change? Could the person changing the release workflow also change who approves it?
 
@@ -75,4 +74,4 @@ Who will check the result, when, and what would change our minds:
 
 A manual check before an occasional playtest may be enough. A live event that can change purchase eligibility deserves a different conversation. Revisit the assessment when the risk, workload or release process changes.
 
-[Where this model comes from and its limits](sources/maturity.md) · [What would another week of engineering buy?](value.md)
+[Where this model comes from and its limits](sources/maturity.md) · [Break-even analysis for engineering time](value.md)

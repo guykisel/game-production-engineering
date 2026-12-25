@@ -4,12 +4,11 @@ tags: [Reference, Measurement]
 
 # Goodhart’s law
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/goodharts-law.md)
 
 A measure that tracks something you care about can become less informative once people start optimizing for the measure itself.
 
-Suppose a team is judged on the fraction of CI jobs that pass. Moving unreliable checks out of the required suite can make that fraction go up. Did anyone fix the checks? Did more defects slip through? The pass rate alone can’t say.
+Suppose a team is judged on the fraction of [CI](ci.md) jobs that pass. Moving unreliable checks out of the required suite can make that fraction go up. Did anyone fix the checks? Did more defects slip through? The pass rate alone can’t say.
 
 Nobody has to act in bad faith. The target changed which jobs made it into the denominator.
 

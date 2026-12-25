@@ -5,12 +5,11 @@ defines: [verification, validation]
 
 # Verification and validation
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/verification.md)
 
 In systems engineering, **verification** asks whether specified requirements were met. **Validation** asks whether the result meets the needs of its intended use.
 
-Imagine a warning must appear two seconds before a bridge collapses. A recording confirms the timing. Players still miss the warning because they’re looking at the bridge, not the corner of the screen.
+For example, a warning must appear two seconds before a bridge collapses. A recording confirms the timing. Players still miss the warning because they’re looking at the bridge, not the corner of the screen.
 
 Both results can be true. The second gives you a reason to reconsider the requirement.
 

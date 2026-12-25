@@ -5,8 +5,7 @@ defines: [team size, headcount, indie, AAA]
 
 # Team size, indie and AAA
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/size.md)
 
 Use an approximate count of **people regularly working on the named project during a stated period**. Include design, art, audio, engineering, QA, production and regular external contributors. Count people once within that project. Say if you only know part of the team.
 
@@ -22,7 +21,7 @@ The bands make estimates easy to compare without pretending we know exact staffi
 
 **Indie** can refer to financing, ownership or creative control. **AAA** often signals budget, publishing arrangements or market expectations. **AA** is a relative middle category. None gives a reliable headcount. Preserve those labels when discussing how people describe a game.
 
-A credits list spans time. Full-time equivalents measure effort. A [studio](studio.md) may have several teams. For a build farm, measure [actual demand](workload.md).
+A credits list spans time. Full-time equivalents measure effort. A [studio](studio.md) may have several teams. For a [build farm](../game/build-farms.md), measure [actual demand](workload.md).
 
 ## Related reading
 

@@ -2,16 +2,15 @@
 tags: [Worked example, Capacity, Measurement]
 ---
 
-# We’re Just Moving the Bottleneck
+# Changes in the limiting stage of a pipeline
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/bottleneck.md)
 
-“Once we fix the cook, we’ll just be waiting for the test devices.”
+Increasing capacity at one stage can raise output until a different stage limits it.
 
 Probably. How many more changes will we have tested by then?
 
-Imagine every candidate needs one cook and one device test. The stages use different machines and can work on different candidates at the same time. There’s plenty of work and no retries.
+For example, every candidate needs one cook and one device test. The stages use different machines and can work on different candidates at the same time. There’s plenty of work and no retries.
 
 ![Before: the cook limits output to four candidates per hour. After: devices limit it to six. Moving a wait alone leaves the limit at four.](figures/bottleneck.svg)
 

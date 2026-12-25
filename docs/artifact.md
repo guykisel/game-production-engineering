@@ -2,12 +2,11 @@
 tags: [Worked example, Builds, Content]
 ---
 
-# What has to happen before a change is playable?
+# From source change to playable build
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/artifact.md)
 
-Are we trying to get *a* playable build, or prove that a particular change made it all the way to a player? Check both ends: did the cook select the right asset, and did the device load the new package?
+A playable build provides evidence about a change only if the installed version contains that change and the session exercises it.
 
 An icon looks right in the editor and wrong on one device. Rebuilding everything might fix it. It might also erase the evidence.
 
@@ -17,7 +16,7 @@ Start at the device and work backwards:
 2. Which variant of the icon was in that package?
 3. Which source image and target settings produced it?
 
-Stop at the first mismatch. If the device loaded the wrong package, another cook of the right image won’t help.
+Stop at the first mismatch. If the device loaded the wrong package, another [cook](game/content-builds.md) of the right image won’t help.
 
 ## Background
 

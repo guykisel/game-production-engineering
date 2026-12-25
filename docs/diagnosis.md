@@ -2,12 +2,11 @@
 tags: [Worked example, Verification, Operations]
 ---
 
-# When does a failure become actionable?
+# Time to diagnose a failure
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/diagnosis.md)
 
-If you sent the same alert five minutes earlier, would the recipient know what to do with it? A log can name the missing file but omit the target that excluded it. It can also suggest restoring a file that was supposed to have a replacement.
+An earlier alert shortens the delay only if it helps someone identify the affected change, reproduce the failure or route it to the right team.
 
 Compare two messages for the same hypothetical failure:
 

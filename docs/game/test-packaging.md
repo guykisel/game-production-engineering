@@ -2,16 +2,13 @@
 tags: [Explainer, Verification, Builds]
 ---
 
-# Do I have to rebuild the game to change the test?
+# Embedded and external game tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/test-packaging.md)
 
-Do you need a corrected test on the next build, or new evidence about the one you already shipped? Check where the assertions live and whether the existing client exposes the state the new assertion needs. Moving the script outside the game only solves the first problem.
+Changing an embedded test may require a new game build. An external test can change independently within the limits of the controls and observations the game exposes.
 
-A late-join test checks the door on the server. It should check the door on the joining client. Can you fix that mistake and rerun the test against **the exact package that failed yesterday**?
-
-It depends on where the test lives.
+A late-join test may check a door on the server instead of the joining client. To test the original package, the corrected check needs access to the client’s state without replacing that package.
 
 | Where the logic lives | What’s convenient | What a change can cost |
 | --- | --- | --- |
@@ -33,6 +30,6 @@ One compromise: keep the observation in the game and the expected result in a se
 
 [Unreal automation test plugins](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) · [Gauntlet](https://dev.epicgames.com/documentation/en-us/unreal-engine/gauntlet-automation-framework-in-unreal-engine) · [Testability](../concepts/testability.md) · [Multiplayer tests](multiplayer-tests.md)
 
-**Source trail:** [What does the test see?](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
+**Source trail:** [Observations available to automated tests](../sources/tests.md) · [Paying for the right kind of test](../sources/multiplayer.md)
 
 <!-- AUTHOR NOTES: These are placement choices, not engine requirements. An editor run, an updated content package and a full game rebuild are distinct costs. No claim that test code belongs in player builds. -->

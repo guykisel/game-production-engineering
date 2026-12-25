@@ -1,7 +1,6 @@
 # A–Z glossary
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/glossary.md)
 
 These are the meanings used in this guide. Follow a term for examples and other uses. To find an idea by the problem it solves, try the [reference catalog](concepts/index.md).
 
@@ -39,6 +38,7 @@ These are the meanings used in this guide. Follow a term for examples and other 
 
 ## I–P
 
+- **[Idempotent](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2).** Repeating the same request has the same intended effect as making it once. Responses and logs can differ. See [retries](role/retries.md).
 - **[Inconclusive run](terms/failure.md).** A run that couldn’t establish whether the candidate passed or failed.
 - **[Incremental build](game/incremental.md).** Reuse earlier work and rebuild what a change affects.
 - **[Job](terms/build.md).** A unit of work assigned to an automation system.

@@ -4,10 +4,9 @@ tags: [Explainer, Delivery, Operations, Supply chain]
 
 # Live deployment access and secrets
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/live-access.md)
 
-“Only release managers can deploy.” Can another team change the event rewards without deploying a client? Can a job publish something other than the candidate the release manager approved?
+The ability to change the live game can extend beyond deployment permissions. Configuration, event rewards and release workflows can affect players independently of a new client build.
 
 [How to verify an urgent request before using privileged access](trusted-requests.md)
 

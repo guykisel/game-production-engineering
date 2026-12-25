@@ -5,8 +5,7 @@ defines: [cook, content build, cooking]
 
 # Game content builds and cooks
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/content-builds.md)
 
 A content build turns authored assets into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
 
@@ -31,8 +30,8 @@ A missing texture and a blurry texture can start with the same source image. For
 
 ## Worked examples
 
-[Can this icon ship on the target?](../rule.md) · [What can we know before the build?](../preflight.md)
+[Platform-specific asset validation](../rule.md) · [Checks before a build](../preflight.md)
 
-**Source trail:** [What has to run again?](../sources/builds.md)
+**Source trail:** [Incremental build decisions and dependencies](../sources/builds.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

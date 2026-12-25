@@ -4,8 +4,7 @@ tags: [Reference, Collaboration, Operations]
 
 # Reading the job behind the title
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/discipline.md)
 
 A job ad tells you what an employer chose to ask for. It can’t tell you what interrupted the person doing the job last Tuesday. Use these examples to ask better questions about [the role](../role/index.md).
 
@@ -15,7 +14,7 @@ A job ad tells you what an employer chose to ask for. It can’t tell you what i
 
 These [Riot Games listings](https://www.riotgames.com/en/work-with-us#search=build) show how one employer divides the work. They aren’t independent evidence of industry practice.
 
-- **Build Platforms:** the [senior](https://www.riotgames.com/en/j/8434994) and [staff](https://www.riotgames.com/en/j/8011859) descriptions both include investigating bottlenecks across developer workflows, multi-month initiatives and a support rotation. Compare independent technical decisions with setting direction for a team.
+- **Build Platforms:** the [senior](https://www.riotgames.com/en/j/8434994) and [staff](https://www.riotgames.com/en/j/8011859) descriptions both include investigating [bottlenecks](../concepts/constraints.md) across developer workflows, multi-month initiatives and a support rotation. Compare independent technical decisions with setting direction for a team.
 - **Automation and Build Systems:** both [senior](https://www.riotgames.com/en/j/8293711) and [staff](https://www.riotgames.com/en/j/7959470) mention distributed automation and troubleshooting live service issues on call. Don’t infer the hours or assume a support rotation elsewhere has identical duties.
 - **[Build Services](https://www.riotgames.com/en/j/8163299):** look for game and art workflows, monitoring, test automation and version management alongside build work.
 - **[Technical Producer, Build & Release](https://www.riotgames.com/en/j/8115072):** prioritization, rollout, handoff and learning from operations appear in a production role. Who does that work on your team?
@@ -32,4 +31,4 @@ Compare [GitLab’s SRE role](https://handbook.gitlab.com/job-description-librar
 
 ## Practitioner reading
 
-[Essays to disagree with](judgment.md) pairs arguments about complexity, reliability and invisible work with decisions a game team could face.
+[Essays on complexity and engineering judgment](judgment.md) pairs arguments about complexity, reliability and invisible work with decisions a game team could face.

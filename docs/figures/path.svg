@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d"><title id="t">Why a shorter compile can leave the finish fixed</title><desc id="d">Prepare for 4 minutes. Compile for 8 and cook for 15 in parallel. Package for 5. Total: 24 minutes.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#4b6171"] { fill: #bdcad9; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [fill="white"] { fill: #142032; }
+}
+</style>
 <rect width="720" height="420" rx="12" fill="#fbfaf6"/><g font-family="Segoe UI, Arial, sans-serif">
 <text x="32" y="40" fill="#08675f" font-size="18" font-weight="700" text-anchor="start">ILLUSTRATION  /  SYNTHETIC</text>
 <text x="32" y="83" fill="#193042" font-size="28" font-weight="700" text-anchor="start">Why a shorter compile can leave the finish fixed</text>

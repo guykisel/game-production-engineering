@@ -2,12 +2,11 @@
 tags: [Explainer, Supply chain, Builds]
 ---
 
-# We vendored it. Who’s managing the package?
+# Package management for vendored dependencies
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/package-management.md)
 
-Does keeping a copy tell you which version actually ships? Check for a local patch under the old version number and a second copy bundled with a plugin.
+Keeping a copy of a dependency in the project leaves the team responsible for version selection, updates and verification.
 
 A library used by an image importer gets a security update. You have a copy in Perforce. Which version? Did someone patch it locally? Which editors, build workers and supported game branches still use it?
 
@@ -15,7 +14,7 @@ Keeping a copy can save every developer a download from an external registry. It
 
 ## Vendoring and package managers can work together
 
-A package manager can help select compatible versions and record indirect dependencies. [Unity’s lock file](https://docs.unity3d.com/6000.0/Documentation/Manual/upm-conflicts-auto.html) records the result of resolving the project’s package graph. Some package managers even do the vendoring: [Cargo’s `vendor` command](https://doc.rust-lang.org/cargo/commands/cargo-vendor.html) gathers dependency sources into a local directory.
+A package manager can help select compatible versions and record indirect dependencies. [Unity’s lock file](https://docs.unity3d.com/6000.0/Documentation/Manual/upm-conflicts-auto.html) records the result of resolving the project’s package graph. Some package managers even do the [vendoring](../terms/toolchains.md): [Cargo’s `vendor` command](https://doc.rust-lang.org/cargo/commands/cargo-vendor.html) gathers dependency sources into a local directory.
 
 You can use a package manager when preparing an update without asking every workstation to resolve dependencies on every build.
 
@@ -30,6 +29,6 @@ A useful test of the process: if a new advisory arrived today, would it reach so
 
 [Vendoring and pinning](../terms/toolchains.md) · [Offline delivery](offline-builds.md) · [Project customizations](../tool-merge.md) · [Provenance](../concepts/provenance.md)
 
-**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+**Source trail:** [Lock files and reproducible builds](../sources/dependencies.md)
 
 <!-- AUTHOR NOTES: Synthetic advisory. A package manager does not guarantee safe inputs, and manual management is possible. Separate artifact identity, review, inventory and rollout. -->

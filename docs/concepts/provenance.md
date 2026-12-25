@@ -4,8 +4,7 @@ tags: [Reference, Supply chain, Content]
 
 # Provenance
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/provenance.md)
 
 **Provenance** describes how something came to exist: its inputs, the activities that produced it and the people or organizations involved. A checksum can help identify a file. It doesn’t explain how the file was made.
 
@@ -15,6 +14,6 @@ Permission to use the recording is a separate question. Link to the relevant agr
 
 [W3C: PROV overview](https://www.w3.org/TR/prov-overview/) · [External dependencies](../game/supply-chain.md) · [Tracing changes](../trace.md)
 
-**Source trail:** [What does a lock file leave out?](../sources/dependencies.md)
+**Source trail:** [Lock files and reproducible builds](../sources/dependencies.md)
 
 <!-- AUTHOR NOTES: Keep attribution, permission and lineage distinct. No claim that provenance records grant rights. -->

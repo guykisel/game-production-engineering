@@ -2,12 +2,11 @@
 tags: [Worked example, Economics]
 ---
 
-# What would make another week of engineering worthwhile?
+# Break-even analysis for engineering time
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/value.md)
 
-How often would the new diagnostic have to help someone to pay for itself? Check how many failures it explains and how many of those would otherwise have needed a person to investigate.
+An improvement pays back its cost in engineering time once the useful work it saves covers implementation and upkeep.
 
 Suppose a better diagnostic costs twelve engineer-hours to build and maintain this quarter. Each time it helps, somebody spends fifteen fewer minutes investigating.
 

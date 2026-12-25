@@ -2,12 +2,11 @@
 tags: [Worked example, Workspaces]
 ---
 
-# When can someone new make their first verified change?
+# Time to the first verified change
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/onboarding.md)
 
-Does “set up” mean the editor opens, or that the new team member can tell whether their work made it into the game? A prebuilt editor can hide a missing SDK. An empty project can open without the content permissions needed to load a real level.
+A working editor is one step in onboarding. A first verified change also tests access, submission, automation and delivery of the result.
 
 Ask someone new to change the color of a sign, build the level and show the change in a running copy. Give them a safe place to do it.
 

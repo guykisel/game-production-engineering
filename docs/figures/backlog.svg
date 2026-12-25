@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" role="img" aria-labelledby="t d">
   <title id="t">The Mac pool catches up only below capacity</title>
   <desc id="d">Four jobs arrive per turn for an hour, then two per turn for an hour, then one per turn for two hours. The queue peaks at twelve and clears at five.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#e5eeeb"] { fill: #374252; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [stroke="#08675f"] { stroke: #80ded0; }
+  [stroke="#193042"] { stroke: #edf2fa; }
+  [stroke="#596e79"] { stroke: #bdcad9; }
+  [stroke="#abb8b6"] { stroke: #697789; }
+  [stroke="#ad4822"] { stroke: #ffaf83; }
+}
+</style>
   <rect width="760" height="460" rx="12" fill="#fbfaf6"/>
   <g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="18">
     <text x="28" y="36" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / TWO MACS · 2 STARTS EVERY 10 MINUTES</text>

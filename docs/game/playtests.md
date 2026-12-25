@@ -4,8 +4,7 @@ tags: [Explainer, Playtesting]
 
 # Playtest builds
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/playtests.md)
 
 A playtest build is a particular version of the game prepared for a session. Its usefulness depends on what the group came to try.
 
@@ -36,6 +35,6 @@ For a networked session, record the [connectivity requirements](../terms/connect
 
 ## Worked examples
 
-[What counts as a successful playtest build?](../playtest.md) · [How do you follow a change across tools?](../trace.md) · [Where does the feedback loop actually end?](../loop.md)
+[Playtest build readiness](../playtest.md) · [Tracing a change across production tools](../trace.md) · [Time to useful feedback](../loop.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

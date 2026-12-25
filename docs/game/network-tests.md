@@ -5,10 +5,9 @@ defines: [latency, jitter, packet loss]
 
 # Testing latency, jitter and packet loss
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/network-tests.md)
 
-A server sends four movement updates, one every 50 milliseconds. On both connections the average one-way delay is 40 ms. Will the clients receive a steady stream of updates?
+Equal average network delays can produce different arrival patterns. In this example a server sends four updates at 50 ms intervals. Each connection has an average one-way delay of 40 ms.
 
 ![With constant delay, updates arrive at 40, 90, 140 and 190 ms. With alternating 20 and 60 ms delays they arrive at 20, 110, 120 and 210 ms.](../figures/jitter.svg)
 

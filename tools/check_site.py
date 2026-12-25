@@ -33,7 +33,8 @@ def check_worksheet(site):
 def check(root):
     docs = root / 'docs'
     site = root / 'site'
-    expected = {route(p.relative_to(docs)) for p in docs.rglob('*.md')}
+    sources = {route(p.relative_to(docs)): p for p in docs.rglob('*.md')}
+    expected = set(sources)
     index = json.loads((site / 'search.json').read_text(encoding='utf-8'))
     actual = {item['location'].split('#')[0] for item in index['items']}
     if '' not in expected or expected != actual:
@@ -44,6 +45,18 @@ def check(root):
         if not page.is_file() or not page.stat().st_size:
             raise ValueError(f'Missing or empty: {page}')
         html = page.read_bytes()
+        source = sources[slug]
+        raw = source.read_text(encoding='utf-8')
+        if '> **AI-generated draft**' in raw:
+            edit = ('https://github.com/guykisel/game-production-engineering/edit/main/'
+                    + source.relative_to(root).as_posix())
+            notice = ('> **AI-generated draft** · Human edits and rewrites welcome. '
+                      f'[Edit this page on GitHub]({edit})')
+            if (not re.search(r'^# [^\n]+\n\n' + re.escape(notice) + r'$', raw, re.M)
+                    or raw.count(notice) != 1
+                    or b'<strong>AI-generated draft</strong>' not in html
+                    or f'href="{edit}">Edit this page on GitHub</a>'.encode() not in html):
+                raise ValueError(f'Check draft notice and edit destination: {source}')
         if (b'href="https://creativecommons.org/licenses/by/4.0/"' not in html
                 or b'/blob/main/LICENSE.md"' not in html):
             raise ValueError(f'Missing guide license or scope link: {page}')

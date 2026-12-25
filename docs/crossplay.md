@@ -2,12 +2,11 @@
 tags: [Worked example, Delivery, Verification]
 ---
 
-# Can friends still play together on patch day?
+# Multiplayer compatibility during updates
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/crossplay.md)
 
-Is it enough for the party to connect, or do all the clients need to agree on what just happened? Check both the invitation and the first action that only the newer client understands.
+A successful connection does not establish that players on different versions can complete the same activity together.
 
 Suppose PC players can install B today. Another platform still offers only A. Both clients can join the same server, but B adds a new action that A can’t represent.
 

@@ -2,14 +2,13 @@
 tags: [Explainer, Workspaces, Delivery, Operations]
 ---
 
-# We released the tool. Who has it?
+# Tool releases and installed versions
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/tool-releases.md)
 
-Do you want to know who received the files or which version ran when the artist clicked Export? One team may not have synced the update. Another may have both versions installed and a shortcut pointing at the old one.
+Publishing an update, distributing it and confirming which version ran are separate events.
 
-Imagine a tools team fixes a crash in an animation exporter. Version 2.4 passes its tests. To release it, someone copies the new files into each game team’s Perforce depot and submits a changelist. That’s **re-vendoring** the tool.
+For example, a tools team fixes a crash in an animation exporter. Version 2.4 passes its tests. To release it, someone copies the new files into each game team’s Perforce depot and submits a changelist. That’s **re-[vendoring](../terms/toolchains.md)** the tool.
 
 On Friday, someone reports the same crash. Did the fix work?
 
@@ -39,6 +38,6 @@ A versioned copy alongside a game can be exactly what a release branch needs. If
 
 [Vendoring and pinning](../terms/toolchains.md) · [Toolchain distribution](toolchains.md) · [The build system’s lifecycle](build-system-sdlc.md) · [Rollback](../rollback.md)
 
-**Source trail:** [Who tests the tools, and who uses them?](../sources/tools.md)
+**Source trail:** [Testing and adoption of development tools](../sources/tools.md)
 
 <!-- AUTHOR NOTES: Fictional projects. Distinguish publication, project adoption, workspace update and actual invocation. A configuration diagnostic should identify sources without disclosing secrets. -->

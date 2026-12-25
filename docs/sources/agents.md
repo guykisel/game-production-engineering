@@ -2,12 +2,11 @@
 tags: [Reference, AI, Verification, Measurement]
 ---
 
-# Did the agent solve the task, or pass the test?
+# Evidence for AI-assisted software development
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/agents.md)
 
-A passing patch, a developer finishing earlier and a playable change reaching QA are three different outcomes. Which one did the study measure? Look for time spent reviewing the patch and checks the benchmark never runs.
+A passing patch, an earlier finish for a developer and a playable change reaching QA are different study outcomes.
 
 ## Follow a score back to its tests
 
@@ -23,10 +22,10 @@ A passing patch, a developer finishing earlier and a playable change reaching QA
 
 ## In the guide
 
-- [Did faster coding agents get the game in front of players sooner?](../agent-impact.md)
-- [AI wrote the fix. How does it know it worked?](../agent-feedback.md)
-- [Do more edits turn into more playable changes?](../delivery.md)
-- [Who checks the validator?](../validation.md)
+- [Coding time and time to playtest](../agent-impact.md)
+- [Verification of agent-generated changes](../agent-feedback.md)
+- [Change volume and verification capacity](../delivery.md)
+- [Validation of automated checks](../validation.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep the evidence tied to the named population and product. -->

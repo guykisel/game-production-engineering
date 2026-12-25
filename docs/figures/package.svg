@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" role="img" aria-labelledby="title desc">
   <title id="title">From source to a running game</title>
   <desc id="desc">Code and content are built separately. The package combines both. Installing it and launching it are separate steps.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#4b6171"] { fill: #bdcad9; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [fill="white"] { fill: #142032; }
+  [stroke="#4b6171"] { stroke: #bdcad9; }
+  [stroke="#ad4822"] { stroke: #ffaf83; }
+}
+</style>
   <rect width="720" height="262" rx="12" fill="#fbfaf6"/>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="19" text-anchor="middle">
     <g fill="#193042" font-weight="600">

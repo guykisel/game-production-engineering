@@ -2,12 +2,11 @@
 tags: [Worked example, Economics]
 ---
 
-# When should we stop optimizing?
+# Marginal returns on optimization
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/margin.md)
 
-Would you spend the next week on the same problem if you hadn’t already spent a week on it? Check what now finishes last and whether freeing a worker earlier would shorten anyone else’s queue.
+The value of the next improvement depends on the delay or resource constraint that remains after earlier changes.
 
 The first week of optimization removed a redundant cook. The next proposal saves a few seconds on a compile that already finishes before the cook. The first week’s payoff tells you very little about the second.
 

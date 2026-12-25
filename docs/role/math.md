@@ -2,16 +2,15 @@
 tags: [Worked example, Measurement, Builds]
 ---
 
-# What math helps a build engineer?
+# Statistics and mathematics for build engineers
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/math.md)
 
-**Start with statistics.** Before trusting a build report, check which jobs went into it, which are missing and how much they vary.
+Statistics help build engineers interpret reports. A comparison depends on which jobs ran, which results are missing and how the workload changed.
 
-“The median build went from three minutes to seventeen.” Did a step get slower? Did more people start running the long build? Or did some short jobs disappear from the report?
+The **median** is the middle value in sorted data. For an even number of durations, the example uses the mean of the two middle values.
 
-## A fourteen-minute regression with no slower builds
+## Effect of workload mix on the median
 
 Suppose each day has 100 builds. Every quick build takes three minutes and every full build takes seventeen.
 
@@ -33,7 +32,7 @@ Separate it when estimating routine duration. Keep it when investigating lost ca
 
 - **Graph theory.** Compilation takes 12 minutes and a cook takes 18, running independently in parallel. Packaging waits for both. Cutting compilation to six saves work but doesn’t start packaging earlier. Trace the [dependency graph](../concepts/build-graph.md) and the [critical path](../concepts/critical-path.md).
 - **Probability.** How can individually reliable tests produce an unreliable [suite](../suite.md)? Which failures share a cause?
-- **Queueing.** Why does a worker pool that handles the daily volume [fall behind after lunch](../capacity-ceiling.md)?
+- **[Queueing](../concepts/queueing.md).** Why does a worker pool that handles the daily volume [fall behind after lunch](../capacity-ceiling.md)?
 - **Economics.** How often must an improvement help to [pay back its cost](../value.md)?
 
 [Check the data](../practice/evidence.md) · [Rank retry costs](retries.md) · [The discipline](index.md)

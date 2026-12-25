@@ -4,8 +4,7 @@ tags: [Explainer, Content, Workspaces]
 
 # Game version control
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/version-control.md)
 
 A game change can span scripts, a scene, imported art and settings that tell the engine how those files fit together. The version you want to recover is the *relationship* between those files.
 
@@ -13,7 +12,7 @@ For example, Unity stores an asset’s identifier in its `.meta` file. Move an i
 
 Locking solves a different problem. If two edits to a scene can’t be merged, exclusive checkout can prevent a collision. It won’t tell you whether somebody forgot a file.
 
-A useful test for a submission: can a second workspace open the changed scene from the submitted revision alone, with the documented tools installed?
+A useful test for a submission: can a second [workspace](../terms/worker.md) open the changed scene from the submitted revision alone, with the documented tools installed?
 
 [Reviewing tests stored in Blueprints](test-packaging.md)
 
@@ -32,6 +31,6 @@ A useful test for a submission: can a second workspace open the changed scene fr
 
 ## Worked examples
 
-[When can someone new make their first verified change?](../onboarding.md) · [When does batching make failures harder to own?](../batch.md)
+[Time to the first verified change](../onboarding.md) · [Batch size and failure diagnosis](../batch.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

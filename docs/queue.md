@@ -2,14 +2,13 @@
 tags: [Worked example, Capacity]
 ---
 
-# Why can a build queue grow before the farm is full?
+# Queue delays below full utilization
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/queue.md)
 
-Was the farm full *when the job arrived*, or are you looking at a daily average? Could the idle workers even run this target?
+A job waits if all eligible workers are busy when it arrives. Average utilization over a day can hide these intervals.
 
-Imagine a single cook worker. Jobs take 30 minutes on average. Under the single-server model below, increasing utilization from 75% to 90% raises mean time from submission to completion from **two hours to five**. The worker hasn’t slowed down.
+On a single cook worker, jobs take 30 minutes on average. Under the single-server model below, increasing utilization from 75% to 90% raises mean time from submission to completion from **two hours to five**. The worker hasn’t slowed down.
 
 Jobs sometimes arrive together. Idle time yesterday can’t help with a burst today. As spare capacity shrinks, the worker takes longer to catch up.
 

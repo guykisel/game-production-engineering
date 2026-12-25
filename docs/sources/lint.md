@@ -2,12 +2,11 @@
 tags: [Reference, Verification, Content]
 ---
 
-# From a CI job to a missing game asset
+# Static checks for game assets
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/lint.md)
 
-What does a game linter check if it never looks at indentation? Follow one open-source project from the pipeline down to the diagnostic.
+A source check can find some missing asset references before the packaging stage. Other failures require inspection of the built game.
 
 ## Read OpenRA in this order
 
@@ -18,7 +17,7 @@ What does a game linter check if it never looks at indentation? Follow one open-
 
 ## Would you block the build?
 
-[Software Engineering at Google, chapter 20](https://abseil.io/resources/swe-book/html/ch20.html) discusses effective false positives: a technically valid warning can still be one the recipient won’t act on. For a new game rule, collect a convincing bad edit and a legitimate exception before choosing the severity.
+[Software Engineering at Google, chapter 20](https://abseil.io/resources/swe-book/html/ch20.html) discusses effective [false positives](../terms/failure.md): a technically valid warning can still be one the recipient won’t act on. For a new game rule, collect a convincing bad edit and a legitimate exception before choosing the severity.
 
 **Open question:** Which of those checks could use the editor’s existing state on save? Reading CI code doesn’t tell us how quickly artists actually get feedback.
 
@@ -26,8 +25,8 @@ What does a game linter check if it never looks at indentation? Follow one open-
 
 - [Static analysis](../concepts/static.md)
 - [Linter, formatter, autofix and gate](../terms/lint.md)
-- [But the build will catch that](../build-will-catch-it.md)
-- [Can this icon ship on the target?](../rule.md)
+- [Early detection of packaging errors](../build-will-catch-it.md)
+- [Platform-specific asset validation](../rule.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

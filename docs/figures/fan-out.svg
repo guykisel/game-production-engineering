@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img" aria-labelledby="t d">
 <title id="t">A single CI job can keep a hundred cores busy</title><desc id="d">The target branches into independent compile actions. Up to a hundred run simultaneously, with twelve waves in the example. The linker waits for all required outputs.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#e5eeeb"] { fill: #374252; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [fill="white"] { fill: #142032; }
+  [stroke="#526c78"] { stroke: #bdcad9; }
+}
+</style>
 <rect width="720" height="366" rx="12" fill="#fbfaf6"/>
 <g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="19">
 <text x="28" y="36" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / INSIDE ONE CI JOB</text>

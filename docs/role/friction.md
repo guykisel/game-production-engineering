@@ -2,20 +2,17 @@
 tags: [Worked example, Collaboration, Operations]
 ---
 
-# Why look for problems nobody has reported?
+# Unreported workflow problems
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/friction.md)
 
-**Ask what people do to keep the work moving.** A quiet support queue can mean the tool works well, people gave up on it or someone quietly fixes it every morning.
+A quiet support queue can mean a tool works well, people stopped using it or someone fixes it manually each morning.
 
-Ask the people preparing a playtest: **“What do you do before everyone else gets here?”**
-
-![Help me help you. An artist says the preview works fine. Asked to show how, they start by copying six files by hand every time.](../figures/help.svg)
+Preparation work can reveal problems that never reach a ticket queue. For example, an artist may copy six files by hand before each preview.
 
 ## The playtest still starts on time
 
-Suppose a team records whether its Friday playtest starts at ten. Here’s what a month of successful sessions might look like.
+In this example, the only recorded measure is whether the Friday playtest starts at ten.
 
 | Week | What the team did to start at ten |
 | --- | --- |
@@ -24,7 +21,7 @@ Suppose a team records whether its Friday playtest starts at ten. Here’s what 
 | 3 | Two people came in early to install the build on five devices. |
 | 4 | They prepared all eight by hand and dropped the usual check of the previous version’s saves. |
 
-Four sessions, four on-time starts. Which week would you have wanted to hear about first?
+The on-time rate is 4/4. It omits the manual installs and the missed save check.
 
 The first missed session might come when one of those people takes a day off. Blaming the absence would miss the previous three weeks. You can learn this without waiting for a missed session or asking someone to stop helping.
 

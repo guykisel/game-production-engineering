@@ -2,12 +2,11 @@
 tags: [Worked example, Workspaces, Capacity]
 ---
 
-# When is a worker actually ready?
+# Worker readiness and setup time
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/workspace.md)
 
-Which worker would finish first: the one that can start now or the one that already has the files? Count the sync time on the empty worker and check whether a toolchain change invalidated the files on the other one.
+A worker that starts later can finish earlier if it already has the required files and tools.
 
 A [fresh worker](terms/clean.md) can take a job immediately. It needs 16 minutes to prepare the workspace and 12 to run the job. A compatible worker with the inputs already present will be free in six minutes.
 

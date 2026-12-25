@@ -5,8 +5,7 @@ defines: [studio, studios, publisher, project team, co-development]
 
 # Studios, partners and portfolios
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/studio.md)
 
 A **studio** is the development organization under discussion. Name the boundary: one site, a distributed studio or a group of studios. A **project team** can span several studios. A **publisher** may fund, market or distribute the game, and might also develop it.
 
@@ -17,7 +16,7 @@ Describe a studio along separate dimensions:
 - **Portfolio:** count titles in development, in active operation and in maintenance separately. A single-title studio can still have several release teams.
 - **Shared services:** identify which teams share tools, workers or operational support. Common ownership doesn’t guarantee shared infrastructure.
 
-Imagine a 400-person studio operating two live services and prototyping a third game. A packaging change might benefit both services while costing the prototype team a migration it doesn’t need. That distinction matters more than the company’s size when [choosing what to share](../sharing.md).
+For example, a 400-person studio operates two live services and is prototyping a third game. A packaging change might benefit both services while costing the prototype team a migration it doesn’t need. That distinction matters more than the company’s size when [choosing what to share](../sharing.md).
 
 ## Related reading
 

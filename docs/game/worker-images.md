@@ -3,14 +3,13 @@ tags: [Explainer, Builds, Capacity, Operations]
 defines: [worker image, worker images]
 ---
 
-# What does it take to update a build worker?
+# Updating a build worker image
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/worker-images.md)
 
-Is the goal to have a new compiler installed, or to get a working game build out of the new image? Check the host OS requirement and try compiling a shader. A version check can pass even when a required component is missing.
+A successful image build confirms that the image was created. A representative job on a fresh worker tests whether the toolchain works for the project.
 
-“Install the new compiler” sounds like a change to one program. What if the new compiler won’t run on the operating system in your worker image?
+A compiler version check can pass even when the image lacks a component needed to compile a shader. A new compiler may also require a different host operating system.
 
 Take a historical example from [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements). Xcode 16.3 supported macOS Sequoia 15.2. Xcode 16.4 required at least 15.3. Even that small change in the tool version could put a working machine outside the supported range.
 
@@ -37,6 +36,6 @@ Keep the previous image identifiable and check that it can still launch. An old 
 
 [The build system’s own lifecycle](build-system-sdlc.md) · [The queue after lunch](../capacity-ceiling.md) · [Rollback](../rollback.md) · [Cache coverage](../cache-coverage.md)
 
-**Source trail:** [How do you test the machines that run the tests?](../sources/workers.md)
+**Source trail:** [Validation of build worker images](../sources/workers.md)
 
 <!-- AUTHOR NOTES: Historical compatibility example, not current release guidance. The missing runtime and capacity calculation are separate synthetic scenarios. No claim about any particular image vendor or OS removing a dependency. -->

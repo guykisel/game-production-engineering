@@ -1,9 +1,8 @@
-# Worked examples
+# Troubleshooting and worked examples
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cases.md)
 
-These are hypothetical cases. The numbers illustrate a mechanism or a decision, not benchmarks for a studio.
+The questions below link to individual examples and diagnostic procedures. These are hypothetical cases. The numbers illustrate a mechanism or a decision, not benchmarks for a studio.
 
 ## What can I check first?
 
@@ -77,7 +76,7 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 
 ## Measuring failures
 
-- [How to eliminate build failures](shutdown.md)
+- [Failure rates when no builds run](shutdown.md)
 - [Did the build get worse when failures went up?](failure-rate.md)
 - [Why did the suite get flakier if no test changed?](suite.md)
 - [Can the dashboard improve while the work gets worse?](metrics-test.md)
@@ -94,10 +93,10 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 - [Is a staged rollout an A/B test?](rollout.md)
 - [How big is a one-megabyte change?](patch-size.md)
 
-## Viewpoints
+## Production systems and responsibilities
 
-- [The Game Studio as a Factory](factory.md)
-- [The Arrows Between the Boxes](arrows.md)
-- [The Live Service Behind Your Live Service Game](service-behind.md)
+- [The game studio as a factory](factory.md)
+- [Handoffs between production systems](arrows.md)
+- [The development pipeline as an internal service](service-behind.md)
 
 <!-- AUTHOR NOTES: Optional paths for readers who already know the underlying systems. -->

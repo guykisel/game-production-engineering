@@ -1,9 +1,8 @@
-# What’s happening on your team?
+# Frequently asked questions
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/start.md)
 
-You don’t need to know whether you have a build problem, a scheduling problem or a communication problem to start here.
+These links group common questions by the work involved. The [glossary](glossary.md) lists terms alphabetically.
 
 ## People are waiting
 

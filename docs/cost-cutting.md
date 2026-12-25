@@ -2,12 +2,11 @@
 tags: [Worked example, Economics, Capacity]
 ---
 
-# What’s the return on cutting the build farm budget?
+# Build farm savings and developer time
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-cutting.md)
 
-The cloud bill drops by $200,000 a year. How much extra friction would offset that saving? Did the work disappear, move to developers’ machines or turn into more time waiting for a shared worker?
+A smaller infrastructure bill can come with longer waits. The example below compares an annual saving of $200,000 with the value of lost working time.
 
 Suppose the cut really avoids $200,000 after commitments and replacement costs. Assume 500 affected people, 220 working days each and an illustrative value of $100 per hour of productive work displaced.
 
@@ -21,6 +20,6 @@ Compare the invoice, blocked decisions and extra interventions before and after.
 
 [Unit costs](concepts/unit-cost.md) · [Time and attention](attention.md) · [The cost that moved](cost-transfer.md) · [FinOps principles](https://www.finops.org/framework/principles/)
 
-**Source trail:** [What would change the investment decision?](sources/measurement.md)
+**Source trail:** [Evidence for engineering investments](sources/measurement.md)
 
 <!-- AUTHOR NOTES: Check 200000 × 3600 ÷ (500 × 220 × 100). Keep marginal productive capacity distinct from payroll and avoid double-counting missed deadlines. -->

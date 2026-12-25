@@ -2,12 +2,11 @@
 tags: [Reference, Supply chain, Builds]
 ---
 
-# What does a lock file leave out?
+# Lock files and reproducible builds
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/dependencies.md)
 
-Are you trying to reproduce the list of libraries or the entire build? Check the tool that resolves the packages and the generator that runs before compilation. Neither has to appear in the game’s link inputs.
+A locked dependency list does not by itself fix the tools, environment or steps needed to reproduce a build.
 
 ## Separate the host from the target
 
@@ -27,8 +26,8 @@ Are you trying to reproduce the list of libraries or the entire build? Check the
 
 ## In the guide
 
-- [We vendored it. Who’s managing the package?](../game/package-management.md)
-- [We vendored everything. Can we ship without internet access?](../game/offline-builds.md)
+- [Package management for vendored dependencies](../game/package-management.md)
+- [Network requirements for offline builds and releases](../game/offline-builds.md)
 - [Provenance](../concepts/provenance.md)
 - [Vendoring, pinning and provisioning](../terms/toolchains.md)
 - [All source trails](index.md)

@@ -2,12 +2,11 @@
 tags: [Reference, Collaboration, Operations, Systems]
 ---
 
-# Who tests the tools, and who uses them?
+# Testing and adoption of development tools
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/tools.md)
 
-When someone asks for a faster tool, is the expensive part the computation, the number of handoffs or getting a change into the tool itself? Follow one edit from the tool that produced it to the person who can try it.
+A tool can run faster without reducing the time a person spends on the task. Adoption and workflow timing provide different evidence.
 
 ## Start with the user
 
@@ -27,10 +26,10 @@ Six years later, [Activision’s MergeBot deck](https://gdcvault.com/play/103477
 
 ## In the guide
 
-- [We released the tool. Who has it?](../game/tool-releases.md)
-- [Who builds the build system?](../game/build-system-sdlc.md)
-- [The tool merged cleanly. Why is the animation a hundred times too small?](../tool-merge.md)
-- [The Arrows Between the Boxes](../arrows.md)
+- [Tool releases and installed versions](../game/tool-releases.md)
+- [Development and testing of the build system](../game/build-system-sdlc.md)
+- [Scale errors after an exporter update](../tool-merge.md)
+- [Handoffs between production systems](../arrows.md)
 - [All source trails](index.md)
 
 <!-- AUTHOR NOTES: Keep observations separate from the questions they suggest. Update source locators when changing editions. -->

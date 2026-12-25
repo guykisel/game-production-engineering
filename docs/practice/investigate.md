@@ -2,12 +2,11 @@
 tags: [Explainer, Measurement, Collaboration]
 ---
 
-# Something feels wrong. Where do I look?
+# Investigating slow workflows
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/investigate.md)
 
-“The tools seem slower lately.” Did a step start taking longer, or did someone start having to do it ten times a day? A third possibility: the step takes just as long, but it used to run while people were doing something else.
+Compare a slow attempt with an ordinary one. Record how long each step takes, how often it runs and whether it blocks other work.
 
 Ask someone to show you the last change that felt slow. With their agreement, watch from the moment they decide to try it until they can judge the result. One useful question is **“What do you usually do while that’s happening?”**
 

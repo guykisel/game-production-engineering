@@ -4,8 +4,7 @@ tags: [Explainer, Operations]
 
 # Operating a game pipeline
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/operations.md)
 
 A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A [release](../terms/release.md) team may need to reproduce an older build.
 
@@ -32,6 +31,6 @@ See also: [operating the game itself](../terms/operations.md) and [describing th
 
 ## Worked examples
 
-[What keeps a working pipeline working?](../service.md) · [When is an internal failure an incident?](../incidents.md) · [Why does recovery keep displacing prevention?](../toil.md)
+[Maintenance of production pipelines](../service.md) · [Incident response for internal services](../incidents.md) · [Recurring recovery work and prevention](../toil.md)
 
 <!-- AUTHOR NOTES: Check the engine-specific claims against the linked manuals. Keep the example hypothetical and the general definition separate from engine terminology. -->

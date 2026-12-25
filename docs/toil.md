@@ -2,12 +2,11 @@
 tags: [Worked example, Operations, Economics]
 ---
 
-# Why does recovery keep displacing prevention?
+# Recurring recovery work and prevention
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/toil.md)
 
-Would you rather reduce the minutes spent recovering or the number of times someone has to drop everything? Count interruptions as well as minutes, then check how often the same failure sent someone back to the queue.
+Repeated recovery costs time and interrupts other work. Both the number of interruptions and their duration matter.
 
 Ten manual recoveries at six minutes each take the same hour as three at twenty minutes each. The first pattern interrupts someone seven more times.
 

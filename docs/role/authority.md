@@ -3,12 +3,11 @@ tags: [Explainer, Operations, Collaboration, Supply chain]
 defines: [break glass, emergency access]
 ---
 
-# When should I use the authority I’ve been trusted with?
+# Decision authority and emergency access
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/role/authority.md)
 
-**Raise a risk as soon as you can describe it. Check who can authorize action and what happens if you wait.** A request for advice can sound like a request to make a decision or carry one out.
+Reporting a risk does not require authority to resolve it. The response depends on the agreed decision rights and the cost of waiting.
 
 ## Speak up before you have a complete diagnosis
 

@@ -2,12 +2,11 @@
 tags: [Explainer, Measurement, Operations]
 ---
 
-# Measuring a build farm
+# Build farm measurements
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/indicators.md)
 
-Start with a decision. For preflight, it might be “Can I submit this change before the playtest cutoff?” A correct rejection can be as useful as a pass.
+A [preflight](../preflight.md) check provides useful feedback when it returns a trustworthy result in time to act. A correct rejection can be as useful as a pass.
 
 For a hypothetical **ten-minute feedback objective**, count eligible requests where the user asked for a check, before the scheduler accepts them. Group retries under the original request. Keep the clock running across retries.
 
@@ -24,6 +23,6 @@ Choose a target by comparing the consequences of late or wrong answers with the 
 
 [Measuring commit to playtest](assessment.md) · [Failure terminology](../terms/failure.md) · [Goal–Question–Metric](../concepts/measurement.md) · [Turn off the farm](../shutdown.md) · [Testing a KPI](../metrics-test.md) · [Missing cache clients](../cache-coverage.md)
 
-**Source trail:** [What would change the investment decision?](../sources/measurement.md)
+**Source trail:** [Evidence for engineering investments](../sources/measurement.md)
 
 <!-- AUTHOR NOTES: Hypothetical service target. Count demand independently, retain unknowns, and distinguish a delayed verdict from an incorrect one. -->

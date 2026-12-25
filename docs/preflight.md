@@ -2,22 +2,21 @@
 tags: [Worked example, Content, Verification]
 ---
 
-# What can we know before the build?
+# Checks before a build
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/preflight.md)
 
-Would a failed cook tell us anything we couldn’t learn from the project files? An exclusion rule may already prove an asset is absent. A later generation step or a platform-specific replacement could make that absence harmless.
+A **preflight check** that runs before a build can identify problems visible in source files. It cannot confirm the contents of a package that has not been produced.
 
-A menu requires an icon. A target rule excludes its folder. Can you reject the change before starting a cook?
-
-Only if you can also rule out a valid replacement. A checker that sees both the effective rules and the complete set of substitutions might be able to do that. A checker that only sees a file path can’t.
+For example, a menu requires an icon in a folder excluded from one target. Rejecting the change before a [cook](game/content-builds.md) requires evidence that the target has no valid replacement. A checker that only sees a file path lacks that evidence.
 
 Keep **known conflict**, **no conflict found** and **missing evidence** distinct. The last result can route the change to a stronger check without asking an artist to fix something that might be valid.
 
 ## Background
 
 [Game content builds and cooks](game/content-builds.md) · [Integrating game changes](game/integration.md) · [Static analysis](concepts/static.md)
+
+[Preflight checks and deployment metrics](sources/measurement.md)
 
 ## Related questions
 

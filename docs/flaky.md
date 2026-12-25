@@ -2,14 +2,13 @@
 tags: [Worked example, Verification, Operations]
 ---
 
-# What did the green retry prove?
+# Interpreting a passing retry
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flaky.md)
 
-Did the game recover, or did the retry remove the conditions that exposed the bug? Check whether the retry ran alone and whether it inherited a save from the first attempt.
+A passing retry establishes the result of the second attempt. Test order and saved state may differ from the first attempt.
 
-Imagine a mission test that leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
+For example, a mission test leaves a checkpoint behind. A second test expects a fresh player. Rerun the second test alone on a clean worker and the evidence disappears.
 
 Keep the first failure. Try both orders on fresh fixtures, then repeat with shared state. If only one ordering fails, you have a more specific lead than “flaky.”
 

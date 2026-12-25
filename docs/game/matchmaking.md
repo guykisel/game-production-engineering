@@ -2,12 +2,11 @@
 tags: [Explainer, Verification, Playtesting]
 ---
 
-# Can we get these two clients into the same match?
+# Matchmaking and session placement tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/matchmaking.md)
 
-Do we want to know whether the matchmaker would pair these players, or what happens once they’re together? Forcing a session can bypass both the skill rule and the search for a server with room.
+A test that puts two clients in the same session can verify connectivity without testing whether the matchmaker would select those players.
 
 ## Should these players match?
 

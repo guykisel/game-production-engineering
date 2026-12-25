@@ -2,12 +2,11 @@
 tags: [Worked example, Verification]
 ---
 
-# Who checks the validator?
+# Validation of automated checks
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/validation.md)
 
-Would you let the validator block a submission just because it catches nearly every defect? How often does the defect occur, and how many clean changes would the rule stop?
+Before a check blocks submissions, measure which defects it detects and which valid changes it rejects.
 
 Try a new validator without blocking anyone. Suppose you check 1,000 changes and later establish that ten contain the defect. The validator caught nine of those and flagged ten clean changes.
 

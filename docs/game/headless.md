@@ -2,12 +2,11 @@
 tags: [Explainer, Verification, Capacity]
 ---
 
-# What can we test without a GPU?
+# Testing without a display or GPU
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/headless.md)
 
-Are we checking that the game asked for a prompt, or that the player could see it? The wrong input binding can produce the wrong text. A layout problem can hide the right text. Those failures need different observations.
+A test can check a game event without checking its appearance on screen. A headless process may still render frames.
 
 Suppose the build worker has no GPU available to the job. The tutorial says “Press E” and the test reports that the prompt was displayed. What did it actually observe?
 
@@ -24,6 +23,6 @@ A worker with rendering disabled can still test progression, save/load and netwo
 
 [New Player Experience](new-player.md) · [Multiplayer tests](multiplayer-tests.md) · [Client performance](client-performance.md) · [Console labs](console-lab.md) · [Worker eligibility](build-farms.md)
 
-**Source trail:** [What does the test see?](../sources/tests.md) · [What makes two frames different enough to investigate?](../sources/visual.md)
+**Source trail:** [Observations available to automated tests](../sources/tests.md) · [Visual differences between frames](../sources/visual.md)
 
 <!-- AUTHOR NOTES: Check runtime capabilities and actual assertions. Do not infer hardware from a job label or assume all engines interpret headless the same way. -->

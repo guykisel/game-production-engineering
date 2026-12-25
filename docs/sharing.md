@@ -2,14 +2,13 @@
 tags: [Worked example, Economics]
 ---
 
-# When should teams share the machinery?
+# Shared and project-specific production tools
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sharing.md)
 
-Do the teams need to agree on what a valid package contains, or do they also need to run the same tool? Check which rules differ by title and whether one team would have to wait for another team’s release to change them.
+Teams can share implementation and maintenance costs without sharing every rule, configuration or release decision.
 
-Imagine each team in a [multi-title studio](terms/studio.md) needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
+For example, each team in a [multi-title studio](terms/studio.md) needs a small tool to verify package contents. Separate versions cost two days per team. A shared one costs five days for the first team and half a day for each additional team.
 
 | Teams | Separate tools | Shared tool |
 | --- | ---: | ---: |

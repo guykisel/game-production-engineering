@@ -2,12 +2,11 @@
 tags: [Worked example, Playtesting, Measurement]
 ---
 
-# How do you follow a change across tools?
+# Tracing a change across production tools
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/trace.md)
 
-If you had every log line from every job, could you tell which package the player launched? A batch can contain several edits. A retry can produce a second package from exactly the same edits.
+A batch can contain several edits and one edit can affect several packages. A trace links a specific change to the version someone actually ran.
 
 Two edits go into one build. The build produces two packages. One package fails a check and gets rebuilt. A device launches one of the three outputs.
 

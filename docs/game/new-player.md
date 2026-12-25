@@ -3,22 +3,21 @@ tags: [Explainer, Verification, Playtesting]
 defines: [NPE, new player experience]
 ---
 
-# Where do we get a new player for every test?
+# Account state in new player tests
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/new-player.md)
 
-Do you need a person who’s never seen the tutorial, or an account the game has never seen? Reinstalling can leave the server profile intact. Creating another profile won’t make a returning tester forget where to go.
+A fresh profile and a first-time player are different test conditions. Reinstalling the game can leave server data intact. A returning tester may remember the tutorial.
 
-Suppose you want to run an automated **New Player Experience (NPE)** test on every build. The game has no way to generate test accounts. Someone gives you one unused account.
+An automated **New Player Experience (NPE)** test can consume an unused account on its first run.
 
-The first run signs in, creates a player profile and crashes before the tutorial. You fix the crash and retry. This time the game finds an existing profile.
+For example, a test signs in, creates a profile and crashes before the tutorial. After a fix, a retry with the same account finds an existing profile.
 
 **You’ve already used up your new player.** The retry might pass without ever running the code you fixed.
 
 ## What has to be fresh?
 
-A clean build worker gives you a clean machine, at best. It doesn’t give you a new platform identity, an unlinked game account or an empty progression record. Even local files can come back through [cloud saves](https://partner.steamgames.com/doc/features/cloud).
+A [clean build](../terms/clean.md) worker gives you a clean machine, at best. It doesn’t give you a new platform identity, an unlinked game account or an empty progression record. Even local files can come back through [cloud saves](https://partner.steamgames.com/doc/features/cloud).
 
 Start with the transition you need to observe. For first login, can you tell whether the backend **created** a profile or **loaded** one? For example, [PlayFab’s login result](https://learn.microsoft.com/en-us/rest/api/playfab/client/authentication/login-with-custom-id?view=playfab-rest) includes `NewlyCreated` for the master player account. That doesn’t tell you whether a separate game service created a character or granted starter items.
 
@@ -30,8 +29,8 @@ Start with the transition you need to observe. For first login, can you tell whe
 
 Keep a separate [playtest](playtests.md) question: would someone who has never played know what to do next?
 
-[Testability](../concepts/testability.md) · [What can we test without a GPU?](headless.md) · [Console labs](console-lab.md) · [The green retry](../flaky.md)
+[Testability](../concepts/testability.md) · [Testing without a display or GPU](headless.md) · [Console labs](console-lab.md) · [The green retry](../flaky.md)
 
-**Source trail:** [How fresh is a fresh test account?](../sources/accounts.md)
+**Source trail:** [Test accounts and first-time player state](../sources/accounts.md)
 
 <!-- AUTHOR NOTES: Invented account lifecycle. Distinguish server-side state from installed state and human familiarity. Never assume permission to create, reset or recycle platform identities. -->

@@ -4,8 +4,7 @@ tags: [Explainer, Workspaces, Delivery]
 
 # Git and Perforce on build workers
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/ci-workspaces.md)
 
 Two jobs start five minutes apart. Both ask for “latest.” A submission lands between them. Now the game and the symbols you’re trying to debug it with might come from different revisions.
 

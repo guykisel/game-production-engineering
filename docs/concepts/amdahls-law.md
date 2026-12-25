@@ -4,10 +4,9 @@ tags: [Model, Capacity, Builds]
 
 # Amdahl’s law
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/amdahls-law.md)
 
-How much faster could the whole job get, even if one step became free?
+Amdahl’s law bounds the speedup of a fixed workload. Even removing one step entirely leaves the time spent on the other steps.
 
 Suppose a 30-minute build spends 12 minutes compiling and 18 minutes doing other work. Nothing overlaps. The workload and the other steps stay the same.
 

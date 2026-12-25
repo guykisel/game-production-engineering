@@ -3,12 +3,11 @@ tags: [Explainer, Collaboration, Playtesting]
 defines: [Don’t ask to ask]
 ---
 
-# How do I explain this to another team?
+# Reporting a problem to another team
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/talk.md)
 
-Do you need someone to investigate, make a decision or simply know that their plan is at risk? “The build is broken” leaves all three possibilities open. It can also send the compiler team looking for a failure when the problem is an old install.
+State the observed result, the expected result, the deadline and the help needed. A request for a decision needs different information from a request to investigate.
 
 Suppose the warning before a bridge collapses changed. The playtest starts at 2 p.m. One kit still shows the old cue.
 
@@ -34,4 +33,4 @@ These are opening lines, not assumptions about job titles. Ask what the other pe
 
 Don’t send all nine messages. Pick the next question that could change what you do. Close the loop with the person who reported the problem: “B had an older content pack. We updated it and saw the new cue. Can you confirm it’s the one you wanted to test?”
 
-[Where the communication advice comes from](../sources/people.md) · [Find the right person](stakeholders.md) · [Trace stale content](../game/stale-content.md) · [What makes a playtest successful?](../playtest.md)
+[Where the communication advice comes from](../sources/people.md) · [Find the right person](stakeholders.md) · [Trace stale content](../game/stale-content.md) · [Playtest build readiness](../playtest.md)

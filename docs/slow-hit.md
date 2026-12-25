@@ -2,14 +2,13 @@
 tags: [Worked example, Content, Capacity]
 ---
 
-# When a cache hit costs more than a miss
+# Time cost of a cache hit
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/slow-hit.md)
 
-What are we trying to maximize: the number of hits or the time they save? Time the transfer and the unpack separately. A fast lookup can hide either cost.
+A [cache hit](terms/clean.md) saves elapsed time only when lookup, transfer and unpacking take less time than the work they replace on the relevant path.
 
-A texture takes four seconds to generate locally. A shared cache has the correct result. It’s 60 MB on the wire.
+A texture takes four seconds to generate locally. A shared [cache](terms/caches.md) has the correct result. It’s 60 MB on the wire.
 
 Suppose lookup and unpacking together take half a second. Nothing overlaps. Both sites get a hit.
 
@@ -26,6 +25,6 @@ Finally, time the task the user cares about. If something else kept the level fr
 
 [Cache operations](game/cache-operations.md) · [Critical path](path.md) · [Epic on shared DDC and slow connections](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-derived-data-cache-in-unreal-engine)
 
-**Source trail:** [Where did the cache hit go?](sources/cache.md)
+**Source trail:** [Interpreting cache hit rates](sources/cache.md)
 
 <!-- AUTHOR NOTES: Synthetic decimal MB and effective throughput. The miss comparison assumes a cheap negative lookup, not a timeout. -->

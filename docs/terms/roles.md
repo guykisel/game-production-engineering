@@ -5,10 +5,9 @@ defines: [build engineer, build engineering, release engineering, release manage
 
 # Build engineer and related roles
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/roles.md)
 
-“I’m a build engineer” might mean working on C++ compilation, maintaining a fleet of workers or helping artists get changes onto devices. Ask what outcome the person looks after.
+Build engineering can include compilation, worker infrastructure and delivery to test devices. The title alone does not specify which work a person owns.
 
 | Area of work | Example responsibility |
 | --- | --- |
@@ -28,6 +27,6 @@ These are overlapping capabilities, not a proposed org chart. A team can own the
 
 [How employers use these titles](../sources/jobs.md) · [A playtest decision](../role/index.md) · [Writing the job description](../role/hiring.md)
 
-[Conway’s law](../concepts/conways-law.md) · [Scope](../scope.md) · [Studio structure](studio.md) · [The arrows between the boxes](../arrows.md) · [Google SRE: one model of operations](https://sre.google/sre-book/introduction/)
+[Conway’s law](../concepts/conways-law.md) · [Scope](../scope.md) · [Studio structure](studio.md) · [Handoffs between production systems](../arrows.md) · [Google SRE: one model of operations](https://sre.google/sre-book/introduction/)
 
 <!-- AUTHOR NOTES: These are examples of scope, not estimates of title prevalence. Keep role descriptions separate from staffing advice. -->

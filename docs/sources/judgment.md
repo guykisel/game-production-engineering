@@ -2,12 +2,11 @@
 tags: [Reference, Systems, Collaboration]
 ---
 
-# Essays to disagree with
+# Essays on complexity and engineering judgment
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/judgment.md)
 
-Bring a decision to these readings. What would the author have you look at? What would make their advice wrong for your game?
+These essays offer different views on software complexity, failure and the work of coordinating teams. Their examples do not establish how often a problem occurs in game development.
 
 ## Should we replace the build system?
 

@@ -2,14 +2,13 @@
 tags: [Worked example, Verification, Capacity]
 ---
 
-# But the build will catch that
+# Early detection of packaging errors
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/build-will-catch-it.md)
 
-It will. When?
+A packaging error caught before submission costs less waiting time than the same error reported at the end of a long build.
 
-Imagine editing a packaging manifest. You rename a group to `movies` but leave one reference to `cinematics`. The packager will reject the unknown group as soon as it starts. Unfortunately, it’s [two in the afternoon and the Macs are an hour behind](capacity-ceiling.md).
+In a packaging manifest, an editor renames a group to `movies` but leaves one reference to `cinematics`. The packager will reject the unknown group as soon as it starts. Unfortunately, it’s [two in the afternoon and the Macs are an hour behind](capacity-ceiling.md).
 
 If the valid groups are already known, the editor could tell you on save:
 
@@ -25,7 +24,7 @@ If the build already gives that answer locally in a second, another tool might a
 
 Try one rule without blocking anyone. Look at how often people can act on it sooner, how often it’s wrong and what it costs on every clean edit. Decide whether to keep the rule before deciding whether to enforce it.
 
-[Linting versus formatting](terms/lint.md) · [What can we know before the build?](preflight.md) · [Who checks the validator?](validation.md) · [Software Engineering at Google: Static Analysis](https://abseil.io/resources/swe-book/html/ch20.html)
+[Linting versus formatting](terms/lint.md) · [Checks before a build](preflight.md) · [Validation of automated checks](validation.md) · [Software Engineering at Google: Static Analysis](https://abseil.io/resources/swe-book/html/ch20.html)
 
 **Source trail:** [From a CI job to a missing game asset](sources/lint.md)
 

@@ -2,14 +2,13 @@
 tags: [Worked example, Measurement, Economics]
 ---
 
-# When is waiting actually expensive?
+# The cost of waiting for feedback
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/attention.md)
 
-Would you rather have a 20-minute install you can walk away from, or a 12-minute install with three prompts at unpredictable times?
+The cost of a delay depends on who is blocked, whether other work can proceed and the effort of returning to the original task.
 
-Two things can reverse the answer: a hard deadline and what else you can get done while you wait. If the session starts in fifteen minutes, you probably want the prompts. If you’re setting up six devices while preparing the test plan, you might prefer the slower install.
+An unattended 20-minute install can leave more time for other work than a 12-minute install with three unpredictable prompts. A deadline can reverse the choice: only the shorter install can finish before a session that starts in 15 minutes.
 
 For a useful estimate, separate elapsed time from hands-on time. Then ask what the person could actually do in the gaps. Eight fewer minutes on a stopwatch needn’t give anyone eight minutes back.
 

@@ -4,8 +4,7 @@ tags: [Reference, Systems]
 
 # No Silver Bullet
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/no-silver-bullet.md)
 
 In *No Silver Bullet*, Fred Brooks distinguished **essential complexity** (working out what the software must do and how its parts fit together) from **accidental complexity** (difficulties introduced by the means of building it). He argued in 1986 that no single technical or management advance was likely to deliver a tenfold improvement across software engineering within a decade.
 

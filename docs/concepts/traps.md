@@ -3,14 +3,13 @@ tags: [Reference, Systems, Collaboration]
 defines: [Einstellung effect, law of the instrument, Maslow’s hammer, attribute substitution, Type III error, solution-first thinking, premature optimization, Chesterton’s fence, yak shaving, bike-shedding, bikeshedding, Parkinson’s law of triviality]
 ---
 
-# How did we get so good at solving the wrong problem?
+# Common errors in problem framing
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/traps.md)
 
-When the team keeps coming back to one fix, ask what else could explain the delay. The [XY problem](xy-problem.md) is one way the proposed fix becomes the question. Use these ideas to check your own reasoning, not to diagnose a colleague.
+A familiar solution can narrow the search for causes. In the [XY problem](xy-problem.md), the proposed fix replaces the original problem in a request for help.
 
-“We need a faster build farm.” Maybe we do. But what if the preview button requests a release package, or the artist spends most of the wait trying to borrow a device?
+For example, more workers could reduce a queue. They would not correct a preview button that requests a full release package or a shortage of test devices.
 
 ## Why this solution?
 
@@ -25,7 +24,7 @@ When the team keeps coming back to one fix, ask what else could explain the dela
 
 **Attribute substitution** is a model of judgment. Without noticing, we may answer an easier question instead. “Can artists iterate quickly?” becomes “Are the builds I remember fast?” Deliberately using build time as a limited proxy is different. State what it leaves out.
 
-**Type III error** has several meanings. In the problem-framing sense, imagine a careful, correct analysis of compiler throughput commissioned to explain a delay that occurs entirely *after* compilation. The calculation can be right and the problem choice wrong.
+**Type III error** has several meanings. In the problem-framing sense, imagine a careful, correct analysis of compiler [throughput](little.md) commissioned to explain a delay that occurs entirely *after* compilation. The calculation can be right and the problem choice wrong.
 
 ## Where did the meeting go?
 

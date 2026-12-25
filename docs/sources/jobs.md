@@ -2,12 +2,11 @@
 tags: [Reference, Collaboration, Builds]
 ---
 
-# Build, CI, DevOps, tools or release engineer?
+# Build, CI, DevOps, tools and release job descriptions
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/sources/jobs.md)
 
-**Ask what the hire will own before choosing a title.** Two “build” jobs can involve different work. A job called “backend programmer” can include running CI. If console builds are slow, find out whether the delay is in compilation, the worker pool or approvals.
+Job titles alone give limited information about responsibility. Two build engineers may work on different parts of a pipeline, while a backend programmer may operate [CI](../concepts/ci.md).
 
 These public job descriptions show what employers ask for. They don’t tell us how people spend their time or how common each combination is. Some links go to the job board’s data feed.
 
@@ -32,6 +31,6 @@ Compare those with [six titles containing “build” at one game company](disci
 - [Canonical: Kernel Build Automation Engineer](https://job-boards.greenhouse.io/canonical/jobs/7334725) goes deep into Linux kernel build mechanisms. Compare that with [Buildkite: Senior DevOps Support Engineer](https://job-boards.greenhouse.io/buildkite/jobs/5415583008), diagnosing customers’ CI and infrastructure problems.
 - [GitLab: Software Engineer, Delivery: Release](https://job-boards.greenhouse.io/gitlab/jobs/8916232002) includes building release automation. [Veeva: Associate Release Engineer](https://jobs.lever.co/veeva/919738d4-79bf-4cbc-962a-45aa23ccb12e) includes coordinating instructions, verifying versions and resolving release blockers. These are different seniorities as well as different products. Don’t infer a company-wide division of labor.
 
-**Try this when hiring:** remove the tools and titles from your draft. Can a candidate still tell what they’ll be responsible for when a build goes red, who they’ll help and what they’re expected to improve between incidents?
+The responsibilities, support schedule and decision authority can help distinguish roles even when the job titles and tool lists are similar.
 
 [Write a job description](../role/hiring.md) · [Compare areas of responsibility](../terms/roles.md)

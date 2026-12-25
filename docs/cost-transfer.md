@@ -2,12 +2,11 @@
 tags: [Worked example, Economics, Collaboration]
 ---
 
-# Who paid for the faster package?
+# Costs transferred between teams
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/cost-transfer.md)
 
-Did we get rid of the work, or did we give it to someone else? Look for a new manual step and count how many people now have to repeat it.
+Faster packaging can move work to another team. The comparison needs to include that work as well as the time saved.
 
 Suppose removing a step saves five machine-minutes per package. The step used to select the right content set. Now six testers each spend two minutes selecting it by hand.
 
@@ -15,7 +14,7 @@ Suppose removing a step saves five machine-minutes per package. The step used to
 - The test group spends **twelve more person-minutes**.
 - If everyone starts together, the manual step adds **two elapsed minutes**.
 
-You can’t subtract the three numbers. They measure different things. If selection happens after packaging and the removed step was on the critical path, the session could even start three minutes earlier.
+You can’t subtract the three numbers. They measure different things. If selection happens after packaging and the removed step was on the [critical path](concepts/critical-path.md), the session could even start three minutes earlier.
 
 Maybe those three minutes save a playtest. Maybe manual selection produces a week of reports against the wrong version. Ask the people doing the extra step before declaring the change a win.
 

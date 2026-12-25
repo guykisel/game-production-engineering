@@ -2,12 +2,11 @@
 tags: [Worked example, Capacity, Builds]
 ---
 
-# Why is the build so slow after lunch?
+# Build queues during peak demand
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/capacity-ceiling.md)
 
-Is the build taking longer to run, or longer to start? Check when the lunch rush arrived and how many of the idle machines could build this target.
+A longer wait for a build can come from a queue even when the build itself runs at the same speed. Capacity depends on which workers can run the waiting job.
 
 At 2 p.m. someone checks in a change. The PC package is ready five minutes later. The iOS build takes ten minutes. So why is it **3:10 p.m.** before both are ready?
 
@@ -15,7 +14,7 @@ At 2 p.m. someone checks in a change. The PC package is ready five minutes later
 
 ## Where did the hour go?
 
-Imagine a farm with 40 workers. Only two Macs can run the iOS step. Each can run one job every ten minutes. The other 38 workers could be idle and that number wouldn’t change.
+The example farm has 40 workers. Only two Macs can run the iOS step. Each can run one job every ten minutes. The other 38 workers could be idle and that number wouldn’t change.
 
 At 1 p.m. people get back from lunch and start checking in their work. For the next hour, **four** iOS jobs arrive every ten minutes. The Macs can start **two**. Six batches later, twelve jobs are still waiting.
 
@@ -33,8 +32,8 @@ If the release needs both results, it waits. That’s a [fan-in](game/fan-out.md
 
 To check this explanation on a real farm, plot requests, starts and finishes by [eligible worker pool](game/build-farms.md). Separate queue time from run time. If the Macs were free while jobs waited, look upstream at dependencies and scheduling instead.
 
-[But the build will catch that](build-will-catch-it.md) · [The queue arithmetic](concepts/lindley.md) · [Waiting below capacity](concepts/queueing.md) · [Moving the bottleneck](bottleneck.md) · [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements)
+[Early detection of packaging errors](build-will-catch-it.md) · [The queue arithmetic](concepts/lindley.md) · [Waiting below capacity](concepts/queueing.md) · [Moving the bottleneck](bottleneck.md) · [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements)
 
-**Source trail:** [Where is the queue, and who can see it?](sources/capacity.md)
+**Source trail:** [Build farm capacity and waiting time](sources/capacity.md)
 
 <!-- AUTHOR NOTES: Synthetic synchronized batches, FIFO, no retries or cancellations. At each ten-minute boundary finish previous work, admit the next batch, then start up to two jobs. The chart samples just before each new batch. -->

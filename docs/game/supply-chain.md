@@ -4,8 +4,7 @@ tags: [Explainer, Supply chain, Collaboration]
 
 # Third-party plugins, assets and services
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/supply-chain.md)
 
 A supplier can finish its contract years before the last game update that includes its work. Track what’s still shipping, not just who’s still on the project.
 

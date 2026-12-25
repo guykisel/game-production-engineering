@@ -2,12 +2,11 @@
 tags: [Explainer, Operations, Collaboration]
 ---
 
-# Something broke. Everyone’s upset. What do I do?
+# Incident response and first update
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/incident.md)
 
-Is the problem still spreading? Is anyone already coordinating the response? A quiet dashboard can hide a blocked test group. A busy chat can hide two people about to make conflicting changes.
+Establish who is coordinating the response and whether the impact is spreading. Report confirmed symptoms even if the cause is unknown.
 
 **Use your team’s incident process and escalation contacts now if they apply.** If there’s a risk to people, accounts, private data or player purchases, involve the appropriate responders through the designated channel. You don’t need to prove the cause before asking for help.
 
@@ -28,4 +27,4 @@ Use an approved channel. Don’t paste credentials, player data or unreviewed lo
 
 If you need to step away, get an explicit acknowledgement from the next coordinator. Once impact is controlled, [check what remains and arrange follow-up](after.md).
 
-[Google SRE: Managing Incidents](https://sre.google/sre-book/managing-incidents/) · [When does an internal failure become an incident?](../incidents.md)
+[Google SRE: Managing Incidents](https://sre.google/sre-book/managing-incidents/) · [Incident response for internal services](../incidents.md)

@@ -2,14 +2,13 @@
 tags: [Explainer, Builds, Measurement, Economics]
 ---
 
-# Should we spend a week speeding up C++ builds?
+# Profiling C++ builds
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/profiling-builds.md)
 
-“How do I find out where my C++ build spends its time?”
+Separate compiler time from the time spent waiting for a worker. Then check whether [compilation](code-builds.md) delays the result the team needs.
 
-What would you get to do sooner if the compiler were twice as fast? The CI step called “Compile” might spend half its time waiting for a remote slot. Or the compiler really might be slow, but the cook finishes later. Check the step log for the first and the job timeline for the second.
+The step log can show how long a job waited for a remote slot. The full timeline shows whether packaging waited for compilation or for a longer content [cook](content-builds.md).
 
 For a slow editor reload, time a one-line edit through to the moment you can try it. For a missed QA cutoff, pull up the last few late builds.
 
@@ -17,7 +16,7 @@ If you’ve already isolated compilation, [skip to the profiling tools](#profili
 
 ## What would finish sooner?
 
-Open the CI run in your browser. [GitHub Actions](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs), for example, shows how long each step took. Log timestamps may be enough. Sketch when the request arrived, when work started, which steps overlapped and when QA could actually play. Include retries and gaps between jobs.
+Open the [CI](../concepts/ci.md) run in your browser. [GitHub Actions](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs), for example, shows how long each step took. Log timestamps may be enough. Sketch when the request arrived, when work started, which steps overlapped and when QA could actually play. Include retries and gaps between jobs.
 
 In [this example](../path.md), code takes eight minutes and the cook takes fifteen. They start together. Packaging waits for both. **Cutting compile time in half saves QA zero minutes** if the cook is unaffected. You might still free up a scarce worker for another job.
 
@@ -37,6 +36,8 @@ If the timings point to code, separate compilation from linking and waiting for 
 
 - **MSVC:** [Build Insights’ Included Files and Include Tree views](https://learn.microsoft.com/en-us/cpp/build-insights/tutorials/build-insights-included-files-view?view=msvc-170) show which headers cost time to parse and how they got included.
 - **Clang:** [`-ftime-trace`](https://clang.llvm.org/docs/ClangCommandLineReference.html) writes a JSON timing trace. Start with a source file that actually recompiles on the edit you care about.
+
+Microsoft’s [code generation case study](https://devblogs.microsoft.com/cppblog/improving-code-generation-time-with-cpp-build-insights/) uses the Chakra JavaScript engine. Its timing results apply to that example. For audio, the [CppCast episode 240 description](https://cppcast.com/cpp-build-insights/) lists build profiling with `vcperf` as a discussion topic.
 
 Time the same workflow again after the change. [Adding up compiler time across cores](fan-out.md) won’t tell you how much sooner someone could try the game.
 

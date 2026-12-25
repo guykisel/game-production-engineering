@@ -1,20 +1,17 @@
 ---
-tags: [Viewpoint, Systems, Operations]
+tags: [Explainer, Systems, Operations]
 ---
 
-# The Live Service Behind Your Live Service Game
+# The development pipeline as an internal service
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/service-behind.md)
 
-The game has no event scheduled tonight. The build service does. At the end of each workday a test group expects a new version, installed and ready to play.
+An offline game can depend on a build service during development. A test group may need a new version installed by a set time each night.
 
-Suppose the team adds a second platform. The build scripts still work. Both platforms finish on time individually. Run them together and one misses the session because they share a device pool.
+Adding a platform can change those requirements. Two builds that meet their deadlines in isolation can miss a session when they compete for the same devices.
 
-Who notices that the service no longer meets the need? Who can change the schedule? Who checks whether the next session actually works?
+The team operating the service tracks missed sessions and plans for recovery. Changes in demand can require more devices or a different schedule.
 
-Writing the automation answered none of those questions. Operating it means revisiting them as demand changes. A team making an offline game can have exactly the same obligation. A small team might meet it with a checklist and a named contact.
-
-[Pipeline operations](game/operations.md) · [Player-facing live services](terms/operations.md) · [Service objectives](concepts/slo.md) · [The arrows between the boxes](arrows.md)
+[Pipeline operations](game/operations.md) · [Player-facing live services](terms/operations.md) · [Service objectives](concepts/slo.md) · [Handoffs between production systems](arrows.md)
 
 <!-- AUTHOR NOTES: The analogy concerns recurring operational responsibility. Don’t imply that every pipeline needs a dedicated team or continuous staffing. -->

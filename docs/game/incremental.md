@@ -5,31 +5,38 @@ defines: [incremental build, incremental builds]
 
 # Incremental builds
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/incremental.md)
 
-You changed one line of dialogue. Why rebuild every texture?
+**Incremental builds** reuse previous work and update outputs affected by a change. A dialogue edit may require new subtitles, a localization table and a package index while leaving textures unchanged.
 
-An **incremental build** uses previous state to decide which work still needs doing. The hard part is knowing everything that change affects. You might need to regenerate subtitles, a localization table and a package index while leaving the textures alone.
+For reuse of a result from a different build, see [build caches](../concepts/cache.md). For concurrent work, see [parallel builds](parallel-builds.md).
 
-## Three different shortcuts
+## Related mechanisms
 
-| Question | Mechanism |
+| Purpose | Mechanism |
 | --- | --- |
-| Is the existing output still current? | Skip the action using dependency and freshness information |
-| Has someone already made the result I need? | Retrieve a matching [cached result](../terms/caches.md) |
-| Can I do the remaining work at the same time? | Run [independent actions in parallel](parallel-builds.md) |
+| Reusing existing output | Check dependencies and skip tasks whose outputs are current |
+| Reusing a result from elsewhere | Retrieve a matching [cached result](../terms/caches.md) |
+| Running work concurrently | Run [independent actions in parallel](parallel-builds.md) |
 
-A fresh workspace can hit a shared cache. A warm incremental build can skip work without contacting one. Say which state you kept when you call a [build “clean”](../terms/clean.md).
+A fresh [workspace](../terms/worker.md) can reuse a shared cache. A warm incremental build can skip work without contacting one. A [clean build](../terms/clean.md) may clear local outputs without clearing the shared cache.
 
-## The edit that breaks the shortcut
+## Incremental compilation by engine
 
-Delete the last line in a dialogue file. Does the old subtitle disappear from the package? Now remove the entire file. If the build only walks the inputs that still exist, it may never notice what needs removing.
+- **Godot engine source.** Godot uses [SCons](https://docs.godotengine.org/en/stable/engine_details/development/compiling/introduction_to_the_buildsystem.html). The [SCons dependency guide](https://scons.org/doc/production/HTML/scons-user/ch06.html) explains how it determines which targets need rebuilding. Godot’s single compilation unit option groups source files. This concerns compiling the engine, not importing project assets.
+- **Unity scripts.** [Assembly definitions](https://docs.unity3d.com/6000.0/Documentation/Manual/assembly-definitions-intro.html) separate C# scripts into assemblies. A change can require recompilation of the affected assembly and others that depend on it. The [incremental player build pipeline](https://docs.unity3d.com/2022.3/Documentation/Manual/incremental-build-pipeline.html) handles other work, including assets. A changed build callback can require a [clean build](../terms/clean.md).
+- **Unreal Engine C++.** The [Unreal Build Tool settings](https://dev.epicgames.com/documentation/en-us/unreal-engine/build-configuration-for-unreal-engine) describe `bUseUBTMakefiles` for reusing target information and `bUseAdaptiveUnityBuild` for excluding files under active development from groups compiled together. Here “unity” means combining source files. [Iterative cooking](https://dev.epicgames.com/documentation/en-us/unreal-engine/cooking-content-in-unreal-engine) is a separate option for content.
 
-Compare the upgraded output with a fresh build of the same revision. Include a settings-only change and a tool upgrade. If the clean path reuses the same suspect cache entry, it isn’t an independent check.
+[C++ profiling examples](profiling-builds.md#profiling-the-compiler) · [CppCast: C++ Build Insights](https://cppcast.com/cpp-build-insights/) (podcast listing, MSVC build performance)
+
+## Checking for stale output
+
+Compare the result with a fresh build of the same revision. Include a deleted file, a settings-only change and a tool update. A build that scans only the remaining files may leave behind an old subtitle. If both paths reuse the same suspect cache entry, matching results provide little evidence about that entry.
+
+[Game code builds](code-builds.md) · [Content builds](content-builds.md)
 
 [MSBuild’s incremental build documentation](https://learn.microsoft.com/en-us/visualstudio/msbuild/incremental-builds?view=visualstudio) explains timestamp checks and the limits of tracking the current input list. [Build graphs](../concepts/build-graph.md) · [CI workspaces](ci-workspaces.md) · [Cache correctness](../cache.md)
 
-**Source trail:** [What has to run again?](../sources/builds.md)
+**Source trail:** [Build dependencies and engine documentation](../sources/builds.md)
 
 <!-- AUTHOR NOTES: Correctness of incremental deletion and selective reuse depends on the build system. Don’t imply every build system uses timestamps. -->

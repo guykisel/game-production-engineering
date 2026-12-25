@@ -1,7 +1,6 @@
 # Describing a game project
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/index.md)
 
 [A–Z glossary](../glossary.md) for quick definitions · [Reference catalog](../concepts/index.md) for why each idea matters
 
@@ -25,7 +24,7 @@ All seven descriptions could apply to **one hypothetical project at the same tim
 - [Game DevOps and game production engineering](../scope.md)
 - [Build engineer and related roles](../terms/roles.md)
 - [Workers, executors, runners and workspaces](worker.md)
-- [Which cache?](caches.md)
+- [Types of cache](caches.md)
 - [Clean builds, fresh workers and cold caches](clean.md)
 - [Linter, formatter, autofix and gate](lint.md)
 - [Build failure, rejection and escape](../terms/failure.md)

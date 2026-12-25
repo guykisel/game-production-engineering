@@ -2,12 +2,11 @@
 tags: [Worked example, Collaboration, Delivery, Verification]
 ---
 
-# The tool merged cleanly. Why is the animation a hundred times too small?
+# Scale errors after an exporter update
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/tool-merge.md)
 
-What did the successful merge actually check? Did anyone compare what the old and new exporters mean by one unit? Look for a conversion that moved upstream and a local adjustment that survived the merge.
+A clean source merge does not establish that two tools agree on units. A difference between meters and centimeters can change an animation’s scale by a factor of 100.
 
 A tools team ships an animation exporter **as source**. Each game team merges updates with its own customizations, builds the result and distributes it to artists.
 
@@ -29,8 +28,8 @@ Record the upstream revision, the project revision containing the merge and the 
 
 Source delivery lets a team change the tool without waiting for the supplier. The recurring cost is checking those changes against future releases. If the same customization keeps breaking, consider agreeing on a supported extension point with explicit units.
 
-[Git merge](https://git-scm.com/docs/git-merge) · [P4 integrate](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_integrate.html) · [We released the tool. Who has it?](game/tool-releases.md) · [Integrating changes](game/integration.md)
+[Git merge](https://git-scm.com/docs/git-merge) · [P4 integrate](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_integrate.html) · [Tool releases and installed versions](game/tool-releases.md) · [Integrating changes](game/integration.md)
 
-**Source trail:** [Who tests the tools, and who uses them?](sources/tools.md)
+**Source trail:** [Testing and adoption of development tools](sources/tools.md)
 
 <!-- AUTHOR NOTES: Invented data contract. No particular engine’s units implied. A textual merge does not establish behavioral compatibility. -->

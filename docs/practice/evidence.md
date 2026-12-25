@@ -2,12 +2,11 @@
 tags: [Explainer, Measurement, Verification]
 ---
 
-# What can I conclude from these numbers?
+# Checking data before drawing conclusions
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/practice/evidence.md)
 
-“Ninety percent of our builds pass.” Could one broken change account for most of the failures through retries? Could an entire platform be missing because its jobs never started?
+Check what one row represents and which events are missing. A 90% pass rate for individual checks may describe a different result from the pass rate for changes.
 
 ## I have a table of results
 

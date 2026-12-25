@@ -5,10 +5,9 @@ defines: [clean, clean working tree, clean build, fresh workspace, clean worker,
 
 # Clean builds, fresh workers and cold caches
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/clean.md)
 
-“Try a clean build.” Do you want me to remove yesterday’s outputs, undo my local edits, or prove someone else can build the game from the same revision?
+Removing old outputs, replacing a worker and clearing a [cache](caches.md) affect different parts of the build environment.
 
 A **clean working tree** can mean Git reports no changes. [Git status](https://git-scm.com/docs/git-status) normally omits ignored files. The directory can still contain gigabytes of generated content. [Git clean](https://git-scm.com/docs/git-clean) targets untracked files, not edits to tracked files. `git clean --dry-run -d` previews candidates, including directories, without deleting them. Ignored files are normally left alone.
 
@@ -25,10 +24,12 @@ A build tool has a different boundary. In [Microsoft’s MSBuild example](https:
 
 A **shared cache** lets more than one consumer reuse results. A **cache hit** means a lookup found a result. A warm cache has relevant results available. None of that tells you whether the result is correct or faster to fetch than to rebuild.
 
-A CI job can start on a fresh worker, build into an empty directory and get every compiler output from a shared cache. That’s great for a fast turnaround. It’s a poor way to rule out a bad entry in that cache.
+A [CI](../concepts/ci.md) job can start on a fresh worker, build into an empty directory and get every compiler output from a shared cache. That’s great for a fast turnaround. It’s a poor way to rule out a bad entry in that cache.
 
 For a bug report, try “new workspace, same worker, local cache empty, shared cache enabled.” If someone says “cold worker,” ask what the machine still had to fetch or generate.
 
-[Yesterday’s texture is still in the game](../game/stale-content.md) · [Which cache?](caches.md) · [Incremental builds](../game/incremental.md) · [Worker readiness](../workspace.md)
+[Release inputs that must survive cache eviction](../sources/release.md)
+
+[Yesterday’s texture is still in the game](../game/stale-content.md) · [Types of cache](caches.md) · [Incremental builds](../game/incremental.md) · [Worker readiness](../workspace.md)
 
 <!-- AUTHOR NOTES: Local descriptions, not guarantees about a tool's clean command. State which outputs and cache layers were reset. -->

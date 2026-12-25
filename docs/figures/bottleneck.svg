@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" width="720" height="408" role="img" aria-labelledby="t d">
   <title id="t">The limit moved from the cook to the devices</title>
   <desc id="d">Hourly capacities, assuming full demand. Before: cook four, test six, finish four. Faster cook: cook eight, test six, finish six. Hiding the queue alone: cook four, test six, finish four.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  [fill="#08675f"] { fill: #80ded0; }
+  [fill="#193042"] { fill: #edf2fa; }
+  [fill="#ad4822"] { fill: #ffaf83; }
+  [fill="#e6ebea"] { fill: #374252; }
+  [fill="#fbfaf6"] { fill: #202631; }
+  [fill="white"] { fill: #142032; }
+  [stroke="#bbc8c6"] { stroke: #697789; }
+}
+</style>
   <rect width="720" height="408" rx="12" fill="#fbfaf6"/>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#193042">
     <text x="28" y="38" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / CANDIDATES PER HOUR</text>

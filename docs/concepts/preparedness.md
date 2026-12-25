@@ -5,8 +5,7 @@ defines: [preparedness paradox]
 
 # The preparedness paradox
 
-> [!WARNING]
-> **Generated draft · needs rewrite**
+> **AI-generated draft** · Human edits and rewrites welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/preparedness.md)
 
 **Good preparation can make the original warning look exaggerated.** A quiet release alone can’t tell you whether your fix helped, the trigger never occurred or you overestimated the risk.
 
@@ -22,4 +21,4 @@ Report **“We demonstrated a second way to produce a patch”** if that’s wha
 
 [Wikipedia’s overview](https://en.wikipedia.org/wiki/Preparedness_paradox) names the paradox. In an [interview with Harvard’s Social Impact Review](https://www.sir.advancedleadership.harvard.edu/articles/preparing-for-crisis-and-learning-to-fail-safer-in-complicated-world), Juliette Kayyem uses Y2K to explain why people can discount preparation after a quiet outcome. The patch example is hypothetical.
 
-[Who can accept the risk?](../role/authority.md) · [Rehearse a handoff](../practice/cover.md) · [Recovery when CI is down](../rollback.md)
+[Decision authority and emergency access](../role/authority.md) · [Rehearse a handoff](../practice/cover.md) · [Recovery when CI is down](../rollback.md)
