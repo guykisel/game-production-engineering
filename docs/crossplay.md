@@ -19,6 +19,6 @@ Now an A player accepts an invitation halfway through a B-only match. What happe
 
 If B can no longer speak the old protocol, a feature flag alone won’t restore compatibility. Decide what mixed parties can do **before** the first player updates.
 
-[Testing a late join](game/multiplayer-tests.md) · [Release channels](game/releases.md) · [Data-only changes](terms/updates.md) · [Experiments](rollout.md)
+[Testing matchmaking](game/matchmaking.md) · [Testing a late join](game/multiplayer-tests.md) · [Release channels](game/releases.md) · [Data-only changes](terms/updates.md) · [Experiments](rollout.md)
 
 <!-- AUTHOR NOTES: Synthetic mixed-version case. Assume persistent state stays compatible. Separate actual vendor rules from scenario assumptions. -->

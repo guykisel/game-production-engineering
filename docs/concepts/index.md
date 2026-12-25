@@ -42,6 +42,7 @@ Short definitions and sources for established concepts. Each entry links to the 
 - [Precision and recall](../concepts/precision.md)
 - [Simpson’s paradox](../concepts/mix.md)
 - [Distributed traces](../concepts/traces.md)
+- [Testability](testability.md)
 - [Verification and validation](../concepts/verification.md)
 - [Goal, question, metric](../concepts/measurement.md)
 - [Goodhart’s law](../concepts/goodharts-law.md)

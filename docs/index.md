@@ -30,9 +30,12 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 ## Automated game testing
 
+[Testability](concepts/testability.md): can the game, services and tools set up the situation and tell us what happened?
+
 - [New Player Experience: where do we get fresh accounts?](game/new-player.md)
 - [The pipeline is in the cloud. Where’s the console?](game/console-lab.md)
 - [What can we test without a GPU?](game/headless.md)
+- [Can we get these two clients into the same match?](game/matchmaking.md)
 - [The door opened. For which player?](game/multiplayer-tests.md)
 - [Testing latency, jitter and packet loss](game/network-tests.md)
 - [What can a cloud GPU tell us about player performance?](game/client-performance.md)

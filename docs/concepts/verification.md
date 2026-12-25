@@ -15,6 +15,6 @@ Both results can be true. The second gives you a reason to reconsider the requir
 
 An engine feature called “data validation” might check explicit rules. Preserve the tool’s name and say what it establishes.
 
-[SEBoK: verification](https://sebokwiki.org/wiki/System_Verification) · [SEBoK: validation](https://sebokwiki.org/wiki/System_Validation) · [Playtest builds](../game/playtests.md) · [Agent feedback](../agent-feedback.md)
+[SEBoK: verification](https://sebokwiki.org/wiki/System_Verification) · [SEBoK: validation](https://sebokwiki.org/wiki/System_Validation) · [Testability](testability.md) · [Playtest builds](../game/playtests.md) · [Agent feedback](../agent-feedback.md)
 
 <!-- AUTHOR NOTES: Use the systems engineering distinction without renaming tools that already use the word validation differently. -->

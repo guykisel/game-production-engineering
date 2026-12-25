@@ -27,6 +27,6 @@ Start with the transition you need to observe. For first login, can you tell whe
 
 Keep a separate [playtest](playtests.md) question: would someone who has never played know what to do next?
 
-[What can we test without a GPU?](headless.md) · [Console labs](console-lab.md) · [The green retry](../flaky.md)
+[Testability](../concepts/testability.md) · [What can we test without a GPU?](headless.md) · [Console labs](console-lab.md) · [The green retry](../flaky.md)
 
 <!-- AUTHOR NOTES: Invented account lifecycle. Distinguish server-side state from installed state and human familiarity. Never assume permission to create, reset or recycle platform identities. -->
