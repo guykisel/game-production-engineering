@@ -9,6 +9,8 @@ tags: [Reference, Collaboration, Operations]
 
 A job ad tells you what an employer chose to ask for. It can’t tell you what interrupted the person doing the job last Tuesday. Use these examples to ask better questions about [the role](../role/index.md).
 
+[Compare build, CI, DevOps, tools and release work across companies](jobs.md)
+
 ## Six titles containing “build”
 
 A snapshot of [Riot Games’ public listings](https://www.riotgames.com/en/work-with-us#search=build) on December 24, 2026. These are four comparisons within one employer, not six independent accounts of industry practice. Listings can expire.

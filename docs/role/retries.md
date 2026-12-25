@@ -27,9 +27,9 @@ For a top-ten report, state what you sorted by, show the denominators and link t
 
 ## Make the next action obvious
 
-> Party creation timed out on 20 of 100 requests. Eighteen retries passed, but we can’t tell whether they joined an existing party. Could the harness owner record created versus reused in the next run? QA needs that distinction to assess first-time play.
+> Party creation timed out on 20 of 100 requests. Eighteen passed on retry. Can the services team compare the first attempts with the service logs? Here are three request IDs and the times QA observed the timeout.
 
-That’s a small improvement you can demonstrate: can QA tell which path ran without calling you? Review the next report with the services team to see whether timeouts continue. Don’t page someone for every recovered attempt. Escalate promptly if the first failure points to harm the retry could hide.
+If the service had already created the party, repeating the request could have side effects. Agree on how to tell what completed before changing the retry policy. Don’t page someone for every recovered attempt. Escalate promptly if the first failure points to harm the retry could hide.
 
 Retries can increase load or repeat side effects. A new attempt on a clean worker can [erase the conditions that exposed a defect](../flaky.md). If it doesn’t establish the required result, don’t count it as proof.
 

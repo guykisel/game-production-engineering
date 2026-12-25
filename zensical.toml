@@ -22,6 +22,8 @@ nav = [
   ] },
   { "The discipline and the job" = [
     "role/index.md",
+    "role/mandate.md",
+    "role/friction.md",
     "role/hiring.md",
     "role/operations.md",
     "role/authority.md",
@@ -34,6 +36,7 @@ nav = [
   "topics.md",
   { "Source trails" = [
     "sources/index.md",
+    "sources/jobs.md",
     "sources/discipline.md",
     "sources/judgment.md",
     "sources/builds.md",
@@ -218,6 +221,7 @@ nav = [
       "preflight.md",
       "rule.md",
       "validation.md",
+      "agent-impact.md",
       "agent-feedback.md",
       "automation.md",
       "delivery.md",

@@ -9,6 +9,10 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 
 [What does a game production engineer do?](role/index.md) · [Writing a job description](role/hiring.md)
 
+- **Evaluating AI tools?** [When does faster coding mean earlier feedback from players?](agent-impact.md)
+- **Leading an engineering team?** [Agree on what to investigate before a problem becomes urgent.](role/mandate.md)
+- **Working on the pipeline?** [Find the work people are doing to keep it running.](role/friction.md)
+
 ## Start with your situation
 
 | Reader’s situation | Entry point |

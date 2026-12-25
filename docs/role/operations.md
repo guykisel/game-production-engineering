@@ -32,4 +32,6 @@ An SDK changes its warning format. The parser stops identifying the affected fil
 
 If only incidents and funded projects get time, where will that fix come from? Review repeat requests with the people on support. Pick one small change and check whether the next person can resolve the problem unaided.
 
+[Plan for discovery](mandate.md) · [How on-time delivery can hide a growing problem](friction.md)
+
 [Set a service objective](../concepts/slo.md) · [Plan coverage](../practice/cover.md) · [Recovery versus prevention](../toil.md) · [SRE sources and limits](../sources/discipline.md)

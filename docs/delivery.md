@@ -23,6 +23,7 @@ Follow a sample of changes through to the playable version. Count attempts separ
 
 ## Related questions
 
+- [When does saving thirty minutes buy two hours of earlier feedback?](agent-impact.md)
 - [AI wrote the fix. How does it know it worked?](agent-feedback.md)
 - [Can a faster build leave throughput unchanged?](flow.md)
 - [When should we stop optimizing?](margin.md)

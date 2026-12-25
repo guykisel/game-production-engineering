@@ -10,6 +10,7 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 | Reader’s situation | Entry point |
 | --- | --- |
 | Something broke. Everyone’s upset. | [Coordinate the response and send a first update](practice/incident.md) |
+| The build is green but it crashes on launch. | [Find out what actually ran](role/index.md) |
 | The dashboard is green but QA is stuck. | [Follow one change across the handoffs](game/distributed-dependencies.md) |
 | I can describe the symptom but don’t know what to check. | [Start with the symptom](cases.md#what-can-i-check-first) |
 | We restored service. What now? | [Check what’s still broken and learn from the incident](practice/after.md) |
@@ -39,6 +40,8 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 | We’ve spent the whole meeting on one small detail. | [Check which decision the detail changes](concepts/traps.md#where-did-the-meeting-go) |
 | Is the data enough to make the call? | [Separate evidence from a judgment about risk](practice/evidence.md#is-data-enough) |
 | Our R&D project is going to real players. Are we ready? | [Rehearse the first release and the next one](practice/launch.md) |
+| Our agents write code faster. Does it change when we can play? | [Check what happened to the next playtest](agent-impact.md) |
+| We keep meeting deadlines, but it’s taking more effort. | [Look at the work behind the result](role/friction.md) |
 | I want to know where we stand. | [Assess one production capability](maturity.md) |
 | I need to choose what to improve next. | [Compare options and record a decision](decision.md) |
 | I have to make the case for engineering time. | [Find the break-even point](value.md) |
@@ -48,6 +51,7 @@ You don’t need to know whether you have a build problem, a scheduling problem 
 
 - [What does a game production engineer do?](role/index.md)
 - [I’m writing a job description. Which skills matter?](role/hiring.md)
+- [How much room should we leave for investigation?](role/mandate.md)
 - [Support keeps interrupting projects. How do I plan for both?](role/operations.md)
 - [I need to raise the alarm. Is it my call to act?](role/authority.md)
 

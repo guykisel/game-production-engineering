@@ -7,6 +7,7 @@ Start with a question. Follow it into a paper, a game team’s account, a disagr
 
 ## The discipline and the job
 
+- [Build, CI, DevOps, tools and release jobs across companies](jobs.md)
 - [Read public job descriptions alongside operational guidance](discipline.md)
 - [Essays to disagree with](judgment.md)
 

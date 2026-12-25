@@ -23,6 +23,7 @@ A passing patch, a developer finishing earlier and a playable change reaching QA
 
 ## In the guide
 
+- [Did faster coding agents get the game in front of players sooner?](../agent-impact.md)
 - [AI wrote the fix. How does it know it worked?](../agent-feedback.md)
 - [Do more edits turn into more playable changes?](../delivery.md)
 - [Who checks the validator?](../validation.md)

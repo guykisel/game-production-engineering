@@ -7,28 +7,27 @@ tags: [Explainer, Collaboration, Operations]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-“The build went green on retry. Can we use it for the playtest?”
+“The build is green but it crashes on launch!”
 
-Did the build fail, or did a test fail after the package was ready? Did the retry test the same package? And what are you hoping to learn at the playtest?
+What went green? Did the build job produce a package, or did it also install and launch that package on the kind of machine QA is using? Are we even looking at the same version?
 
-Suppose it’s 1:40. Twelve people are meeting at 2 to try the opening ten minutes of a co-op game. The engineer finds that the first attempt to create a party timed out. The second attempt joined a party that already existed.
+Suppose twelve people are about to try a new level. QA confirms the package ID. The job compiled the game and packaged it successfully. It never started the game.
 
-**The retry skipped the thing the group came to test.**
+The engineer tries the package on a clean test machine and sees the same crash. The startup log names a missing library. It’s already installed on the programmers’ machines along with their development tools. The team left it out of the installer.
 
-The engineer calls QA. “We can get people into a match. We don’t know whether two new players can start one. Can we try that on two fresh accounts now, before everyone arrives?”
-
-That’s enough to make the next twenty minutes useful. It’s also where a job description that says “keep the builds green” runs out.
+Now there are two decisions. Can the group use yesterday’s build? Only if it contains the level they came to try. And how will the team know the installer is fixed? Try the corrected package on a clean machine before sending it to the group.
 
 ## What happens tomorrow?
 
-The engineer changes the report to show whether a party was created or reused. They ask the services team to help trace the timeout. They check how often the retry concealed a different path and whether other projects use the same test harness.
+The engineer adds a check that installs the package on a fresh test machine and starts the game. The report now distinguishes “packaged” from “reached the main menu.” That won’t tell anyone whether the level is fun. It gives the people who can answer that question a better chance to spend the afternoon playing it.
 
-A week later, QA can tell which path ran without asking for help. The timeout might still be under investigation. Both facts belong in the update.
+**Game production engineers build, operate and improve the systems people use to make, test and deliver games.** If the team designs cars, think of the people who design, run and maintain the [factory and the robots on the assembly line](../factory.md). The idea is to leave artists more time to make art and designers more chances to try an idea.
 
-**Game production engineers build, operate and improve the systems people use to make, test and deliver games.** In this example the most useful change was giving QA a trustworthy answer. On another day it might be recovering a build service before the next shift starts.
+Sometimes the job starts before anyone asks for help. [What are people quietly doing to keep the playtest on schedule?](friction.md)
 
 ## Which part of the job are you trying to explain?
 
+- **Working together:** [Agree on the outcome and the limits of an investigation](mandate.md).
 - **Hiring:** [Write the job description](hiring.md) around the work your team needs covered.
 - **Planning:** [Make room for support and small fixes](operations.md) alongside project work.
 - **Judgment:** [Raise the alarm and know when to act](authority.md), even when someone else makes the decision.
