@@ -7,7 +7,7 @@ tags: [Explainer, Builds, Capacity]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
-A build farm assigns jobs to machines called workers. A job might need a particular toolchain, target SDK, operating system or amount of memory. Only a subset of the farm can run it.
+A build farm assigns [jobs](../terms/build.md) to machines called workers. A job might need a particular toolchain, target SDK, operating system or amount of memory. Only a subset of the farm can run it.
 
 Imagine ten workers. Eight can compile desktop code. The remaining two are the only ones set up to cook for a second target. When those two are busy, another cook waits even if all eight desktop workers are idle.
 
@@ -15,7 +15,11 @@ For a useful capacity chart, start with a waiting job. Count workers eligible to
 
 For sizing a pool, use the [workload](../terms/workload.md) of the jobs it can run rather than [team size](../terms/size.md).
 
+[How much work is one build?](fan-out.md)
+
 ## Foundations
+
+[Distributed farms](distributed.md) · [Perforce topology](perforce.md) · [What to measure](indicators.md)
 
 [Queueing and utilization](../concepts/queueing.md) · [Critical path](../concepts/critical-path.md) · [Build caches](../concepts/cache.md)
 
@@ -25,6 +29,8 @@ For sizing a pool, use the [workload](../terms/workload.md) of the jobs it can r
 - [Bazel trace profiles](https://bazel.build/advanced/performance/json-trace-profile)
 
 ## Worked examples
+
+[Why the Mac pool takes all afternoon to catch up](../capacity-ceiling.md)
 
 [Would another build worker save this playtest?](../workers.md) · [Why can a build queue grow before the farm is full?](../queue.md) · [Which work actually controls the finish time?](../path.md)
 

@@ -15,6 +15,8 @@ Suppose a gameplay module starts calling a helper that only exists in the editor
 
 When someone reports that “the build passed,” ask for the target name alongside the revision.
 
+[How much work is one build?](fan-out.md)
+
 ## Foundations
 
 [Build targets and dependency graphs](../concepts/build-graph.md) · [Version control](../concepts/version-control.md)

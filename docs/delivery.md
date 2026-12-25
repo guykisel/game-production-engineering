@@ -15,6 +15,8 @@ Follow a sample of changes through to the playable version. Count attempts separ
 
 ## Background
 
+[No Silver Bullet](concepts/no-silver-bullet.md) · [Moving the bottleneck](bottleneck.md)
+
 [Integrating game changes](game/integration.md) · [Game build farms](game/build-farms.md) · [Little’s law](concepts/little.md)
 
 ## Related questions

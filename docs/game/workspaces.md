@@ -19,6 +19,8 @@ A directory name like `Cache` isn’t proof that every file inside is disposable
 
 ## Foundations
 
+[Distributing the toolchain](toolchains.md) · [Vendoring and pinning](../terms/toolchains.md)
+
 [Version control](../concepts/version-control.md) · [Build caches](../concepts/cache.md)
 
 ## Further reading

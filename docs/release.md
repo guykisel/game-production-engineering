@@ -17,6 +17,8 @@ A [prototype](terms/phase.md) can test one client. A [release](terms/release.md)
 
 ## Background
 
+[Crossplay](crossplay.md) · [Staged rollouts](rollout.md)
+
 [Packaging and installing a game](game/packaging.md) · [Integrating game changes](game/integration.md) · [Continuous delivery and deployment](concepts/cd.md)
 
 ## Related questions

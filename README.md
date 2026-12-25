@@ -21,6 +21,8 @@ Start with concrete facts. Explain how they combine in game production, then sho
 - [Worked examples](docs/cases.md): decisions illustrated with hypothetical cases.
 - [Browse by topic](docs/topics.md): follow a subject across layers without a required reading order.
 
+For a worked reading path, start with [Goodhart’s law](docs/concepts/goodharts-law.md), [measure a build farm](docs/game/indicators.md) and then [turn it off on paper](docs/shutdown.md).
+
 See the [knowledge map and editorial guide](GRAPH.md) for page types, examples and evidence standards. [Small corrections](CONTRIBUTING.md) don’t require a new article.
 
 ## Write a page

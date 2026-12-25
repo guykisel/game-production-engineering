@@ -19,8 +19,14 @@ All seven descriptions could apply to **one hypothetical project at the same tim
 
 ## Find a term
 
-- [Build, build run, artifact and package](build.md)
+- [Build, local and remote builds, CI jobs, artifacts and packages](build.md)
 - [Game DevOps and game production engineering](../scope.md)
+- [Build engineer and related roles](../terms/roles.md)
+- [Linter, formatter, autofix and gate](lint.md)
+- [Build failure, rejection and escape](../terms/failure.md)
+- [Vendoring, pinning and provisioning](../terms/toolchains.md)
+- [Code, content and data-only updates](../terms/updates.md)
+- [Download, install and patch sizes](../terms/downloads.md)
 - [AAA, AA, indie, team and headcount](size.md)
 - [Live service, GaaS, LiveOps, updates and premium games](operations.md)
 - [Offline, online-only, multiplayer and always-online](connectivity.md)

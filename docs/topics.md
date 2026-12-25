@@ -21,6 +21,18 @@ Each row follows one subject across the guide. Start wherever the material is us
 | Economics | [Marginal analysis](concepts/marginal.md) | [Pipeline operations](game/operations.md) | [Break-even analysis](value.md) |
 | AI | [Static analysis](concepts/static.md) | [Integration](game/integration.md) | [Agent feedback](agent-feedback.md) |
 
+## More routes through the guide
+
+| Topic | Established concept | Game system | Application |
+| --- | --- | --- | --- |
+| Systems | [Enabling systems](concepts/enabling-systems.md) | [Pipeline customers](game/customers.md) | [The arrows between the boxes](arrows.md) |
+| Collaboration | [Critical path](concepts/critical-path.md) | [Partner workspaces](game/partners.md) | [Time zones](handoff.md) |
+| Supply chain | [Provenance](concepts/provenance.md) | [Third-party dependencies](game/supply-chain.md) | [What belongs in the package?](game/selection.md) |
+| Capacity | [Constraints](concepts/constraints.md) | [Distributed workers](game/distributed.md) | [Moving the bottleneck](bottleneck.md) |
+| Measurement | [Goodhart’s law](concepts/goodharts-law.md) | [Build farm indicators](game/indicators.md) | [The farm is off](shutdown.md) |
+| Economics | [Unit cost](concepts/unit-cost.md) | [Operating a pipeline](game/operations.md) | [Cost cutting](cost-cutting.md) |
+| Delivery | [Download sizes](terms/downloads.md) | [Player delivery](game/player-delivery.md) | [Patch amplification](patch-size.md) |
+
 ## Page types
 
 - **Reference:** a brief definition with sources for further reading.

@@ -15,6 +15,8 @@ For contrast, a fixed 27-minute job arriving exactly every 30 minutes also gives
 
 ![Mean time including waiting is 60, 120 and 300 minutes at 50%, 75% and 90% utilization in this model.](figures/queue.svg)
 
+For sustained demand at or above capacity, the steady-state calculation no longer applies. [Follow a two-Mac pool through a busy morning](capacity-ceiling.md).
+
 ## Background
 
 [Game build farms](game/build-farms.md) · [Queueing and utilization](concepts/queueing.md)

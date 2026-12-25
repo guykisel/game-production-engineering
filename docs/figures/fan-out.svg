@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img" aria-labelledby="t d">
+<title id="t">A single CI job can keep a hundred cores busy</title><desc id="d">The target branches into independent compile actions. Up to a hundred run simultaneously, with twelve waves in the example. The linker waits for all required outputs.</desc>
+<rect width="720" height="366" rx="12" fill="#fbfaf6"/>
+<g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="19">
+<text x="28" y="36" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / INSIDE ONE CI JOB</text>
+<text x="28" y="77" font-size="28" font-weight="700">One target, 1,200 compile actions</text>
+<g stroke="#526c78" stroke-width="2" fill="none">
+<path d="M153 204L244 120H476L567 204M153 204L244 176H476L567 204M153 204L244 232H476L567 204M153 204L244 288H476L567 204"/>
+</g>
+<g fill="#193042"><rect x="24" y="173" width="130" height="62" rx="6"/><rect x="566" y="173" width="130" height="62" rx="6"/></g>
+<g fill="#08675f"><rect x="242" y="99" width="236" height="42" rx="5"/><rect x="242" y="155" width="236" height="42" rx="5"/><rect x="242" y="267" width="236" height="42" rx="5"/></g>
+<rect x="242" y="211" width="236" height="42" rx="5" fill="#e5eeeb"/>
+<g text-anchor="middle"><g fill="white" font-weight="600"><text x="89" y="211">Target</text><text x="631" y="211">Link</text><text x="360" y="127">Compile 1</text><text x="360" y="183">Compile 2</text><text x="360" y="295">Compile 1,200</text></g><text x="360" y="239">1,197 other actions</text><text x="360" y="343">100 at a time · 12 waves · every output required</text></g></g></svg>

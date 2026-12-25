@@ -7,7 +7,6 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 
 ## Playtests and feedback
 
-- [The Game Studio as a Factory](factory.md)
 - [What counts as a successful playtest build?](playtest.md)
 - [Where does the feedback loop actually end?](loop.md)
 - [Can a faster build leave throughput unchanged?](flow.md)
@@ -43,11 +42,43 @@ These are hypothetical cases. The numbers illustrate a mechanism or a decision, 
 
 ## Verification and agents
 
+- [But the build will catch that](build-will-catch-it.md)
 - [What can we know before the build?](preflight.md)
 - [Can this icon ship on the target?](rule.md)
 - [Who checks the validator?](validation.md)
 - [AI wrote the fix. How does it know it worked?](agent-feedback.md)
 - [When should an agent’s advice become a rule?](automation.md)
 - [Do more edits turn into more playable changes?](delivery.md)
+
+## Flow and distributed work
+
+- [Why is the build so slow after lunch?](capacity-ceiling.md)
+- [We’re Just Moving the Bottleneck](bottleneck.md)
+- [When do a hundred new workers become useful?](elastic.md)
+- [Why did a five-minute fix take a day?](handoff.md)
+
+## Measuring failures
+
+- [How to eliminate build failures](shutdown.md)
+- [Did the build get worse when failures went up?](failure-rate.md)
+- [Why did the suite get flakier if no test changed?](suite.md)
+- [Can the dashboard improve while the work gets worse?](metrics-test.md)
+
+## Cost transfers
+
+- [What’s the return on cutting the build farm budget?](cost-cutting.md)
+- [Who paid for the faster package?](cost-transfer.md)
+
+## Reaching the player
+
+- [Can friends still play together on patch day?](crossplay.md)
+- [Is a staged rollout an A/B test?](rollout.md)
+- [How big is a one-megabyte change?](patch-size.md)
+
+## Viewpoints
+
+- [The Game Studio as a Factory](factory.md)
+- [The Arrows Between the Boxes](arrows.md)
+- [The Live Service Behind Your Live Service Game](service-behind.md)
 
 <!-- AUTHOR NOTES: Optional paths for readers who already know the underlying systems. -->

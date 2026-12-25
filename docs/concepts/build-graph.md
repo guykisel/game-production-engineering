@@ -9,6 +9,8 @@ tags: [Reference, Builds]
 
 A target names something to build. A dependency edge records a prerequisite. A graph of declared dependencies can miss inputs that the tools actually read.
 
+A graph can [fan out](../game/fan-out.md) into many actions that are ready together, then converge on a step that needs all their outputs.
+
 ## References
 
 - [CMake, Buildsystem](https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html)

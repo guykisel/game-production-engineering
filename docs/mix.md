@@ -17,6 +17,8 @@ Did a change safely move more work onto the quick path? Or did full builds stop 
 
 ## Background
 
+[Goal, question, metric](concepts/measurement.md) · [When a failure rate rises](failure-rate.md)
+
 [Game build farms](game/build-farms.md) · [Simpson’s paradox](concepts/mix.md)
 
 ## Related questions

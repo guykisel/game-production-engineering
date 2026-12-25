@@ -17,6 +17,8 @@ Which version did they run? A package identifier recorded at launch answers a di
 
 ## Foundations
 
+[Release channels](releases.md) · [Player delivery](player-delivery.md)
+
 [Build targets and dependency graphs](../concepts/build-graph.md) · [Continuous delivery and deployment](../concepts/cd.md)
 
 ## Further reading

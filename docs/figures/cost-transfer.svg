@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" width="720" height="412" role="img" aria-labelledby="t d">
+  <title id="t">What would offset a $200,000 annual saving?</title>
+  <desc id="d">For 500 people over 220 days at 100 dollars per productive hour, the threshold is about 65 seconds of lost productive time per person per day. This is not payroll savings.</desc>
+  <rect width="720" height="412" rx="12" fill="#fbfaf6"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#193042">
+    <text x="28" y="38" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / 500 PEOPLE × 220 DAYS × $100 PER HOUR</text>
+    <text x="28" y="80" font-size="27" font-weight="700">Annual value of displaced work</text>
+    <text x="28" y="118" font-size="18">Time lost per person per day</text>
+    <text x="350" y="118" fill="#ad4822" font-size="18" font-weight="700">$200,000 saved</text>
+    <path d="M138 139v183" stroke="#193042"/>
+    <g fill="#08675f">
+      <rect x="138" y="150" width="114.58" height="36"/>
+      <rect x="138" y="215" width="229.17" height="36"/>
+      <rect x="138" y="280" width="458.33" height="36"/>
+    </g>
+    <text x="28" y="175">30 sec</text><text x="28" y="240">1 min</text><text x="28" y="305">2 min</text>
+    <g font-weight="600"><text x="264" y="175">$92k</text><text x="406" y="240">$183k</text><text x="607" y="305">$367k</text></g>
+    <path d="M388 128v208" stroke="#fbfaf6" stroke-width="6"/>
+    <path d="M388 128v208" stroke="#ad4822" stroke-width="3" stroke-dasharray="7 5"/>
+    <text x="28" y="366" font-weight="700">Break-even: about 65 seconds per person per day.</text>
+    <text x="28" y="394" font-size="17">Value of productive time, not a change in payroll. Rounded to nearest $1,000.</text>
+  </g>
+</svg>

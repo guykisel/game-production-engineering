@@ -20,6 +20,12 @@ flowchart LR
     ci[Continuous integration] --> checks[Integrating game changes]
     checks --> gate[Blocking a change]
     precision[Precision and recall] --> gate
+    goal[Goal Question Metric] --> service[Build farm indicators]
+    service --> off[Farm shutdown]
+    cost[Unit cost] --> farm
+    farm --> spend[Cutting the budget]
+    limits[Constraints] --> farm
+    farm --> bottleneck[Moving the bottleneck]
 ```
 
 ## Adding material
@@ -67,6 +73,10 @@ tags: [Worked example, Capacity, Playtesting]
 ```
 
 Use the [topic guide](docs/topics.md) for existing labels. Leave navigation pages untagged. Classify the main contribution, not every paragraph: recommendations in a worked example don’t make it a viewpoint. Mark hypotheses, evidence and recommendations where they appear. Draft status belongs in the separate warning.
+
+## Reviewing a metric or cost claim
+
+Name the customer, decision, population, denominator, time window and counterexample. Would shutting down the service improve the number? Would a stronger check look worse? Separate an observed job status from the result the user needed. Keep avoided spending, machine time, active human effort and elapsed delay in their own units. Explain what would change the recommendation.
 
 ## Resolving conflicting terminology
 

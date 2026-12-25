@@ -9,7 +9,7 @@ tags: [Worked example, Playtesting, Measurement]
 
 Two edits go into one build. The build produces two packages. One package fails a check and gets rebuilt. A device launches one of the three outputs.
 
-A build number alone can’t tell you what the group played. Keep enough information to follow the chain backwards:
+A [build number](terms/build.md) alone can’t tell you what the group played. Keep enough information to follow the chain backwards:
 
 **Launch → package → target and attempt → input revision → included edits.**
 

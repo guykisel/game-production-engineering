@@ -1,0 +1,26 @@
+---
+tags: [Explainer, Delivery, Operations]
+---
+
+# Releases across platforms and regions
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+A release candidate can be ready for one channel while another is still awaiting review. Track each supported combination separately: a PC storefront, Android, iOS, Xbox, PlayStation and Switch can each have different tools, packaging, signing, review and delivery steps.
+
+For each channel, distinguish:
+
+1. **Built:** the intended package exists.
+2. **Cleared:** applicable checks and approvals are complete.
+3. **Available:** an eligible player can obtain it.
+4. **Installed:** the player’s device has it.
+5. **Active:** the player can use the change.
+
+These are questions, not always a sequence. A server-side change might activate without a client update. Preloaded content can sit on a device for weeks.
+
+Language, territory, publisher, rating and geographic availability aren’t interchangeable. A translated string may use the same package everywhere. A region-specific partner integration may need its own build. Track the combinations that actually exist and who confirms each requirement.
+
+[Release states](../terms/release.md) · [Data-only updates](../terms/updates.md) · [Crossplay](../crossplay.md) · [Rollout versus experiment](../rollout.md)
+
+<!-- AUTHOR NOTES: Do not publish private certification details or assume a particular platform cadence. Verify public requirements for the actual product and region. -->

@@ -23,13 +23,34 @@ The goal is to collect what practitioners can broadly agree on, explain where pr
 | [Playtest builds](game/playtests.md) | The version and scenario a session needs |
 | [Operating a game pipeline](game/operations.md) | Reliability, ownership and deadlines |
 
+[How much work is one build?](game/fan-out.md) One CI job, a hundred busy cores.
+
+## Working across teams
+
+- [Who uses the pipeline?](game/customers.md) · [Roles and responsibilities](terms/roles.md) · [Measuring the service](game/indicators.md)
+- [Distributed workers](game/distributed.md) · [Perforce topology](game/perforce.md) · [Toolchain distribution](game/toolchains.md)
+- [Partner access](game/partners.md) · [External dependencies](game/supply-chain.md)
+
+## Reaching the player
+
+- [Choosing content for an artifact](game/selection.md) · [Platform and regional releases](game/releases.md) · [Getting updates onto devices](game/player-delivery.md)
+
 ## Reference catalog
 
-[Definitions and external sources](concepts/index.md) for established concepts such as [continuous integration](concepts/ci.md), [queueing](concepts/queueing.md) and [Little’s law](concepts/little.md).
+[Laws and rules of thumb](concepts/index.md#laws-and-rules-of-thumb) · [Definitions and external sources](concepts/index.md) for established concepts such as [continuous integration](concepts/ci.md), [queueing](concepts/queueing.md) and [Little’s law](concepts/little.md).
 
 ## Worked examples
 
 [Browse the cases](cases.md) for hypothetical situations where the details change the decision. The numbers are illustrative throughout.
+
+- [Why is the build so slow after lunch?](capacity-ceiling.md)
+- [We’re Just Moving the Bottleneck](bottleneck.md)
+- [How to eliminate build failures](shutdown.md)
+- [What’s the return on cutting the build farm budget?](cost-cutting.md)
+
+## Viewpoints
+
+[The Game Studio as a Factory](factory.md) · [The Arrows Between the Boxes](arrows.md) · [The Live Service Behind Your Live Service Game](service-behind.md)
 
 Independent working draft. This guide does not speak for any employer.
 

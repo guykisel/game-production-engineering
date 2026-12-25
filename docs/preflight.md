@@ -19,6 +19,7 @@ Keep **known conflict**, **no conflict found** and **missing evidence** distinct
 
 ## Related questions
 
+- [But the build will catch that](build-will-catch-it.md)
 - [Can this icon ship on the target?](rule.md)
 - [Who checks the validator?](validation.md)
 - [AI wrote the fix. How does it know it worked?](agent-feedback.md)

@@ -23,6 +23,8 @@ For a networked session, record the [connectivity requirements](../terms/connect
 
 ## Foundations
 
+[Verification and validation](../concepts/verification.md) · [Pipeline customers](customers.md)
+
 [Distributed traces](../concepts/traces.md) · [Service level objectives](../concepts/slo.md)
 
 ## Further reading

@@ -17,6 +17,8 @@ Give the agent the cheapest check that can answer the question at hand. Ask it t
 
 ## Background
 
+[Verification and validation](concepts/verification.md)
+
 [Integrating game changes](game/integration.md) · [Playtest builds](game/playtests.md) · [Static analysis](concepts/static.md)
 
 ## Related questions

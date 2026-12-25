@@ -15,7 +15,7 @@ Start with what practitioners using different tools can broadly agree on. Where 
 
 ## Where we draw the boundary
 
-[DevOps](https://learn.microsoft.com/en-us/devops/what-is-devops) connects development and operations. The [Game DevOps community’s description](https://github.com/Game-DevOps/readme) includes build and test automation, version control, tools and infrastructure. We use **game production engineering** to put the whole process of making, testing and delivering a change in view. These names overlap. Neither implies a particular job title or department.
+[DevOps](https://learn.microsoft.com/en-us/devops/what-is-devops) connects development and operations. Here, **game DevOps** includes build and test automation, version control, tools and infrastructure. We use **game production engineering** to put the whole process of making, testing and delivering a change in view. These names overlap. Neither implies a particular [job title or department](terms/roles.md).
 
 - How an artist gets a revised texture into a playable build belongs here. How to paint that texture belongs elsewhere.
 - How a team verifies a live event before enabling it belongs here. Designing the game economy is a different subject.

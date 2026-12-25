@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 306" width="720" height="306" role="img" aria-labelledby="t d">
+<title id="t">One check-in, two platforms</title><desc id="d">PC starts immediately and finishes in five minutes. The iOS job waits sixty minutes and runs for ten. Both are ready seventy minutes after check-in.</desc>
+<rect width="720" height="306" rx="12" fill="#fbfaf6"/>
+<g fill="#193042" font-family="Segoe UI, Arial, sans-serif" font-size="20">
+<text x="28" y="36" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / ONE CHECK-IN AT 2 P.M.</text>
+<text x="28" y="76" font-size="28" font-weight="700">Ten minutes of work. Seventy minutes to get it.</text>
+<path d="M108 98V245M588 98V245M668 98V245" stroke="#abb8b6" stroke-dasharray="4 3"/>
+<rect x="108" y="111" width="40" height="46" rx="3" fill="#08675f"/><rect x="108" y="181" width="480" height="46" rx="3" fill="#ad4822"/><rect x="588" y="181" width="80" height="46" rx="3" fill="#08675f"/>
+<text x="28" y="141">PC</text><text x="28" y="211">iOS</text><text x="163" y="141">Ready at 2:05</text>
+<g text-anchor="middle"><g fill="white" font-weight="600"><text x="348" y="211">Waiting for a Mac · 60 min</text><text x="628" y="211" font-size="18">10 min</text></g><text x="108" y="271">2:00</text><text x="588" y="271">3:00</text><text x="668" y="271">3:10</text></g></g></svg>

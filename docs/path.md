@@ -17,6 +17,8 @@ There’s one assumption worth checking: does the compile compete with the cook 
 
 ## Background
 
+[Amdahl’s law](concepts/amdahls-law.md) · [Bottlenecks and constraints](concepts/constraints.md)
+
 [Game code builds](game/code-builds.md) · [Game content builds and cooks](game/content-builds.md) · [Critical path](concepts/critical-path.md)
 
 ## Related questions

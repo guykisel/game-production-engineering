@@ -18,6 +18,8 @@ A missing texture and a blurry texture can start with the same source image. For
 
 ## Foundations
 
+[Content selection](selection.md) · [Code and data](../terms/updates.md)
+
 [Build targets and dependency graphs](../concepts/build-graph.md) · [Build caches](../concepts/cache.md)
 
 ## Further reading

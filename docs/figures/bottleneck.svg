@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" width="720" height="408" role="img" aria-labelledby="t d">
+  <title id="t">The limit moved from the cook to the devices</title>
+  <desc id="d">Hourly capacities, assuming full demand. Before: cook four, test six, finish four. Faster cook: cook eight, test six, finish six. Hiding the queue alone: cook four, test six, finish four.</desc>
+  <rect width="720" height="408" rx="12" fill="#fbfaf6"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#193042">
+    <text x="28" y="38" font-size="17" font-weight="700" fill="#08675f">ILLUSTRATION / CANDIDATES PER HOUR</text>
+    <text x="28" y="79" font-size="29" font-weight="700">How many can finish both steps?</text>
+    <g text-anchor="middle" font-weight="600">
+      <text x="281" y="124">Cook</text><text x="456" y="124">Device test</text><text x="625" y="124">Can finish</text>
+    </g>
+    <g fill="#e6ebea">
+      <rect x="208" y="141" width="146" height="50" rx="5"/><rect x="383" y="141" width="146" height="50" rx="5"/>
+      <rect x="208" y="212" width="146" height="50" rx="5"/><rect x="383" y="212" width="146" height="50" rx="5"/>
+      <rect x="208" y="283" width="146" height="50" rx="5"/><rect x="383" y="283" width="146" height="50" rx="5"/>
+    </g>
+    <g fill="#ad4822">
+      <rect x="208" y="141" width="146" height="50" rx="5"/><rect x="383" y="212" width="146" height="50" rx="5"/><rect x="208" y="283" width="146" height="50" rx="5"/>
+    </g>
+    <text x="28" y="173">Original</text><text x="28" y="244">Faster cook</text><text x="28" y="315">Hidden wait only</text>
+    <g font-size="24" text-anchor="middle" font-weight="700">
+      <text x="281" y="174" fill="white">4 · limit</text><text x="456" y="174">6</text>
+      <text x="281" y="245">8</text><text x="456" y="245" fill="white">6 · limit</text>
+      <text x="281" y="316" fill="white">4 · limit</text><text x="456" y="316">6</text>
+      <g fill="#08675f" font-size="31"><text x="625" y="176">4</text><text x="625" y="247">6</text><text x="625" y="318">4</text></g>
+    </g>
+    <path d="M558 103v238M28 355H692" stroke="#bbc8c6"/>
+    <text x="28" y="386" font-size="19">The slower stage sets the limit. Only one change raises it.</text>
+  </g>
+</svg>

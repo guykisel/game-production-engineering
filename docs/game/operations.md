@@ -17,6 +17,8 @@ See also: [operating the game itself](../terms/operations.md) and [describing th
 
 ## Foundations
 
+[Measuring a build farm](indicators.md) · [The live service behind the game](../service-behind.md)
+
 [Service level objectives](../concepts/slo.md) · [Operational toil](../concepts/toil.md) · [Distributed traces](../concepts/traces.md)
 
 ## Further reading

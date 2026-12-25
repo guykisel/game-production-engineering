@@ -15,6 +15,8 @@ Write down where the person had to stop and who could unblock them. Keep the exe
 
 ## Background
 
+[Brooks’s law](concepts/brooks-law.md)
+
 [Game version control](game/version-control.md) · [Game workspaces and derived data](game/workspaces.md) · [Distributed traces](concepts/traces.md)
 
 ## Related questions

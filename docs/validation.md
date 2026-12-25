@@ -15,6 +15,8 @@ Review the false alarms with the people who would have been blocked. You might f
 
 ## Background
 
+[Rejections and escapes](terms/failure.md) · [Measuring a build farm](game/indicators.md)
+
 [Integrating game changes](game/integration.md) · [Precision and recall](concepts/precision.md)
 
 ## Related questions

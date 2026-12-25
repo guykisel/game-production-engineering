@@ -15,6 +15,8 @@ The improvement is real. People get answers earlier. Count changes consistently,
 
 ## Background
 
+[We’re Just Moving the Bottleneck](bottleneck.md)
+
 [Game build farms](game/build-farms.md) · [Integrating game changes](game/integration.md) · [Little’s law](concepts/little.md)
 
 ## Related questions

@@ -1,0 +1,20 @@
+---
+tags: [Explainer, Workspaces, Supply chain]
+---
+
+# Distributing the development toolchain
+
+> [!WARNING]
+> **Generated draft · needs rewrite**
+
+Imagine opening an older release branch to fix a crash. Today’s editor upgrades the project on load. You need the editor that went with that branch.
+
+One option is to keep permitted binaries, scripts, plugins and tools in version control alongside the inputs that select them. Another is to version a manifest and fetch the matching files from an artifact store. Either can give the developer a single sync-and-launch workflow.
+
+[Epic’s UnrealGameSync guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-game-sync-reference-guide-for-unreal-engine) describes distributing the launcher’s updates and precompiled editor archives via Perforce. The editor archives can live outside the normal development stream. [Turnkey](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-turnkey-for-your-organization-in-unreal-engine) can obtain SDKs from a configured source, subject to the platform owner’s terms.
+
+Try the old branch on a fresh, authorized machine. Record which steps needed a previously installed tool, a still-available download, an entitlement or a compatible host. An engineer’s warm workspace can hide every one of those requirements.
+
+[Vendoring and pinning](../terms/toolchains.md) · [Reproducibility](../concepts/reproducibility.md) · [P4 topology](perforce.md)
+
+<!-- AUTHOR NOTES: Contrast two projects with the same pinned versions and different distribution mechanisms. Never assume redistribution rights. -->

@@ -7,11 +7,17 @@ tags: [Viewpoint, Playtesting, Economics]
 > [!WARNING]
 > **Generated draft · needs rewrite**
 
+Imagine a factory game with no overhead view. You can see the queue at your station. Someone else can see the cloud bill. The person who knows why the conveyor stopped is asleep in another time zone. It’s very, very multiplayer.
+
+Call it *game factory engineering* if you like. The interesting question is which parts of the work you want to repeat.
+
 A designer wants to try three versions of an encounter. Every version needs the same sequence of exports, builds, installs and resets. That’s the part of a game studio that looks like a factory.
 
 The analogy breaks down when you count what came out. Three builds might let the designer rule out two ideas. Or they might be three attempts to get the first idea onto a device. Only the first group got to compare anything.
 
 Pick one repeated handoff. If it took half as long, what else could someone try?
+
+[The arrows between the boxes](arrows.md) · [Who paid for the faster package?](cost-transfer.md)
 
 ## Background
 
