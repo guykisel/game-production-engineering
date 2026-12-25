@@ -56,6 +56,7 @@ A synthesis essay is a route through existing material, not a gate to it. A read
 - Distinguish an observation from a model, a hypothetical example and a judgment. State what would change the answer. A worked example can establish a possibility without estimating how often it happens.
 - For an investment argument, compare the next change with an alternative, including doing nothing. Count maintenance, operation and displaced work. For an engineering change, say what to measure and what could get worse.
 - Prefer a concrete puzzle over a claim about what an entire industry gets wrong. Use plain language, preserve each author’s voice and stop when the point is clear. A figure should explain a distinction the reader might otherwise miss.
+- Treat practitioner observations as research leads. Look for independent public engineering reports, talks, incident reviews and issue discussions that document the same mechanism. Cite what happened, the setting and any relevant follow-up. Distinguish a reported symptom from a verified cause, and a documented case from a prevalence claim. Several retellings of one incident are one example.
 - Use public sources or independently invented examples. Never disguise a workplace incident or imply employer endorsement. The entire repository is public, including comments, pull requests and history.
 
 ## Project context

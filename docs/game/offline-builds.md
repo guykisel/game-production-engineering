@@ -17,6 +17,8 @@ Imagine a reporting service that creates a fresh Python environment for each job
 
 An internal repository can help. But an [Artifactory remote repository](https://docs.jfrog.com/artifactory/docs/remote-repositories) is a caching proxy. It fetches artifacts on demand. Yesterday’s successful run might tell you nothing about the first request for a new platform’s package.
 
+A public example from another ecosystem: [npm’s account of the 2016 left-pad incident](https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm) describes installation failures several dependencies away from the unpublished package. Projects didn’t have to name it directly to need it.
+
 Some dependencies aren’t downloads. A host might synchronize its clock with an external [time source](https://www.rfc-editor.org/rfc/rfc5905.html). Losing contact doesn’t instantly make the clock wrong. Ask how long the service can meet its time requirements and what happens on a fresh start.
 
 ## Two questions worth asking separately

@@ -19,6 +19,8 @@ It depends on where the test lives.
 
 If yesterday’s client already reported the door state, an external assertion could use that report. If only the server reported it, rewriting the runner won’t produce the missing observation.
 
+[Riot describes an external Python harness](https://www.riotgames.com/en/news/automated-testing-league-legends) that used interfaces built into the client and server. The team separated workspace setup from the test so the same test could run locally and on the farm.
+
 ## How will someone review the change?
 
 [Unreal functional tests](https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine) can use a Functional Test Actor and Blueprint logic. You can version the asset. An ordinary text diff of the binary asset won’t show a reviewer that the assertion still reads the server’s door.

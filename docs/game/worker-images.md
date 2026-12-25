@@ -11,6 +11,8 @@ tags: [Explainer, Builds, Capacity, Operations]
 
 Take a historical example from [Apple’s Xcode requirements](https://developer.apple.com/xcode/system-requirements). Xcode 16.3 supported macOS Sequoia 15.2. Xcode 16.4 required at least 15.3. Even that small change in the tool version could put a working machine outside the supported range.
 
+Checking the Xcode version alone can miss another dependency. In [a public runner-image report](https://github.com/actions/runner-images/issues/13014), a build on image `20250912.392` found Xcode 26 but couldn’t run the Metal compiler. That’s a reason to compile a representative shader when qualifying an image, not a claim about today’s runners.
+
 ## Can we still make the machine?
 
 A **worker image** is a starting point for new machines. There’s a build process for that image, too. For example, [Packer’s Amazon EBS builder](https://developer.hashicorp.com/packer/integrations/hashicorp/amazon/latest/components/builder/ebs) can produce an Amazon Machine Image (AMI). [Validating a Packer template](https://developer.hashicorp.com/packer/docs/commands/validate) doesn’t establish that the resulting worker can run a job.
