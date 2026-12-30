@@ -11,7 +11,7 @@ A useful performance indicator should distinguish a better outcome from a change
 | Indicator improves | One possible explanation | Check alongside it |
 | --- | --- | --- |
 | Fewer failed runs | Fewer requests reached a worker | Eligible demand and unanswered requests |
-| Higher pass rate | A useful test was removed | Defects found later |
+| Higher [pass rate](game/test-reports.md#three-pass-rates-for-one-candidate "Counting only the last attempt can hide a failure and a missing device.") | A useful test was removed | Defects found later |
 | Shorter queue | People wait before admission | Request-to-answer time |
 | More jobs finished | Each change now creates more jobs | Verified changes |
 | Faster recovery | The same failure repeats | Recurrence and people interrupted |

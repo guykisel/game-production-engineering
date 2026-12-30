@@ -25,7 +25,7 @@ These are **test doubles**, substitutes for part of the system. Teams use the na
 
 **Test isolation** means keeping other runs from changing the result. A sound left in a shared queue can make the next test pass for the wrong reason. Start with a known queue and verify which request produced the observation.
 
-**Coverage** describes what the tests exercised relative to a stated set. Executing every line of the warning code doesn’t mean checking every language or audio device. Ask what would happen if the warning were silent. Which check would fail?
+**[Coverage](../concepts/coverage.md "Executing the warning code and checking the warning on every device are different claims.")** describes what the tests exercised relative to a stated set. Executing every line of the warning code doesn’t mean checking every language or audio device. Ask what would happen if the warning were silent. Which check would fail?
 
 [Test cases and levels](tests.md) · [Passing retries](../flaky.md) · [Maintaining automated checks](../game/verification-maintenance.md)
 

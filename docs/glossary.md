@@ -44,6 +44,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Contention](terms/resources.md).** Competition for a limited resource, such as memory or disk access.
 - **[Cook](game/content-builds.md).** Convert game assets into forms the target platform can use.
 - **[Coupling](terms/interfaces.md).** How much one part of a system depends on another.
+- **[Coverage](concepts/coverage.md).** How much of a named set the checks reached. Every device can appear without every upgrade being tested.
 - **[CPU](terms/resources.md).** Central processing unit. Executes instructions on one or more cores.
 - **[Critical path](concepts/critical-path.md).** A longest chain of tasks that have to finish in order, measured by time.
 
@@ -123,6 +124,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[P4V](terms/p4-shelves.md).** Perforce’s visual client for working with files and changelists.
 - **[Package](game/packaging.md).** Files put together for distribution or installation.
 - **[Packet](terms/network.md).** A unit of data carried by a network.
+- **[Pass rate](game/test-reports.md#three-pass-rates-for-one-candidate).** The share that passed. Say whether you counted attempts, cases with results or all required cases.
 - **[Patch](terms/downloads.md).** An update to an existing installation.
 - **[Path](terms/files.md).** A location such as a folder or file name relative to a starting point or root.
 - **[Percentile](terms/distributions.md).** A value describing a position within ordered observations. Check the calculation method.
@@ -151,6 +153,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Release train](game/release-trains.md).** Recurring opportunity to ship a group of changes.
 - **[Rendering](terms/rendering.md).** Producing an image from a scene.
 - **[Reproducible build](concepts/reproducibility.md).** Others can recreate the specified outputs byte for byte from the same sources, environment and instructions.
+- **[Retry](flaky.md).** Another attempt at the same task. Preserve the first result even if the next one passes.
 - **[Revision](terms/revisions.md).** A recorded state of a file or set of files.
 - **[Runner](terms/worker.md).** A system that picks up and runs automation jobs. Exact usage varies by tool.
 - **[Runtime](terms/engine.md).** The time a program runs, or software it needs to run.
@@ -162,6 +165,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Server](terms/client-server.md).** A program that provides a service to clients. Also used for the machine running it.
 - **[Shader](terms/rendering.md).** A program that can run on the GPU to help produce an image.
 - **[Shelf](terms/p4-shelves.md).** A server-side copy of pending work in P4, distinct from both current local edits and submitted revisions.
+- **[Skipped](sources/test-reports.md#when-success-includes-a-skip).** A job or case was left out. Check which tool applied the label and whether the work was required.
 - **[SLI](concepts/slo.md).** Service level indicator. A measure of the service delivered, such as the share of builds ready on time.
 - **[SLO](concepts/slo.md).** Service level objective. A target for an indicator over a stated period.
 - **[Smoke test](terms/tests.md).** A quick initial check for problems that would make further testing unproductive.

@@ -22,7 +22,7 @@ The workers’ hit rate is **undefined**, not zero. They made no requests. The s
 
 ## What would have caught it?
 
-Count eligible clean cooks at the scheduler. For each worker image, ask how many of those cooks used the expected backend. Compare regeneration time and time to a usable package. Distinguish a lookup that missed from one that failed or never happened.
+Count [eligible clean cooks](concepts/coverage.md#which-coverage-report-do-you-have "A cache server can’t count clients that never contacted it.") at the scheduler. For each worker image, ask how many of those cooks used the expected backend. Compare regeneration time and time to a usable package. Distinguish a lookup that missed from one that failed or never happened.
 
 No shared reads can also be good news. Maybe a newly prewarmed local cache served every request. Check which path supplied the data before trying to drive traffic back to the server.
 

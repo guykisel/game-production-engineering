@@ -142,7 +142,13 @@ For consistency with the existing SVGs, start with an opaque warm background `#f
 
 ### Contextual definitions
 
-Link an ambiguous term to the sense that helps the reader here. When useful, add a short Markdown link title explaining what the reader can infer or still needs to check. Compare the two uses of [build in the FAQ](docs/start.md#what-is-a-build). Keep essential information in the text for readers who never hover. Put overlapping names, contrasting examples and links to the original usages on the reference page.
+Link an ambiguous term to the sense that helps the reader here. When useful, add a short Markdown link title explaining what the reader can infer or still needs to check. Compare the two uses of [build in the FAQ](docs/start.md#what-is-a-build). Keep essential information in the text for readers who never hover. Choose the destination by the reader’s question:
+
+- Different subjects share a name: use a short [chooser](docs/terms/agent.md). Link directly to the relevant sense when it’s known.
+- Related names are easy to confuse: [compare them side by side](docs/terms/clean.md) with a case where the distinction changes the next step.
+- One idea explains several cases: [teach it once](docs/concepts/coverage.md), link simpler prerequisites and show where it applies and where it breaks.
+
+Give aliases a way in through the glossary or index. Link original usages beside the claims they support. Prefer a section over a separate page unless readers have a reason to visit it independently.
 
 ## Draft from evidence
 

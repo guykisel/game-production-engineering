@@ -21,6 +21,20 @@ Suppose a game update must load a save from the previous release on desktop and 
 
 A dashboard that keeps the last result received for each device can show two passes. The handheld failure still needs investigation. Before spending another [test kit reservation](console-lab.md), check whether the retry started, which package ran and whether its original report survived.
 
+## Three pass rates for one candidate
+
+Take a different run of the [two-device upgrade plan](../concepts/coverage.md#two-devices-and-two-saves "Two save formats on two devices make four required checks."). Both desktop upgrades pass. The newer handheld save fails, then passes on retry. Nobody runs the older handheld save.
+
+| Question | Result |
+| --- | --- |
+| How many completed attempts passed? | 3 of 4 (75%) |
+| How many checks with a result passed on their last attempt? | 3 of 3 (100%) |
+| How many required checks have a passing last attempt? | 3 of 4 (75%) |
+
+The two 75% figures agree by accident. Run the missing case and suppose it passes. Now four of five attempts passed, and four of four required checks have a passing last attempt.
+
+A useful handoff before that last run: “Both desktop upgrades passed. The newer handheld save passed on retry. The older handheld save is untested.” Run the missing case and [investigate the first failure](../flaky.md "The retry may have changed the state that triggered the failure.") separately. Whether a passing retry is acceptable depends on the release policy.
+
 ## Find where the result went missing
 
 1. **Plan.** Start with the [selected cases](test-selection.md), target packages, device requirements and save versions. A list built from received reports leaves out a worker that never reported.

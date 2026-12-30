@@ -228,6 +228,7 @@ nav = [
     ] },
     { "Evidence and measurement" = [
       "concepts/static.md",
+      "concepts/coverage.md",
       "concepts/precision.md",
       "concepts/mix.md",
       "concepts/traces.md",

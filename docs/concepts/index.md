@@ -81,6 +81,7 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 - **[Goal, question, metric](measurement.md).** Start with the decision you need to make. Use it to choose what to measure.
 - **[Goodhart’s law](goodharts-law.md).** A score can lose meaning when people optimize for it. Check what disappeared when the dashboard improved.
 - **[Simpson’s paradox](mix.md).** The overall trend can reverse the trend in each group. Split builds by workload before claiming a speedup.
+- **[Coverage](coverage.md).** Both devices and both save formats appear. Did anyone try the oldest save on the handheld?
 - **[Precision and recall](precision.md).** How many alerts were right? How many real problems did you catch? Ask both before changing a gate.
 - **[Static analysis](static.md).** Check code or data without running the game. Use it for problems you can spot before a build.
 - **[Distributed traces](traces.md).** Follow one request across services. See where time went between the build finishing and the device updating.

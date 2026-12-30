@@ -12,7 +12,7 @@ A failed build doesn’t tell you who needs to fix it. Keep the notification or 
 | --- | --- | --- |
 | “Missing sound on the final line of dialogue” | A check expected sound there. | Confirm whether the line should be voiced in this language. If silence is intentional, ask about the rule. |
 | “Couldn’t open the scene” | The check may never have examined the dialogue. | Report the scene and failed attempt. Don’t re-record the line on this evidence. |
-| “Skipped” or “waiting” | There’s no result from this check yet. | Ask whether it’s required for your review and when a result is expected. |
+| “[Skipped](../sources/test-reports.md#when-success-includes-a-skip "A skipped job may be displayed as successful without testing the game.")” or “waiting” | There’s no result from this check yet. | Ask whether it’s required for your review and when a result is expected. |
 | “Passed” | The checks that ran accepted their inputs. | If you need to judge the mix, listen to the scene in the game. |
 
 ## Who do I ask?

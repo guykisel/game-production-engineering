@@ -40,6 +40,7 @@ The [editor](terms/engine.md) can use files and tools that aren’t installed wi
 | Reader’s situation | Entry point |
 | --- | --- |
 | The test passed, but the report names an older build. | [Match the result to the installed package and attempt](game/test-reports.md) |
+| The report says 100% passed. Was every device tested? | [Compare required checks with completed attempts](game/test-reports.md#three-pass-rates-for-one-candidate) |
 | A required test never ran. | [Check selection, execution and coverage](game/verification-maintenance.md) |
 | Short builds keep delaying a longer job. | [Compare scheduling policies](game/farm-scheduling.md) |
 | A fix might miss the next patch. | [Work backwards from the release cutoff](game/release-trains.md) |

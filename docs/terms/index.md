@@ -18,6 +18,13 @@
 
 All seven descriptions could apply to **one hypothetical project at the same time**. For a question about a build queue, the last row may be enough.
 
+## Start with a word or a problem
+
+- **One word, different subjects.** Find the [agent](agent.md) in a log or the [pipeline](rendering.md#which-pipeline) behind a slowdown. If you know the term but not the field, try the [glossary](../glossary.md).
+- **Several names for related things.** Compare [runner, worker, node and executor](worker.md#what-runs-the-work) before counting how many jobs can run. Compare [clean, fresh and cold](clean.md#what-did-you-reset) before repeating a build.
+- **A number with several meanings.** Try [two devices and two saves](../concepts/coverage.md#two-devices-and-two-saves), then see how [one retry changes the pass rate](../game/test-reports.md#three-pass-rates-for-one-candidate).
+- **A problem without a name.** [Start with what happened](../start.md) or [find an idea by what you need to do](../concepts/index.md).
+
 ## When people use the same word differently
 
 Suppose a team is testing a warning before a bridge collapses. Follow the question that would change your next step.

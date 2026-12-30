@@ -15,7 +15,7 @@ Suppose a nightly test loads an [old save](../terms/serialization.md), starts a 
 1. **Confirm the starting state.** Keep a synthetic save created by the older released version. A save made by the current editor doesn’t exercise the same upgrade.
 2. **Check the outcome.** Verify that the expected character, checkpoint and earned item survived. Record whether the game migrated the save or took the recovery path.
 3. **Check the test.** In isolation, supply a copy known to trigger recovery. The migration test should reject that result even if the game remains playable. Test recovery separately.
-4. **Check that it ran.** Compare the expected versions and devices with completed cases. A missing test after a rename shouldn’t silently improve the pass rate.
+4. **Check that it ran.** Compare the expected versions and devices with completed cases. A missing test after a rename shouldn’t silently improve the [pass rate](test-reports.md#three-pass-rates-for-one-candidate "A missing case can drop out of the denominator and make every reported result look good.").
 
 If the supported upgrade path changes, update the expectation with the team responsible for save compatibility. Keep the old case while a supported player can still arrive in that state.
 
