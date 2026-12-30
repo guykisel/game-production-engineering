@@ -16,6 +16,16 @@ Three questions often get bundled together:
 
 Include generated packages and reports in the access review. At handoff, can the partner complete an authorized task without waiting for an unrelated team to copy files each time? At project end, who closes out access?
 
+## What stays in the studio after outsourcing?
+
+Walk one building through the handoff. The partner delivers a model. Who can put it in the street, walk through the doorway and check whether the camera clips through the wall? If only the studio has the street, every adjustment can cost another trip through the studio’s review queue.
+
+**Count review visits as well as accepted buildings.** Suppose two teams each deliver 12 accepted buildings. Each review takes 20 minutes. One team needs one review per building. The other needs a second review on six buildings. The same output took four hours of review in the first case and six in the second. With five hours available before the next playtest, the second batch can’t all get through. Even four hours won’t fit if everything arrives an hour before the cutoff.
+
+Try giving the partner a small, authorized test street with the current camera and collision settings. Check whether it catches the same problems as the full level. Track who updates it when the camera changes. Fewer returns could still cost more if the test street takes longer to maintain than the reviews it saves.
+
+Compare [three production accounts](../sources/studios.md#outsourced-art-and-internal-work). Different studios kept responsibility for different parts of the handoff.
+
 [Planning translation, recording and review](../working/planning.md)
 
 [Delayed builds and QA schedules](../qa-shift.md) · [Studio roles](../terms/studio.md) · [Distributed work](distributed.md) · [Content selection](selection.md)

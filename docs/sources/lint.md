@@ -21,6 +21,10 @@ A source check can find some missing asset references before the packaging stage
 
 **Open question:** Which of those checks could use the editor’s existing state on save? Reading CI code doesn’t tell us how quickly artists actually get feedback.
 
+## Running without a person
+
+[Unity Project Auditor 1.0, command line execution](https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/run-from-command-line.html) launches the Editor in batch mode and calls an Editor script. This describes how to start analysis. It doesn’t establish which assets a particular job examined. The [menu test](../rule.md#proving-the-unattended-check-ran) illustrates a project rule, not a built-in Project Auditor feature.
+
 ## In the guide
 
 - [Static analysis](../concepts/static.md)

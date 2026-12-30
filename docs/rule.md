@@ -22,6 +22,18 @@ One more test belongs elsewhere: a perfectly loadable icon that says “Quit” 
 
 [When to stop checking and when to collect more errors](principles/feedback.md)
 
+## Proving the unattended check ran
+
+A report with no problems could mean the icon was present. It could also mean the job checked the wrong target, skipped the menu or read yesterday’s report.
+
+Use a disposable copy of the menu and run the same command and settings as the build service. Give each run a fresh report location. Record the input revision and target.
+
+1. Remove the required icon with no replacement. Look for the expected rule and menu path in the new report. If this rule should [block delivery](terms/lint.md), check that the next step actually stops. A crash also stops the job.
+2. Supply the valid replacement. Confirm the menu was examined and the conflict disappeared. If the report lists only errors, look for a list of examined assets or a trace from the rule. Without that evidence, a skipped menu still fits the result.
+3. Repeat with the rule deliberately disabled. Can the job distinguish a missing check from a clean result?
+
+These tests cover one path through the checker. They don’t establish what the player sees. For an example of what an unattended job still needs, see [Unity’s batch analysis setup](sources/lint.md#running-without-a-person).
+
 ## Background
 
 [Game content builds and cooks](game/content-builds.md) · [Static analysis](concepts/static.md)

@@ -38,6 +38,14 @@ A [Supercell device farm job description](https://supercell.com/en/careers/senio
 
 **Specialist maintenance.** [Insomniac’s web tools postmortem](https://gdcvault.com/play/1024465/Insomniac-s-Web-Tools-A) describes six games shipped, rising maintenance costs and the loss of two JavaScript specialists. The team moved toward a C++ client with Qt. The speaker questioned whether they would have chosen the original approach had they known the costs (PDF pages 205, 209–211 and 234). Reuse across several games didn’t remove the cost of maintaining expertise.
 
+## Outsourced art and internal work
+
+- [Forza Motorsport, GDC 2006 slides (PowerPoint)](https://media.gdcvault.com/gdc06/slides/S2681i2.ppt). The team describes two people in content coordination and three in QA, and late specification changes affecting every car. The staffing counts don’t tell us how much work outsourcing added or saved.
+- [Volition, GDC 2008 slides (PowerPoint)](https://media.gdcvault.com/gdc08/slides/S6460i1.ppt). The partner used AlienBrain. Volition describes a small program that simulated checkout and file information for tools expecting a different system. Satisfying those tools didn’t establish equivalent source control behavior.
+- [Chris Mielke on Gears of War 3, GDC Europe 2013 (PDF)](https://media.gdcvault.com/gdceurope2013/Presentations/824416ChrisMielke.pdf). The presentation recommends prompt feedback within 24 hours and planning for revisions. That’s a target, not a measured turnaround time.
+
+[Estimate the review load for a partner delivery](../game/partners.md#what-stays-in-the-studio-after-outsourcing).
+
 ## Choosing a comparison
 
 | Investment decision | Compare projects with similar… | Ask for… |
