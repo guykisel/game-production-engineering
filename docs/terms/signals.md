@@ -21,6 +21,8 @@ These categories overlap. OpenTelemetry represents events as a kind of log recor
 
 ## When nothing arrived
 
+If someone says “the agent stopped,” check whether they mean the [telemetry collector](agent.md#telemetry-agent "The game can keep running while its reports stop arriving.") or the program it observes.
+
 **Sampling** records or retains only some observations. If only a sample of launches is kept, a missing launch record doesn’t establish that a player never started the game. A disconnected device or a failed upload can look the same.
 
 Check the whole route with a synthetic installation. Can you find the expected event at the destination, connect it to the right request and interpret its time and units? Compare with an independent list of expected attempts. A chart based only on completions can’t count launches that never finished.

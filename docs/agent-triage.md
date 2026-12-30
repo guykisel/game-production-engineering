@@ -6,7 +6,7 @@ tags: [Worked example, AI, Verification, Operations]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/agent-triage.md)</span>
 
-Ask the agent for the next check that would distinguish plausible causes. Require a reference for each observation and let it report that the evidence is insufficient.
+Ask the [agent](terms/agent.md#coding-or-investigation-agent "Here the agent investigates the failure. It might have access to logs but no permission to run a job.") for the next check that would distinguish plausible causes. Require a reference for each observation and let it report that the evidence is insufficient.
 
 ## A packaging failure
 

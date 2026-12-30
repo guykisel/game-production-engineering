@@ -19,7 +19,7 @@ Checking the Xcode version alone can miss another dependency. In [a public runne
 
 A **worker image** is a starting point for new machines. There’s a build process for that image, too. For example, [Packer’s Amazon EBS builder](https://developer.hashicorp.com/packer/integrations/hashicorp/amazon/latest/components/builder/ebs) can produce an Amazon Machine Image (AMI). [Validating a Packer template](https://developer.hashicorp.com/packer/docs/commands/validate) doesn’t establish that the resulting worker can run a job.
 
-Suppose a base image drops a scripting runtime. The setup script that installs the [build agent](../terms/worker.md#which-agent-stopped "Here the worker needs software to connect to the job scheduler. No game is running yet.") needs that runtime. The script fails before it can install anything. Trying the new compiler on a developer’s already configured machine won’t reveal this problem.
+Suppose a base image drops a scripting runtime. The setup script that installs the [build agent](../terms/agent.md#build-agent "Here the worker needs software to connect to the job scheduler. No game is running yet.") needs that runtime. The script fails before it can install anything. Trying the new compiler on a developer’s already configured machine won’t reveal this problem.
 
 Follow one replacement all the way through:
 

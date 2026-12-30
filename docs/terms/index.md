@@ -24,7 +24,7 @@ Suppose a team is testing a warning before a bridge collapses. Follow the questi
 
 | What you hear | What to ask next |
 | --- | --- |
-| “The [agent](worker.md#which-agent-stopped "Did the job lose its connection, or did a character stop moving?") stopped.” | Did the automated job start? Is the game still running? |
+| “The [agent](agent.md "Did the job lose its connection, or did a character stop moving?") stopped.” | Did the automated job start? Is the game still running? |
 | “It passed on a [clean machine](clean.md#what-did-you-reset "Replacing a worker can leave shared results and player records intact.").” | Did it reuse a [cached result](caches.md "Reusing a download and reusing a compiled file skip different work."), a saved game or an existing account? |
 | “We built the right [target](platforms.md#which-target "Android tells you the platform. It doesn’t tell you which program was built.").” | Which program, for which device, with which settings? |
 | “The [asset](assets.md#which-copy-of-the-sign "A correct source image can still produce the wrong picture on screen.") is there.” | Is it in the project, the package or the running game? Which [dependency](../concepts/build-graph.md#needed-when "Find out whether the importer, the running game or both need this file.") led you to it? |
@@ -76,6 +76,7 @@ Suppose a team is testing a warning before a bridge collapses. Follow the questi
 
 ## Find a term
 
+- [Agent: build, coding, navigation, learning or telemetry](agent.md)
 - [Build, local and remote builds, CI jobs, artifacts and packages](build.md)
 - [Game DevOps and game production engineering](../scope.md)
 - [Build engineer and related roles](../terms/roles.md)

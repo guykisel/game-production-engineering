@@ -9,7 +9,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 ## A–C
 
 - **[Abstraction](terms/interfaces.md).** A way to use a capability without needing all its implementation details.
-- **[Agent](terms/worker.md#which-agent-stopped "The program connected to Jenkins and the character crossing the bridge can both be agents.").** In Jenkins, software connecting a node to the controller. An [AI agent](agent-feedback.md) can instead be the one requesting the work.
+- **[Agent](terms/agent.md "The program connected to Jenkins and the character crossing the bridge can both be agents.").** In Jenkins, software connecting a node to the controller. An [AI agent](agent-feedback.md) can instead be the one requesting the work.
 - **[API](terms/automation.md).** Application programming interface. The way software can request work or information from other software.
 - **[Archive](terms/archives.md).** A file that collects files and information about them, sometimes with compression.
 - **[Artifact](terms/build.md).** A file or set of files a job produces and keeps, such as a package or test report.

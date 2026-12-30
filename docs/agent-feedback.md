@@ -12,7 +12,7 @@ A passing test only covers the behavior it checks. For a change to a warning ico
 - A [target run](terms/platforms.md#building-an-android-game-on-windows "Run the game on the intended platform, which may differ from the machine that built it."): did the packaged game load the intended icon?
 - A playtest: did anyone notice it in time to turn back?
 
-Give the [agent](terms/worker.md#which-agent-stopped "Here the assistant proposes the change. A different agent may run its checks.") the cheapest check that can answer the question at hand. Ask it to report the target, result and what it couldn’t verify. A local pass leaves the last two questions open.
+Give the [agent](terms/agent.md#coding-or-investigation-agent "Here the assistant proposes the change. A different agent may run its checks.") the cheapest check that can answer the question at hand. Ask it to report the target, result and what it couldn’t verify. A local pass leaves the last two questions open.
 
 [Checking an agent’s diagnosis of a failed build](agent-triage.md)
 

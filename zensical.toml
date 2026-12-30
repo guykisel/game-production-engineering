@@ -89,6 +89,7 @@ nav = [
   "topics.md",
   { "Terminology" = [
     "terms/index.md",
+    "terms/agent.md",
     "terms/build.md",
     "terms/engine.md",
     "terms/compilation.md",

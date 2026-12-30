@@ -101,6 +101,7 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 ## Project and pipeline terms
 
 - [Builds and artifacts](../terms/build.md): distinguish the command, the job and the files it produced when someone says “the build passed.”
+- [Agent](../terms/agent.md): distinguish the tool requesting a test, the process running it, the character in the game and the collector reporting results.
 - [Workers and workspaces](../terms/worker.md): separate machines, job slots and directories before counting capacity.
 - [Caches](../terms/caches.md): find out which work a hit saves. A downloaded dependency can still need compiling.
 - [Clean builds](../terms/clean.md): specify what to remove before asking someone to start fresh.

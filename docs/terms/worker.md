@@ -21,13 +21,7 @@ For a capacity question, count [eligible slots](../game/build-farms.md) and chec
 
 ## Which agent stopped?
 
-Imagine a coding assistant asks Jenkins to run a game test. A guard in the game should walk across a bridge. The report says “agent stopped.”
-
-- The [AI assistant](../agent-feedback.md) may have stopped waiting after submitting the request. Check the job history before submitting another copy.
-- The [Jenkins agent](https://www.jenkins.io/doc/book/managing/nodes/) may have disconnected. Look for the last step the controller heard from. Loss of contact alone doesn’t establish what happened inside the game.
-- A character using [Unity’s NavMesh Agent](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/NavMeshAgent.html) might have stopped at the bridge. If the game is still updating, check the character’s destination and route.
-
-“Job 18 is still streaming frames. The guard stops at the first plank” gives the next person a place to look without restarting a worker.
+If Jenkins reports an agent offline, check the connection between its node and controller. If the job is still streaming frames and only the guard on the bridge has stopped, check the character’s route. [Other meanings of agent](agent.md "A build connection, coding assistant, character controller and telemetry collector can all be called agents.") include software that requested the job or reported its results.
 
 ## Where does the work happen?
 
