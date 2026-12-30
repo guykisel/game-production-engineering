@@ -6,7 +6,7 @@ These links group common questions by the work involved. The [glossary](glossary
 
 ## What is a build?
 
-If someone asks you to try a build, they usually mean a version of the game you can run. “The build passed” may only mean a job finished its checks. Ask for the link to install it, which device it’s for and how to confirm the version after launch. [Other meanings of build](terms/build.md) · [Choosing a version](working/builds.md)
+If someone asks you to try a [build](working/builds.md#which-build-should-i-use "Here you need a playable version for your device and session."), they usually mean a version of the game you can run. “[The build passed](terms/build.md#which-build-was-that "Here a job reported success. It might never have produced a playable game.")” may only mean a job finished its checks. Ask for the link to install it, which device it’s for and how to confirm the version after launch. [Other meanings of build](terms/build.md) · [Choosing a version](working/builds.md)
 
 ## Why does it work in the editor but not in the game?
 

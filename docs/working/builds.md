@@ -6,7 +6,7 @@ tags: [Worked example, Builds, Playtesting, Delivery]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/working/builds.md)</span>
 
-Use the [build](../terms/build.md) recommended for your task, device and audience. If the list only shows numbers, ask the person organizing the session for a link to the version they tested and a way to recognize it after launch.
+Use the [build](../terms/build.md#which-build-was-that "Look for the installable version selected for your session, not just a green job.") recommended for your task, device and audience. If the list only shows numbers, ask the person organizing the session for a link to the version they tested and a way to recognize it after launch.
 
 ## Which build should I use?
 
@@ -22,7 +22,7 @@ Studios use these labels differently. For a scheduled multiplayer session, stick
 
 ## Is my change in the build?
 
-An animator submits a shorter landing animation at 10:05. Build 54 finishes at 10:20. It may have started with the files available at 10:00. The finish time alone can’t answer the question.
+An animator submits a shorter landing animation at 10:05. [Build 54](../terms/revisions.md "The job can finish after your edit but have read an earlier revision.") finishes at 10:20. It may have started with the files available at 10:00. The finish time alone can’t answer the question.
 
 1. **Find the change.** Use the link or description from the submission. Check the build’s list of included changes if you can see it. If you can’t, ask which playable version first included the edit.
 2. **Check what opened.** Compare the version shown in the running game with the one requested. A launcher selection doesn’t prove which game or [additional content](../game/stale-content.md) loaded.

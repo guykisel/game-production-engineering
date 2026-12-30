@@ -6,11 +6,11 @@ tags: [Worked example, Capacity, Measurement]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/flow.md)</span>
 
-A change can reduce the time each build spends in the system without increasing the number of builds completed per hour.
+A change can reduce the time each [build](terms/build.md#which-clock-measured-the-build "Follow one change through installation. The build step alone has a shorter clock.") spends in the system without increasing the number of builds completed per hour.
 
 ## Pipeline timeline for three changes
 
-Three changes are ready. Each needs a build, a test and an install, in that order. A build worker, a test machine and a separate installation station can each handle one change at a time. They start as soon as the next change is ready. Nothing fails.
+Three changes are ready. Each needs a [build](terms/build.md#what-did-build-mean "Here build is just the first stage. Testing and installation are timed separately."), a test and an install, in that order. A build worker, a test machine and a separate installation station can each handle one change at a time. They start as soon as the next change is ready. Nothing fails.
 
 With two minutes per step, the first change takes **six minutes**. The second finishes at minute eight and the third at minute ten. At minute five, all three stations are busy on different changes.
 

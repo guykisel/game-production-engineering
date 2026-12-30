@@ -6,13 +6,13 @@ tags: [Explainer, Builds]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/code-builds.md)</span>
 
-A native game [code build](../terms/build.md) [compiles](../terms/compilation.md) and [links](../terms/libraries.md) code for a particular [target, platform and configuration](../terms/platforms.md). One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
+A native game [code build](../terms/build.md#usage-in-this-guide "This step produces code for a target. Content may still need cooking.") [compiles](../terms/compilation.md) and [links](../terms/libraries.md) code for a particular [target, platform and configuration](../terms/platforms.md). One revision can produce an editor module, a standalone game and a dedicated server. They needn’t contain the same code.
 
 In Unreal, for example, the Editor target extends the editor. The Game target runs against cooked data. Development and Shipping are configurations, a separate choice from the target.
 
 Suppose a gameplay module starts calling a helper that only exists in the editor. The editor build can still pass. The standalone game may fail to link.
 
-When someone reports that “the build passed,” ask for the target name alongside the revision.
+When someone reports that “[the build passed](../terms/build.md#which-build-was-that "A passing editor target leaves the standalone game untested unless it ran too."),” ask for the target name alongside the revision.
 
 ## Script compilation
 

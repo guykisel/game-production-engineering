@@ -140,6 +140,10 @@ If a relationship is hard to picture, look at how the original sources and other
 
 For consistency with the existing SVGs, start with an opaque warm background `#fbfaf6`, dark text `#193042`, teal `#08675f` and orange `#ad4822`. Use system sans-serif fonts and label series directly. Don’t assume a transparent image that works on white is readable on dark gray. Check [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [meaningful lines and shapes](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Aim for at least 4.5:1 for ordinary text and 3:1 for essential graphics. Preview both themes at phone width and zoom in. Keep diagrams self-contained, without remote resources or scripts.
 
+### Contextual definitions
+
+Link an ambiguous term to the sense that helps the reader here. When useful, add a short Markdown link title explaining what the reader can infer or still needs to check. Compare the two uses of [build in the FAQ](docs/start.md#what-is-a-build). Keep essential information in the text for readers who never hover. Put overlapping names, contrasting examples and links to the original usages on the reference page.
+
 ## Draft from evidence
 
 Start with one question, one audience and one decision. For a new reference, try this brief:

@@ -10,7 +10,7 @@ A batch can contain several edits and one edit can affect several packages. A tr
 
 Two edits go into one build. The build produces two packages. One package fails a check and gets rebuilt. A device launches one of the three outputs.
 
-A [build number](terms/build.md) alone can’t tell you what the group played. Keep enough information to follow the chain backwards:
+A [build number](terms/build.md#which-build-was-that "A single run can make several packages. Record which one reached the device.") alone can’t tell you what the group played. Keep enough information to follow the chain backwards:
 
 **Launch → package → target and attempt → input revision → included edits.**
 

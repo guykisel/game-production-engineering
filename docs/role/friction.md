@@ -18,7 +18,7 @@ In this example, the only recorded measure is whether the Friday playtest starts
 | --- | --- |
 | 1 | QA checked that all eight devices updated overnight. |
 | 2 | A tester manually restarted two failed updates. |
-| 3 | Two people came in early to install the build on five devices. |
+| 3 | Two people came in early to install the [build](../game/packaging.md "One package still needs five successful installations.") on five devices. |
 | 4 | They prepared all eight by hand and dropped the usual check of the previous version’s saves. |
 
 The on-time rate is 4/4. It omits the manual installs and the missed save check.

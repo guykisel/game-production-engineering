@@ -6,7 +6,7 @@ tags: [Worked example, Builds, Content]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/artifact.md)</span>
 
-A playable build provides evidence about a change only if the installed version contains that change and the session exercises it.
+A [playable build](terms/build.md#which-build-was-that "Check the game and content that actually loaded, not just the job that finished.") provides evidence about a change only if the installed version contains that change and the session exercises it.
 
 An icon looks right in the editor and wrong on one device. Rebuilding everything might fix it. It might also erase the evidence.
 

@@ -25,6 +25,25 @@ If someone asked you to install a build, [choose one for your device and task](.
 
 [What the build system and toolchain do](platforms.md) · [How a command starts a process](execution.md)
 
+## Which build was that?
+
+Suppose the playtest chat says “Build 42 passed. Install 42. I still crash on my old build.” Before asking for another build, find out which of these records the speaker can point to.
+
+| In this conversation | Ask for | What that settles |
+| --- | --- | --- |
+| The engineer says “42 passed.” | [Job link](failure.md "The result belongs to the checks that ran, possibly on just one target.") and target | Whether the editor, game or server was checked. A successful editor build can leave a broken game target. |
+| The organizer says “Install 42.” | [Download entry](../working/builds.md#which-build-should-i-use "Use the version selected for this session, even if a newer one exists.") and device type | Which package the group intends to use. The launcher and job history can number things independently. |
+| The tester says “I ran 42.” | [Version recorded at launch](../trace.md "Follow the launched package back to the particular attempt that made it.") and loaded content | What actually ran. A device can keep yesterday’s files after a failed update. |
+| The player says “My old build crashes.” | Game version **and** character setup | Whether the player changed software or switched skills and equipment. Try the other setup on the same game version. |
+
+The [Guild Wars 2 Wiki](https://wiki.guildwars2.com/wiki/Build) uses **build** for a character setup. A player might change builds without downloading anything. In a reproduction report, “client 42, crash only with the healing build” preserves both meanings.
+
+## Which clock measured the build?
+
+A developer waits 20 minutes from submission to playing. The job spends five minutes queued, compiles for three, prepares content and packages it in eight, then takes four to transfer and install. Assume nothing overlaps. “Three-minute build” and “twenty-minute build” can both describe this run. Halving compilation saves 90 seconds in either account. It halves one interval and cuts the other by only 7.5%.
+
+Mark the start and finish before comparing [pipeline timings](../flow.md "A faster build step can leave the number of completed installs per hour unchanged."). If tasks overlap, check [which step controls the finish](../path.md) before subtracting time.
+
 ## Local, remote or CI?
 
 Those labels overlap. A developer can start a build from an IDE and [run compilation remotely](https://bazel.build/remote/rbe). A [CI](../concepts/ci.md) job can run the same command entirely on one worker. Say where the request started and where the work ran if either matters.
@@ -36,6 +55,10 @@ Suppose a [Horde job](https://dev.epicgames.com/documentation/en-us/unreal-engin
 Even “UAT compilation failed” needs a subject. Did the worker fail to build UAT itself, or did UAT start and fail to [compile its automation scripts](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-automation-tool-overview-for-unreal-engine)? Those are different failures.
 
 A [failed job](failure.md) might mean a broken worker or a successful check that rejected bad input.
+
+## Comparing definitions
+
+[Wikipedia’s software build overview](https://en.wikipedia.org/wiki/Software_build) starts with the process of turning source into artifacts. For a specific production question, follow the object your tool names: the [Jenkins job result](https://www.jenkins.io/doc/book/glossary/), the [Unreal packaging stage](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) or the [Steam upload](https://partner.steamgames.com/doc/store/application/builds). None of those records alone identifies the character setup that triggered a crash.
 
 ## Usage in this guide
 
