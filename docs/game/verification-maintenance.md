@@ -21,6 +21,20 @@ If the supported upgrade path changes, update the expectation with the team resp
 
 [Tracing a missing result from the test plan to the report viewer](test-reports.md)
 
+## The items survive but change owners
+
+Suppose Jo saves with a sword and Kit saves with a shield. After loading, each player still has one item and the party still has one sword and one shield. Would the test notice if Jo now had the shield?
+
+Check the owner of each item against the original save. Challenge the check with two copies of the loaded state. Reorder the player list in one and exchange the items in the other. If list order has no meaning, only the exchange should fail. Match players by their saved identities rather than their positions in the list.
+
+## Closing the details panel selects the wrong item
+
+Suppose a controller test opens the first item in a backpack, cancels and finds the same item highlighted. A menu that always returns to the first slot passes.
+
+Start from the second item. Cancel, wait until the backpack accepts input again and reopen the details panel without moving the selection. Check whose details appear. This catches a highlight that returns to the right place while the next button press goes elsewhere.
+
+Test consuming the last copy of the item separately. The original item is gone. Agree on the intended destination, such as the next remaining item, and include the case where the bag becomes empty.
+
 ## Revisit the suite after an escape
 
 For a [defect that escaped](../terms/failure.md), replay the old checks against a known affected build when feasible. Did the test exist? Was it [selected](test-selection.md)? Did it run on the right device? Did it reach the affected state? Would its result have stopped the release in time?
