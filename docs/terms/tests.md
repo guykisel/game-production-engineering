@@ -9,7 +9,7 @@ defines: [test case, test fixture, test suite, unit test, integration test, end-
 
 A **test case** checks a particular behavior under stated conditions. A **fixture** sets up the conditions, such as a saved game with one key. A **test suite** collects cases to run together.
 
-A **unit test** isolates a small piece of behavior. An **integration test** checks how pieces work together. An **end-to-end test** follows a task through the systems it needs, from the initial action to the observable result. Say which systems were actually present. A simulated store can exercise checkout without confirming that a real purchase reaches the player.
+A **unit test** isolates a small piece of behavior. An **[integration test](../game/integration.md#what-was-integrated "A test of two components doesn’t show that both edits reached the shared branch.")** checks how pieces work together. An **end-to-end test** follows a task through the systems it needs, from the initial action to the observable result. Say which systems were actually present. A simulated store can exercise checkout without confirming that a real purchase reaches the player.
 
 ## One rule at different levels
 

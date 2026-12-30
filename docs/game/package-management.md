@@ -6,7 +6,7 @@ tags: [Explainer, Supply chain, Builds]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/package-management.md)</span>
 
-Keeping a copy of a dependency in the project leaves the team responsible for version selection, updates and verification.
+Keeping a copy of a [dependency](../concepts/build-graph.md#needed-when "The importer can need a library that never ships to players.") in the project leaves the team responsible for version selection, updates and verification.
 
 A library used by an image importer gets a security update. You have a copy in Perforce. Which version? Did someone patch it locally? Which editors, build workers and supported game branches still use it?
 

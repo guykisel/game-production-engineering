@@ -11,7 +11,7 @@ The client may skip the [cache](../concepts/cache.md) or spend longer transferri
 
 Opening a level might involve a [Perforce proxy](perforce.md) serving source files, a [build cache](../concepts/cache.md) supplying compiler outputs and Unreal’s **Derived Data Cache (DDC)** supplying processed textures. Getting a hit in the first says nothing about the other two.
 
-DDC can itself be a hierarchy. Unreal looks for the data in faster caches first. A shared hit can populate the local cache. If nothing has the result, the engine can generate it. An artist who opens the same level twice might see a fast second launch even if the shared cache never worked.
+DDC can itself be a hierarchy. Unreal looks for the data in faster caches first. A shared hit can populate the [local cache](../terms/clean.md#what-did-you-reset "A fast second launch can be a local hit even when shared storage is unavailable."). If nothing has the result, the engine can generate it. An artist who opens the same level twice might see a fast second launch even if the shared cache never worked.
 
 When testing a new writer, check [which other projects can read its outputs](../principles/change.md#limit-the-damage) before allowing it to populate shared storage.
 

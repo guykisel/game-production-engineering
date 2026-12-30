@@ -2,14 +2,14 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/glossary.md)</span>
 
-These are the meanings used in this guide. Follow a term for examples and other uses. To find an idea by the problem it solves, try the [reference catalog](concepts/index.md).
+These are the meanings used in this guide. Follow a term for examples and [other uses](terms/index.md#when-people-use-the-same-word-differently "Start with what someone said and find the question that separates the meanings."). To find an idea by the problem it solves, try the [reference catalog](concepts/index.md).
 
 [A–C](#ac) · [D–H](#dh) · [I–P](#ip) · [Q–S](#qs) · [T–Z](#tz)
 
 ## A–C
 
 - **[Abstraction](terms/interfaces.md).** A way to use a capability without needing all its implementation details.
-- **[Agent](terms/worker.md).** In Jenkins, software connecting a node to the controller. An [AI agent](agent-feedback.md) can instead be the one requesting the work.
+- **[Agent](terms/worker.md#which-agent-stopped "The program connected to Jenkins and the character crossing the bridge can both be agents.").** In Jenkins, software connecting a node to the controller. An [AI agent](agent-feedback.md) can instead be the one requesting the work.
 - **[API](terms/automation.md).** Application programming interface. The way software can request work or information from other software.
 - **[Archive](terms/archives.md).** A file that collects files and information about them, sometimes with compression.
 - **[Artifact](terms/build.md).** A file or set of files a job produces and keeps, such as a package or test report.
@@ -62,6 +62,7 @@ These are the meanings used in this guide. Follow a term for examples and other 
 - **[Early access](terms/release.md).** Making a game available to players while development continues toward a fuller release.
 - **[Editor](terms/engine.md).** A tool for working on a game project.
 - **[End-to-end test](terms/tests.md).** A check that follows a task from the initial action through to its result.
+- **[Environment](game/internal-delivery.md#which-environment).** The setting for a task. A build worker, test service and playable level can all be called environments.
 - **[Environment variable](terms/execution.md).** A named value available to a running program.
 - **[Escape](terms/failure.md).** A defect that made it past a named checkpoint.
 - **[Event](terms/signals.md).** Something that occurred, such as a completed installation.
@@ -125,7 +126,9 @@ These are the meanings used in this guide. Follow a term for examples and other 
 - **[Patch](terms/downloads.md).** An update to an existing installation.
 - **[Path](terms/files.md).** A location such as a folder or file name relative to a starting point or root.
 - **[Percentile](terms/distributions.md).** A value describing a position within ordered observations. Check the calculation method.
+- **[Performance](game/client-performance.md#which-performance-changed).** Name the activity being timed. Drawing a frame and delivering a build require different measurements.
 - **[Pinning](terms/toolchains.md).** Selecting a specific version of a dependency instead of letting it change freely.
+- **[Pipeline](terms/rendering.md#which-pipeline).** A sequence of operations, such as converting assets, delivering a game or drawing a frame.
 - **[Platform](terms/platforms.md).** The hardware and software environment a program runs on.
 - **[Playtest](playtest.md).** A session where people play a game to learn something about it.
 - **[Polling](terms/automation.md).** Checking periodically for new information.
@@ -144,6 +147,7 @@ These are the meanings used in this guide. Follow a term for examples and other 
 - **[RAM](terms/resources.md).** Random-access memory. Holds instructions and data in use.
 - **[Recall](concepts/precision.md).** Of all the real problems in scope, the fraction found.
 - **[Regression test](terms/tests.md).** A check that previously working behavior still works.
+- **[Release](terms/release.md#which-release).** A build configuration, a version intended for distribution or the event that makes it available.
 - **[Release train](game/release-trains.md).** Recurring opportunity to ship a group of changes.
 - **[Rendering](terms/rendering.md).** Producing an image from a scene.
 - **[Reproducible build](concepts/reproducibility.md).** Others can recreate the specified outputs byte for byte from the same sources, environment and instructions.
@@ -188,10 +192,11 @@ These are the meanings used in this guide. Follow a term for examples and other 
 - **[Trigger](terms/automation.md).** An association between an event and an action.
 - **[Typemap](terms/p4-types.md).** P4 defaults for assigning file types to newly added files based on their paths.
 - **[Unit test](terms/tests.md).** A check of a small piece of behavior in isolation.
-- **[Validation](concepts/verification.md).** Checking whether the result meets the intended need.
+- **[Validation](concepts/verification.md#which-question-did-the-test-answer "An engine’s Data Validation command may only check explicit asset rules.").** Checking whether the result meets the intended need.
 - **[Variance](terms/distributions.md).** A measure of spread based on squared distances from the mean.
 - **[Vendoring](terms/toolchains.md).** Keeping a copy of a dependency with the project.
 - **[Verification](concepts/verification.md).** Checking whether specified requirements were met.
+- **[Version](terms/revisions.md#which-version).** Say whether the identifier belongs to source, an installed package or active content.
 - **[Vertical slice](terms/phase.md).** A small section of a game built to show how the pieces work together at the intended quality.
 - **[Virtual machine](terms/virtualization.md).** A computer with virtual hardware that runs its own operating system kernel.
 - **[Webhook](terms/automation.md).** An HTTP request sent to a configured receiver when an event occurs.

@@ -19,6 +19,16 @@ In this guide, a **build worker** is the execution environment a build job gets.
 
 For a capacity question, count [eligible slots](../game/build-farms.md) and check which resources they share. For a problem that disappears on restart, find out which process actually stopped.
 
+## Which agent stopped?
+
+Imagine a coding assistant asks Jenkins to run a game test. A guard in the game should walk across a bridge. The report says “agent stopped.”
+
+- The [AI assistant](../agent-feedback.md) may have stopped waiting after submitting the request. Check the job history before submitting another copy.
+- The [Jenkins agent](https://www.jenkins.io/doc/book/managing/nodes/) may have disconnected. Look for the last step the controller heard from. Loss of contact alone doesn’t establish what happened inside the game.
+- A character using [Unity’s NavMesh Agent](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/NavMeshAgent.html) might have stopped at the bridge. If the game is still updating, check the character’s destination and route.
+
+“Job 18 is still streaming frames. The guard stops at the first plank” gives the next person a place to look without restarting a worker.
+
 ## Where does the work happen?
 
 We use **workspace** for the files and directories a job or person works in. The tool may be talking about something else:

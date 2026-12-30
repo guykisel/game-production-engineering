@@ -22,6 +22,17 @@ A valid reference in the editor doesn’t guarantee that the [packaging rules](.
 
 [Authored inputs and derived data](../game/workspaces.md) · [Content builds and cooks](../game/content-builds.md)
 
+## Which copy of the sign?
+
+A painter fixes a warning sign. The scene still shows the old lettering. Ask each person to show the asset they checked:
+
+1. **Artist:** the layered painting or the exported image? Open the export independently. Saving the painting might not have updated it.
+2. **Editor:** which image did the [importer](https://docs.unity3d.com/6000.0/Documentation/Manual/AssetDatabase.html) process? Compare the imported result and settings with the export.
+3. **Build team:** which [target variant](../game/content-builds.md) went into the package? A lower resolution can make small lettering illegible even when it’s current.
+4. **Tester:** which texture did the [material](rendering.md#one-painted-sign) use on that particular sign? A package can contain both versions.
+
+If the export itself is old, rebuilding the game from that export won’t recover the edit. If only one device shows the old sign, preserve [what it loaded](../game/stale-content.md) before replacing anything.
+
 ## References
 
 - [Unity 6: Asset metadata](https://docs.unity3d.com/6000.0/Documentation/Manual/AssetMetadata.html)

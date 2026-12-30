@@ -8,7 +8,7 @@ tags: [Explainer, Builds, Measurement, Economics]
 
 Separate [compiler](../terms/compilation.md) time from the time spent waiting for a worker. Then check whether [compilation](code-builds.md) delays the result the team needs.
 
-The step log can show how long a job waited for a remote slot. The full timeline shows whether packaging waited for compilation or for a longer content [cook](content-builds.md).
+The step log can show how long a job waited for a remote slot. The full timeline shows whether packaging waited for compilation or for a longer content [cook](content-builds.md "Time spent converting assets can hide any gain from compiling code faster.").
 
 For a slow editor reload, time a one-line edit through to the moment you can try it. For a missed QA cutoff, pull up the last few late builds.
 

@@ -6,7 +6,7 @@ tags: [Explainer, Delivery, Operations]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/releases.md)</span>
 
-A release candidate can be ready for one channel while another is still awaiting review. Track each supported combination separately: a PC storefront, Android, iOS, Xbox, PlayStation and Switch can each have different tools, packaging, signing, review and delivery steps.
+A [release candidate](../terms/release.md#which-release "A proposed version for a channel, not a promise that players can download it.") can be ready for one channel while another is still awaiting review. Track each supported combination separately: a PC storefront, Android, iOS, Xbox, PlayStation and Switch can each have different tools, packaging, signing, review and delivery steps.
 
 For each channel, distinguish:
 

@@ -7,7 +7,7 @@ defines: [cook, content build, cooking]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/content-builds.md)</span>
 
-A [content build](../terms/build.md#what-did-build-mean "Here the inputs are assets. A successful compile doesn’t tell you which textures were included.") turns authored [assets](../terms/assets.md) into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
+A [content build](../terms/build.md#what-did-build-mean "Here the inputs are assets. A successful compile doesn’t tell you which textures were included.") turns authored [assets](../terms/assets.md#which-copy-of-the-sign "The image exported to the project may already differ from the artist’s layered original.") into data the game can load. Unreal calls the platform conversion step *cooking*. Other engines draw the boundary between import, conversion and packaging differently.
 
 Two decisions affect how a menu texture appears on a device:
 

@@ -9,6 +9,18 @@ defines: [build graph, dependency graph, build target, dependency edge, target, 
 
 A target names something to build. A dependency edge records a prerequisite. A graph of declared dependencies can miss inputs that the tools actually read.
 
+## Needed when?
+
+A sound library is a dependency of the game. Should it be on the build machine, the player’s device or both?
+
+- An [import tool](../terms/assets.md) might use the library to convert recordings. If the game plays the converted files without that library, the tool needs it and the player doesn’t.
+- If the game loads the library [dynamically](../terms/libraries.md), the player needs a compatible copy when that code runs. A successful compile can miss its absence.
+- The door in a scene might [refer to a recording](../terms/assets.md#identity-and-contents). Even with the library present, leaving the recording out of the package can silence the door.
+
+Describe the relationship in a sentence: “The importer reads this recording during conversion.” That tells you which step to repeat after an edit and where to look for the file.
+
+## Ordering work
+
 A graph can [fan out](../game/fan-out.md) into many actions that are ready together, then converge on a step that needs all their outputs.
 
 Some prerequisites live [outside the build graph](../game/distributed-dependencies.md), including the service that delivers the event to start the build.

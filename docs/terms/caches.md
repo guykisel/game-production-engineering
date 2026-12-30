@@ -9,7 +9,7 @@ defines: [cache, caches, compiler cache, build cache, dependency cache]
 
 A cache stores results or data for reuse. The type of cache determines what gets reused and what still has to run.
 
-A **cache** can mean the place storing results, the mechanism deciding whether to reuse one, or the copy itself. “The cache is down” might mean the service is unreachable. “The cache is wrong” might mean the lookup chose a perfectly good result for the wrong inputs.
+A **cache** can mean the place storing results, the mechanism deciding whether to reuse one, or the copy itself. “The cache is down” might mean the service is unreachable. “[The cache is wrong](../game/stale-content.md#related-terms-stale-assets-and-wrong-variants "Even current files can show the wrong sign if the game chose another variant.")” might mean the lookup chose a perfectly good result for the wrong inputs.
 
 | Kind of reuse | Example | Work a hit can avoid |
 | --- | --- | --- |

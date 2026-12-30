@@ -8,7 +8,7 @@ tags: [Explainer, Verification]
 
 A level change can break a game without changing a line of code. A designer might rename a spawn point that a mission script still expects to find.
 
-Different [levels of testing](../terms/tests.md) get different evidence:
+Different [levels of testing](../terms/tests.md#one-rule-at-different-levels "A script alone can pass even if the level it reads no longer contains the spawn point.") get different evidence:
 
 | Check | What a pass establishes in this example |
 | --- | --- |
@@ -23,6 +23,16 @@ A cheap check before submission can catch the rename. A later run on the integra
 [A tool update that merges cleanly and breaks an animation](../tool-merge.md)
 
 [When the animation and the hit disagree](../coordination.md) · [How the integrated change reaches QA and playtesters](internal-delivery.md)
+
+## What was integrated?
+
+Suppose the designer fixes the level on a branch and a programmer updates the script on another. A tester combines both changes locally and runs the mission successfully. That’s evidence about the combination. It leaves open whether either change reached the shared game.
+
+- **Integrating changes:** follow the [merge](../terms/revisions.md#git-commits) or submission into the shared revision. [Continuous integration](../concepts/ci.md) describes how regularly the team brings work together and checks it.
+- **Integrating a component:** a team might wire a new mission system into the game. Ask which real data it can read and which events it can send.
+- **Integration testing:** name the pieces exercised together. A script tested with a [stand-in](../terms/test-evidence.md) for the level can miss a renamed spawn point in the actual level.
+
+If the shared build still fails, first compare the level and script revisions it used with the tester’s working combination.
 
 ## Foundations
 

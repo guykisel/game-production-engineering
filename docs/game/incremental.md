@@ -21,7 +21,7 @@ For reuse of a result from a different build, see [build caches](../concepts/cac
 | [Cache hit](../terms/clean.md) | A lookup finds a previous result. [Retrieving it](../slow-hit.md) still takes time. |
 | [Parallel build](parallel-builds.md) | Independent actions can run at the same time, even on a clean build. |
 
-A fresh [workspace](../terms/worker.md) can reuse a shared cache. A warm incremental build can skip work without contacting one. A [clean build](../terms/clean.md) may clear local outputs without clearing the shared cache.
+A fresh [workspace](../terms/worker.md) can reuse a shared cache. A warm incremental build can skip work without contacting one. A [clean build](../terms/clean.md#what-did-you-reset "Ask which outputs were removed and which cache entries the build could still use.") may clear local outputs without clearing the shared cache.
 
 ## Incremental compilation by engine
 

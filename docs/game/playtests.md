@@ -8,11 +8,11 @@ tags: [Explainer, Playtesting]
 
 A playtest build is a particular version of the game prepared for a session. Its usefulness depends on what the group came to try.
 
-Suppose the question is whether players notice a revised warning cue. The change has to be in the selected revision, survive the content build and reach the devices. The session also needs a way to reach the encounter in time.
+Suppose the question is whether [players notice a revised warning cue](../concepts/verification.md#which-question-did-the-test-answer "A timing check can pass while every player misses the warning."). The change has to be in the selected revision, survive the content build and reach the devices. The session also needs a way to reach the encounter in time.
 
 [Choosing a build for a session](../working/builds.md) · [When to reschedule a playtest](../working/blocked.md#when-to-reschedule-a-playtest)
 
-[Pin the versions for the session](internal-delivery.md#one-change-several-destinations) if the test environment normally updates automatically.
+[Pin the versions for the session](internal-delivery.md#one-change-several-destinations) if the [test environment](internal-delivery.md#which-environment "The server can update during a session even if nobody changes the installed clients.") normally updates automatically.
 
 A small handoff note can make this easier to check:
 

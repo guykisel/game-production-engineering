@@ -28,6 +28,12 @@ A [CI](../concepts/ci.md) job can start on a fresh worker, build into an empty d
 
 For a bug report, try “new workspace, same worker, local cache empty, shared cache enabled.” If someone says “cold worker,” ask what the machine still had to fetch or generate.
 
+## A clean test of what?
+
+Suppose the tutorial doesn’t appear on a newly installed game. A fresh worker made the package and the device has no previous install. Before rebuilding, try an authorized [unused test account](../game/new-player.md#what-has-to-be-fresh "The server can remember a completed tutorial after every local file is gone.") on the same setup. If the tutorial appears, compare the two accounts’ progression records. That result gives you a reason to investigate account state. It doesn’t identify which flag controls the tutorial.
+
+For a suspected [bad cache entry](../game/stale-content.md), keep the original result and compare the same inputs with reuse disabled at the suspect layer. Replacing the machine, account and cache together might make the symptom disappear without telling you why.
+
 [Release inputs that must survive cache eviction](../sources/release.md)
 
 [Yesterday’s texture is still in the game](../game/stale-content.md) · [Types of cache](caches.md) · [Incremental builds](../game/incremental.md) · [Worker readiness](../workspace.md)

@@ -14,7 +14,7 @@ Suppose a designer lengthens the warning before a bridge collapses. The team wan
 
 | Time | What the pipeline does | What someone can verify |
 | --- | --- | --- |
-| 1:10 | [Continuous integration](../concepts/ci.md) checks the merged change. | The saved encounter passes the timing rule. Nobody has tried it on a device yet. |
+| 1:10 | [Continuous integration](../concepts/ci.md "Here the team checks the merged edit. The test device hasn’t received it yet.") checks the merged change. | The saved encounter passes the timing rule. Nobody has tried it on a device yet. |
 | 1:20 | Deploys client package 42, content set B and server 17 to an isolated test environment. | An automated client joins server 17, loads B and triggers the warning. |
 | 1:30 | Makes that combination available in the internal launcher. | QA can install it on demand without asking a programmer for a build. |
 | 1:45 | The organizer selects that combination for the session. The launcher installs it on the reserved kits. | Launch and connection records confirm [what each kit ran](../trace.md). |
@@ -22,7 +22,17 @@ Suppose a designer lengthens the warning before a bridge collapses. The team wan
 
 If both groups use the same server, pinning the clients alone won’t protect the playtest. Reserve a compatible server or defer its update. A moving label such as `latest` can point to a different build by the time the second kit starts downloading.
 
-The automated check established that the warning occurred. The playtest can establish whether people noticed it in time. Neither step authorizes a [player release](releases.md).
+The automated check established that the warning occurred. The playtest can establish whether people noticed it in time. Neither step authorizes a [player release](releases.md "A working playtest says nothing about storefront approval or who can download the game.").
+
+## Which environment?
+
+“Reset the environment” is risky advice during this session. Ask what someone wants to change and who else uses it.
+
+- **Build environment:** the [worker image](worker-images.md), tools and settings used to make the package. Changing a [process environment variable](../terms/execution.md#one-export-two-different-results) can affect the next export without changing the running server.
+- **Test environment:** the devices, accounts and services the session uses. Replacing the server could interrupt every participant. A [new account](new-player.md) might be enough to test a first visit.
+- **Game environment:** the playable surroundings, such as the bridge, lighting and scenery. To restore the bridge after a collapse, the tester might only need to reload the encounter.
+
+If the bridge stays broken after a reload, check whether the game restored a saved state before requesting a new server.
 
 ## What to update automatically
 

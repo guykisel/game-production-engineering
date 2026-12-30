@@ -9,6 +9,16 @@ defines: [revision, branch, commit, changelist, merge, branch tip]
 
 A **revision** identifies a recorded state. The unit matters: a file, a project snapshot and an installed game can have different identifiers. A **branch** is a line of development. Its current end, or **tip**, can move while a build is running.
 
+## Which version?
+
+Two players see client 42 on the title screen. One hears a new warning and the other hears the old one. Before asking either person to reinstall, separate three records:
+
+- **Input revision:** which source files went into the job? A [build run](build.md#which-build-was-that) can produce several outputs from one revision.
+- **Installed package:** which output reached each device? A display label may be shared across platforms.
+- **Active content and service:** which [content update](updates.md) loaded and which server answered? Either can change without replacing the client program.
+
+For a [scheduled playtest](../game/internal-delivery.md#one-change-several-destinations), record the combination at launch and when the problem occurs. The launcher listing the next morning may already point somewhere else.
+
 ## Git commits
 
 A Git **commit** records a snapshot of tracked content along with history information. A branch name normally points to a commit. A **merge** brings development histories together. A change committed on a feature branch needn’t be part of the main branch yet.

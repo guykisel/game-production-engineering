@@ -17,7 +17,7 @@ For example, a test signs in, creates a profile and crashes before the tutorial.
 
 ## What has to be fresh?
 
-A [clean build](../terms/clean.md) worker gives you a clean machine, at best. It doesn’t give you a new platform identity, an unlinked game account or an empty progression record. Even local files can come back through [cloud saves](https://partner.steamgames.com/doc/features/cloud).
+A [clean build](../terms/clean.md#a-clean-test-of-what "A new machine doesn’t make this account a first-time player.") worker gives you a clean machine, at best. It doesn’t give you a new platform identity, an unlinked game account or an empty progression record. Even local files can come back through [cloud saves](https://partner.steamgames.com/doc/features/cloud).
 
 Start with the transition you need to observe. For first login, can you tell whether the backend **created** a profile or **loaded** one? For example, [PlayFab’s login result](https://learn.microsoft.com/en-us/rest/api/playfab/client/authentication/login-with-custom-id?view=playfab-rest) includes `NewlyCreated` for the master player account. That doesn’t tell you whether a separate game service created a character or granted starter items.
 

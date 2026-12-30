@@ -24,6 +24,12 @@ A **software development kit (SDK)** supplies tools, libraries, interfaces or ot
 
 **Cross-compilation** means running a compiler on one platform to produce code for another. In this example the compiler must run on Windows, but the native library it produces must work on the Android device. Android’s Native Development Kit (NDK) supplies tools for building native code.
 
+## Which target?
+
+“Which target failed?” The build engineer might answer “the dedicated server.” The tester might answer “60 frames per second on the minimum supported phone.” One names a program the team tried to build. The other names a [performance goal](game-loop.md#time-for-one-frame) for a program that already runs.
+
+Even a successful [build target](../concepts/build-graph.md) needn’t leave a file to install. For example, [CMake’s custom target](https://cmake.org/cmake/help/latest/command/add_custom_target.html) can run a command with no required output file. A team could use one to check a list of textures.
+
 ## Configuration names depend on the build system
 
 Unreal separates the target type, such as Editor or Game, from the configuration, such as Development or Shipping. Shipping normally removes some profiling tools. If the editor works but a player build doesn’t, first check which of these choices changed. A configuration named Shipping doesn’t mean the build has [release approval](../game/releases.md).

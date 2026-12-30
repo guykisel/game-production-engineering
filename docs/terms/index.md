@@ -18,6 +18,21 @@
 
 All seven descriptions could apply to **one hypothetical project at the same time**. For a question about a build queue, the last row may be enough.
 
+## When people use the same word differently
+
+Suppose a team is testing a warning before a bridge collapses. Follow the question that would change your next step.
+
+| What you hear | What to ask next |
+| --- | --- |
+| “The [agent](worker.md#which-agent-stopped "Did the job lose its connection, or did a character stop moving?") stopped.” | Did the automated job start? Is the game still running? |
+| “It passed on a [clean machine](clean.md#what-did-you-reset "Replacing a worker can leave shared results and player records intact.").” | Did it reuse a [cached result](caches.md "Reusing a download and reusing a compiled file skip different work."), a saved game or an existing account? |
+| “We built the right [target](platforms.md#which-target "Android tells you the platform. It doesn’t tell you which program was built.").” | Which program, for which device, with which settings? |
+| “The [asset](assets.md#which-copy-of-the-sign "A correct source image can still produce the wrong picture on screen.") is there.” | Is it in the project, the package or the running game? Which [dependency](../concepts/build-graph.md#needed-when "Find out whether the importer, the running game or both need this file.") led you to it? |
+| “The [pipeline](rendering.md#which-pipeline "A build delay and a late frame need different clocks.") is slow.” | Is the [performance problem](../game/client-performance.md#which-performance-changed "A delayed test report can hide perfectly normal frame times.") waiting for a new build or waiting for the next frame? |
+| “The [integration test](../game/integration.md#what-was-integrated "A test can exercise two components before either change reaches the shared branch.") passed.” | Did the test use the real level and script together? Did both changes reach the same branch? |
+| “It passed [validation](../concepts/verification.md#which-question-did-the-test-answer "Checking the cue exists won’t tell you whether players noticed it.").” | Did the tool check a rule or did players act on the warning? |
+| “The [release](release.md#which-release "A build setting doesn’t put the game in anyone’s hands.") is in the test [environment](../game/internal-delivery.md#which-environment "Check whether resetting the test server would interrupt other players.").” | Which [versions](revisions.md#which-version "Two players can run the same client and load different content.") are on the client and server? Could they change during the session? |
+
 ## Code, content and execution
 
 - [Game engine, editor and runtime](engine.md)

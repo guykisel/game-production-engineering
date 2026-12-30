@@ -9,6 +9,14 @@ defines: [early access, soft launch, alpha, beta, retirement]
 
 Record **who can play** and **what the team still supports** separately, by platform or region where necessary.
 
+## Which release?
+
+A team builds the **Release** configuration on Monday, selects a **release candidate** on Tuesday and opens a test region on Friday. What could a player download on Wednesday?
+
+- [Visual Studio’s Release configuration](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-set-debug-and-release-configurations?view=vs-2022) selects build settings. Other tools use [different names](platforms.md#configuration-names-depend-on-the-build-system). Monday’s result says nothing about distribution.
+- A [candidate](../game/releases.md) identifies what the team proposes to ship. Tuesday’s choice doesn’t tell you whether testers got early access.
+- Friday’s event tells you when that region opened. Check the distribution channel and eligibility on Wednesday. A preloaded package can be downloadable before it’s playable.
+
 ## Availability
 
 **Internal**, **limited access** and **publicly available** describe the audience. A **launch** is an event: say what opened, where and to whom. A soft launch might open one region. Steam Early Access lets people buy a playable game before full release.

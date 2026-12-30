@@ -9,7 +9,7 @@ defines: [stale assets, stale content]
 
 Keep the failing package for comparison. Start at the device and work backwards until the installed data differs from the expected version.
 
-An old texture on a console is one example of **stale content**. The editor shows an updated blue sign, but the game still displays the original red sign. Clearing the shared [cache](../terms/caches.md) before comparing the two can remove evidence.
+An old texture on a console is one example of **stale content**. The editor shows an updated blue sign, but the game still displays the original red sign. Clearing the shared [cache](../terms/caches.md "Was the reused item the source file or the processed texture?") before comparing the two can remove evidence.
 
 ## If you can see the problem but not the build records
 

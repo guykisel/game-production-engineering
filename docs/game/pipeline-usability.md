@@ -9,7 +9,7 @@ defines: [pipeline usability, build pipeline usability]
 
 If you’re trying to act on an error message, [check what the result means and who to ask](../working/blocked.md). The examples below are for improving the message itself.
 
-A build can correctly reject a change and still waste half an hour of the author’s time. To check usability, give the result to someone who would normally receive it. Can they tell what happened, what to do next and how to check that it worked?
+A [build](../terms/rendering.md#which-pipeline "Here the delivery pipeline checks a change. A correct rejection can still leave its author guessing.") can correctly reject a change and still waste half an hour of the author’s time. To check usability, give the result to someone who would normally receive it. Can they tell what happened, what to do next and how to check that it worked?
 
 ## What a build error message needs to explain
 
