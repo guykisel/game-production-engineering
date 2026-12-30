@@ -7,13 +7,13 @@ defines: [worker, workers, build worker, build workers, executor, Jenkins agent,
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/worker.md)</span>
 
-A worker runs the job. A workspace contains the files the job uses. Multiple workers can share storage, and one worker can handle multiple workspaces.
+A worker runs the [job](job.md "One worker may run a replacement attempt for a job that started elsewhere."). A workspace contains the files the job uses. Multiple workers can share storage, and one worker can handle multiple workspaces.
 
 ## What runs the work?
 
 In this guide, a **build worker** is the execution environment a build job gets. When counting capacity, say what you counted:
 
-- [Jenkins](https://www.jenkins.io/doc/book/managing/nodes/) calls a place to run work a **node**. An **agent** connects it to the controller. A node can have several **executors**, each a slot for work. Adding slots doesn’t add RAM.
+- [Jenkins](https://www.jenkins.io/doc/book/managing/nodes/) calls a place to run work a **[node](node.md#a-place-to-run-work "In Jenkins this is the machine. It can have several execution slots.")**. An **agent** connects it to the controller. A node can have several **executors**, each a slot for work. Adding slots doesn’t add RAM.
 - A [GitHub-hosted runner](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners) generally gives a job a new virtual machine. The single-CPU option runs in a container on a shared VM. A runner count isn’t a physical machine count.
 - A [Bazel persistent worker](https://bazel.build/remote/persistent) is a long-lived **process** that can handle multiple requests. Restarting that worker needn’t restart the machine.
 

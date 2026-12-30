@@ -7,7 +7,7 @@ defines: [critical path]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/critical-path.md)</span>
 
-The **critical path** is the longest chain of tasks that have to run in order. If you speed up a task outside that chain, the finish time can stay the same. Several paths can tie. This assumes enough resources to run independent tasks together.
+The **[critical path](../terms/path.md "Here a path is a chain of connected tasks, not the location of a file.")** is the longest chain of tasks that have to run in order. If you speed up a task outside that chain, the finish time can stay the same. Several paths can tie. This assumes enough resources to run independent tasks together.
 
 ![Preparation takes four minutes. An eight-minute compile runs beside a fifteen-minute cook. The five-minute packaging step waits for both. Halving compilation leaves the total at 24 minutes.](../figures/path.svg)
 

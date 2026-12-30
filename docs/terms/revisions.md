@@ -7,7 +7,7 @@ defines: [revision, branch, commit, changelist, merge, branch tip]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/revisions.md)</span>
 
-A **revision** identifies a recorded state. The unit matters: a file, a project snapshot and an installed game can have different identifiers. A **branch** is a line of development. Its current end, or **tip**, can move while a build is running.
+A **revision** identifies a recorded state. The unit matters: a file, a project snapshot and an installed [game](game.md "Here the game means the installed software, not the whole project.") can have different identifiers. A **branch** is a line of development. Its current end, or **tip**, can move while a build is running.
 
 ## Which version?
 

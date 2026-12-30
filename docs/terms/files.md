@@ -7,7 +7,7 @@ defines: [file system, directory, path, absolute path, relative path, file permi
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/files.md)</span>
 
-A **file system** organizes files in directories (folders). A **path** tells a program where to look. An **absolute path** starts from a particular root. A **relative path** needs a starting location.
+A **file system** organizes [files](file.md "Two files at the same relative location can contain different bytes.") in directories (folders). A **[path](path.md "A file location, not a chain of dependent tasks.")** tells a program where to look. An **absolute path** starts from a particular root. A **relative path** needs a starting location.
 
 | Path | What it depends on |
 | --- | --- |

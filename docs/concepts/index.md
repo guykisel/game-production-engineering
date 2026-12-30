@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/index.md)</span>
 
-Find an idea by what you need to do. For a quick definition, use the [A–Z glossary](../glossary.md). Jump to [time and capacity](#time-and-capacity), [delivery](#software-delivery), [measurement](#evidence-and-measurement), [operations](#operations-and-economics), [project terms](#project-and-pipeline-terms) or [papers, talks and code](#source-trails).
+Find an idea by what you need to do. For a quick definition, use the [A–Z glossary](../glossary.md). Jump to [production vocabulary](#production-vocabulary), [time and capacity](#time-and-capacity), [delivery](#software-delivery), [measurement](#evidence-and-measurement), [operations](#operations-and-economics), [project terms](#project-and-pipeline-terms) or [papers, talks and code](#source-trails).
 
 ## Code, content and execution
 
@@ -119,6 +119,38 @@ Find an idea by what you need to do. For a quick definition, use the [A–Z glos
 - [Operating model](../terms/operations.md): what will the team keep doing for players after release?
 - [Production phase](../terms/phase.md): a prototype and a release candidate need different evidence.
 - [Release stages](../terms/release.md): ask who can play and what support they expect when a team says “beta.”
+
+## Production vocabulary
+
+### From an edit to a device
+
+- [Game](../terms/game.md) · The project, the program, the session or the player experience?
+- [Change](../terms/change.md) · An edit, a proposed merge or a change in player behavior?
+- [File](../terms/file.md) · What does “the same file” mean?
+- [Path](../terms/path.md) · A location, a route through work or a player’s route?
+- [Tool](../terms/tool.md) · Which program actually did the work?
+- [Target](../terms/target.md) · A named output, destination platform or goal?
+- [Package](../terms/package.md) · A dependency for development or a game for distribution?
+- [Version](../terms/version.md) · Which identifier belongs to which object?
+- [Device](../terms/device.md) · Which hardware did the test actually exercise?
+
+### From a request to a result
+
+- [Service](../terms/service.md) · Running software, a player offering or a promise to a team?
+- [Request](../terms/request.md) · One user action can trigger several attempts.
+- [Node](../terms/node.md) · A machine, a unit of work or part of a scene?
+- [Job](../terms/job.md) · A definition, an execution or a task inside the game?
+- [Step](../terms/step.md) · Which sequence does this step belong to?
+- [Check](../terms/check.md) · The question, the run or the rule that blocks delivery?
+- [Result](../terms/result.md) · What did the status actually establish?
+- [Record](../terms/record.md) · The event, its stored description or a recording of play?
+- [Report](../terms/report.md) · The observation, the file or the dashboard?
+
+### Counting time and effort
+
+- [Team](../terms/team.md) · Who contributes, who depends on the result and who can act?
+- [Work](../terms/work.md) · Effort, machine consumption or items waiting?
+- [Start](../terms/start.md) · Which event started the clock?
 
 ## Source trails
 

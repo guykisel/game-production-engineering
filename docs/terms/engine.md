@@ -9,7 +9,7 @@ defines: [game engine, game editor, editor, runtime, game project, scene, script
 
 A **game engine** provides systems that a game uses to do things like draw a scene, play sounds and respond to input. A **game project** supplies the particular game’s code, content and settings.
 
-An **editor** is a tool for working on the project. A **scene** describes a set of objects and how they fit together. A scene might represent a whole level, a menu or a single reusable door with a handle, a sound and a script. A script is code that tells the engine what to do, such as when to open the door.
+An **editor** is a tool for working on the project. A **[scene](node.md#part-of-the-game "In Godot a scene is a tree of nodes. Other editors organize objects differently.")** describes a set of objects and how they fit together. A scene might represent a whole level, a menu or a single reusable door with a handle, a sound and a script. A script is code that tells the engine what to do, such as when to open the door.
 
 **Runtime** can mean the time when the game is running or the software it needs to run. Editor and runtime code can overlap. Godot’s editor itself runs on the Godot engine.
 

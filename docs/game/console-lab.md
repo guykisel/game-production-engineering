@@ -14,7 +14,7 @@ There are three different jobs here:
 
 - **Schedule the test.** A hosted [CI](../concepts/ci.md) service can queue a request and collect the result.
 - **Drive the session.** A lab machine reserves the kit, installs the package, starts the game and retrieves logs.
-- **Run the game.** The physical target exercises the platform build on the hardware the test calls for.
+- **Run the game.** The physical [target](../terms/device.md "Three kits can run three tests without covering three hardware models.") exercises the platform build on the hardware the test calls for.
 
 The lab can be somewhere else. What matters is access to an eligible device and a supported way to control it. [Epic’s Gauntlet documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/running-gauntlet-tests-in-unreal-engine) describes the target-specific integration needed for console deployment. [GitHub’s self-hosted runners](https://docs.github.com/en/actions/concepts/runners/self-hosted-runners) illustrate the distinction between hosted scheduling and execution on your own machines.
 

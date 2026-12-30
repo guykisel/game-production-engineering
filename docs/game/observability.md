@@ -7,7 +7,7 @@ defines: [workflow observability, behavioral analysis]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/observability.md)</span>
 
-A successful operation can still deliver the wrong result, arrive too late or require a workaround. **Observability** is the ability to tell what happened. Keep evidence from successful, failed and interrupted work so you can compare them.
+A successful operation can still deliver the wrong [result](../terms/result.md "A successful processing step can still leave the designer looking at an old level."), arrive too late or require a workaround. **Observability** is the ability to tell what happened. Keep evidence from successful, failed and interrupted work so you can compare them.
 
 Suppose a level designer selects **Preview on device**. The editor sends a request, a worker prepares the changed content and a device opens the level. The worker reports success before the device loads anything.
 

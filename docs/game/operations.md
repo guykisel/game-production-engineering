@@ -8,7 +8,7 @@ tags: [Explainer, Operations]
 
 Start with [what people depend on](../service-behind.md). “QA can install the right build by nine” gives the team something to check even on days when the scheduler reports no errors.
 
-Check what the pipeline delivers, whether people can [use the result](pipeline-usability.md) and [how much work keeps it running](../hidden-work.md). Compare that effort over time. A team can meet every deadline by spending progressively more of each week on recovery.
+Check what the pipeline delivers, whether people can [use the result](pipeline-usability.md) and [how much work keeps it running](../hidden-work.md "Count operator attention separately from the hours a machine stays busy."). Compare that effort over time. A team can meet every deadline by spending progressively more of each week on recovery.
 
 A pipeline has several users with different deadlines. An artist may need to preview one asset while the editor is open. A test group may need twenty machines ready at the start of a session. A [release](../terms/release.md) team may need to reproduce an older build.
 

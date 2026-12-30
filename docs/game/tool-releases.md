@@ -8,7 +8,7 @@ tags: [Explainer, Workspaces, Delivery, Operations]
 
 Publishing an update, distributing it and confirming which version ran are separate events.
 
-For example, a tools team fixes a crash in an animation exporter. Version 2.4 passes its tests. To release it, someone copies the new files into each game team’s Perforce depot and submits a changelist. That’s **re-[vendoring](../terms/toolchains.md)** the tool.
+For example, a tools team fixes a crash in an animation [exporter](../terms/tool.md "Check the executable the editor selected, not just the version available for download."). Version 2.4 passes its tests. To release it, someone copies the new files into each game team’s Perforce depot and submits a changelist. That’s **re-[vendoring](../terms/toolchains.md)** the tool.
 
 On Friday, someone reports the same crash. Did the fix work?
 

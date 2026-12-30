@@ -15,7 +15,7 @@ Suppose a designer lengthens the warning before a bridge collapses. The team wan
 | Time | What the pipeline does | What someone can verify |
 | --- | --- | --- |
 | 1:10 | [Continuous integration](../concepts/ci.md "Here the team checks the merged edit. The test device hasn’t received it yet.") checks the merged change. | The saved encounter passes the timing rule. Nobody has tried it on a device yet. |
-| 1:20 | Deploys client package 42, content set B and server 17 to an isolated test environment. | An automated client joins server 17, loads B and triggers the warning. |
+| 1:20 | Deploys client [package](../terms/package.md#on-a-player-device "This is an installable output, not an editor dependency.") 42, content set B and server 17 to an isolated test environment. | An automated client joins server 17, loads B and triggers the warning. |
 | 1:30 | Makes that combination available in the internal launcher. | QA can install it on demand without asking a programmer for a build. |
 | 1:45 | The organizer selects that combination for the session. The launcher installs it on the reserved kits. | Launch and connection records confirm [what each kit ran](../trace.md). |
 | 2:05 | Deploys the next qualifying change to the automated test environment. | The playtest continues with the selected versions on a separate server. |

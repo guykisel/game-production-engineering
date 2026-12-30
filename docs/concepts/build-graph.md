@@ -7,7 +7,7 @@ defines: [build graph, dependency graph, build target, dependency edge, target, 
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/concepts/build-graph.md)</span>
 
-A target names something to build. A dependency edge records a prerequisite. A graph of declared dependencies can miss inputs that the tools actually read.
+A target names something to build. A dependency edge records a prerequisite. In a diagram, a [node](../terms/node.md#a-piece-of-work "A unit of scheduled work can move between machines.") can represent a target or a task. Check the legend before counting machines. A graph of declared dependencies can miss inputs that the tools actually read.
 
 ## Needed when?
 

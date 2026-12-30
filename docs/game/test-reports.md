@@ -6,7 +6,7 @@ tags: [Worked example, Verification, Delivery]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/test-reports.md)</span>
 
-Before clearing a release candidate, match the required [test cases](../terms/tests.md "One save-loading case can require separate results for desktop and handheld.") to the results for each installed [package](../terms/build.md) and device. If a required result is missing, keep that check open. A passing report from another package cannot close it.
+Before clearing a release candidate, match the required [test cases](../terms/tests.md "One save-loading case can require separate results for desktop and handheld.") to the results for each installed [package](../terms/package.md#on-a-player-device "Match the output installed for this attempt, not just the proposed release number.") and device. If a required result is missing, keep that check open. A passing [report](../terms/report.md "A dashboard can combine records that came from different devices or builds.") from another package cannot close it.
 
 ## A handheld save fails to load
 

@@ -10,7 +10,7 @@ A worker can finish a test, a collector can receive a report and a release check
 
 ## Change only the delivery order
 
-Use four messages about a single save upgrade. Assume one [package](../terms/build.md) per target per candidate, and one worker execution per attempt. The plan requires the desktop result for candidate 42 and the outcome of a requested handheld retry for that candidate.
+Use four messages about a single save upgrade. Assume one [package](../terms/package.md#on-a-player-device) per target per candidate, and one worker execution per attempt. The plan requires the desktop result for candidate 42 and the outcome of a requested handheld retry for that candidate.
 
 - A: desktop 42, attempt 1, pass.
 - B: handheld 42, attempt 1, fail.

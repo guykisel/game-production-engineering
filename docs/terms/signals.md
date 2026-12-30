@@ -7,7 +7,7 @@ defines: [event, log, metric, instrumentation, correlation ID, sampling]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/signals.md)</span>
 
-An **event** is something that happened, such as a package installation finishing. A **log** is a record of activity. A **metric** is a measurement, such as the number of completed installations per hour. **Instrumentation** is the code or configuration that makes observations available.
+An **event** is something that happened, such as a package installation finishing. A **log** is a [record](record.md "One installation can leave entries in several logs.") of activity. A **metric** is a measurement, such as the number of completed installations per hour. **Instrumentation** is the code or configuration that makes observations available.
 
 ## One installation, several observations
 

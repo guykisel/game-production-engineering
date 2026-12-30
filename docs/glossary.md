@@ -28,7 +28,9 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Cache](terms/caches.md).** Stored data or results kept for reuse.
 - **[Cache key](terms/invalidation.md).** An identifier used to look up a previously computed result.
 - **[CD](concepts/cd.md).** Continuous delivery (ready to release) or continuous deployment (usually automatic deployment to production). Specify the destination for [internal builds](game/internal-delivery.md).
+- **[Change](terms/change.md).** An edit, a submission or a difference in behavior. One submission can contain several edits.
 - **[Changelist](terms/revisions.md).** In Perforce P4, a group of changes that may be pending or submitted.
+- **[Check](terms/check.md).** An assessment against a rule. Reporting a problem and blocking a submission are separate decisions.
 - **[Checksum](terms/archives.md).** A value calculated from data to help detect changes.
 - **[CI](concepts/ci.md).** Continuous integration. Merge changes frequently and check that they work together.
 - **[Clean build](terms/clean.md).** A build that starts without selected old outputs. It can still use a cache.
@@ -55,6 +57,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Dependency](concepts/build-graph.md).** Something else a task or output needs.
 - **[Dependency discovery](terms/invalidation.md).** Identifying inputs a step uses, such as included headers.
 - **[Depot](terms/p4-paths.md).** A named store of versioned files in P4.
+- **[Device](terms/device.md).** Hardware or a virtual destination used for a task. Several units can represent a single model.
 - **[DevOps](scope.md).** Practices that connect software development and operations.
 - **[Distribution](terms/distributions.md).** In statistics, which values occur and how often.
 - **[DLL](terms/libraries.md).** Dynamic-link library. A separate library a Windows program can load.
@@ -73,10 +76,12 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Exit code](terms/execution.md).** A status a program returns when it exits. Check what the tool means by success.
 - **[False negative](terms/failure.md).** A check misses a problem it was meant to catch.
 - **[False positive](terms/failure.md).** A check reports a problem that isn’t there.
+- **[File](terms/file.md).** A named collection of data. Matching names don’t guarantee matching contents.
 - **[File system](terms/files.md).** The way files and directories are organized and accessed.
 - **[Flaky test](flaky.md).** A test with inconsistent results under apparently identical conditions. The cause may be in the game.
 - **[Frame](terms/rendering.md).** One image in a sequence the game displays.
 - **[Frame budget](terms/game-loop.md).** Time available per frame at a target frame rate.
+- **[Game](terms/game.md).** The project, running program, session or ongoing player experience.
 - **[Game engine](terms/engine.md).** Software that provides systems a game uses, such as rendering and audio.
 - **[Game loop](terms/game-loop.md).** Repeated processing of input, updates to the world and preparation of frames.
 - **[Gate](terms/lint.md).** A check or decision that can stop work from moving to the next step.
@@ -98,7 +103,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Interface](terms/interfaces.md).** The way parts of a system interact, including what each side can expect.
 - **[Invalidation](terms/invalidation.md).** Deciding that a previous result can no longer be assumed usable.
 - **[IOPS](terms/io.md).** Input/output operations per second. The data rate also depends on operation size.
-- **[Job](terms/build.md).** A unit of work assigned to an automation system.
+- **[Job](terms/job.md).** A unit of work assigned to an automation system.
 - **[Kernel](terms/virtualization.md).** The part of an operating system that manages resources for programs.
 - **[Kit](game/playtests.md).** Here, a device used to develop or test a game on a target platform.
 - **[Latency](game/network-tests.md).** Delay between specified points. Distinguish one-way delay from round-trip time.
@@ -116,17 +121,18 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Metric](terms/signals.md).** A measurement such as completed builds per hour.
 - **[Mipmap](terms/rendering.md).** A set of progressively smaller versions of a texture.
 - **[Mock](terms/test-evidence.md).** A substitute that checks expected interactions in a test.
+- **[Node](terms/node.md).** One item in a graph. It might represent a machine, a group of tasks or an object in a scene.
 - **[Object file](terms/compilation.md).** Compiled output that can still need linking before it can run.
 - **[Offline-capable](terms/connectivity.md).** The stated activity can work without a network connection under the stated conditions.
 - **[P4](terms/p4-paths.md).** Perforce’s version control system. Also the name of its command-line client.
 - **[P4 stream](terms/p4-streams.md).** A line of development with rules for paths and the flow of changes.
 - **[P4 sync](terms/p4-sync.md).** Updating the workspace to requested depot revisions and recording the synced state.
 - **[P4V](terms/p4-shelves.md).** Perforce’s visual client for working with files and changelists.
-- **[Package](game/packaging.md).** Files put together for distribution or installation.
+- **[Package](terms/package.md).** Files put together for distribution or installation.
 - **[Packet](terms/network.md).** A unit of data carried by a network.
 - **[Pass rate](game/test-reports.md#three-pass-rates-for-one-candidate).** The share that passed. Say whether you counted attempts, cases with results or all required cases.
 - **[Patch](terms/downloads.md).** An update to an existing installation.
-- **[Path](terms/files.md).** A location such as a folder or file name relative to a starting point or root.
+- **[Path](terms/path.md).** A location such as a folder or file name relative to a starting point or root.
 - **[Percentile](terms/distributions.md).** A value describing a position within ordered observations. Check the calculation method.
 - **[Performance](game/client-performance.md#which-performance-changed).** Name the activity being timed. Drawing a frame and delivering a build require different measurements.
 - **[Pinning](terms/toolchains.md).** Selecting a specific version of a dependency instead of letting it change freely.
@@ -148,11 +154,15 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Race condition](terms/interfaces.md).** A problem where correctness depends on how overlapping operations happen to be ordered.
 - **[RAM](terms/resources.md).** Random-access memory. Holds instructions and data in use.
 - **[Recall](concepts/precision.md).** Of all the real problems in scope, the fraction found.
+- **[Record](terms/record.md).** A stored description of something. Several records can refer to one event.
 - **[Regression test](terms/tests.md).** A check that previously working behavior still works.
 - **[Release](terms/release.md#which-release).** A build configuration, a version intended for distribution or the event that makes it available.
 - **[Release train](game/release-trains.md).** Recurring opportunity to ship a group of changes.
 - **[Rendering](terms/rendering.md).** Producing an image from a scene.
+- **[Report](terms/report.md).** An account of what happened. A tester, a result file and a dashboard can describe different observations.
 - **[Reproducible build](concepts/reproducibility.md).** Others can recreate the specified outputs byte for byte from the same sources, environment and instructions.
+- **[Request](terms/request.md).** A call for work or information. A retry can repeat the call without creating a new user need.
+- **[Result](terms/result.md).** An outcome for a named operation and attempt. A successful install doesn’t prove that a save loaded.
 - **[Retry](flaky.md).** Another attempt at the same task. Preserve the first result even if the next one passes.
 - **[Revision](terms/revisions.md).** A recorded state of a file or set of files.
 - **[Runner](terms/worker.md).** A system that picks up and runs automation jobs. Exact usage varies by tool.
@@ -163,6 +173,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[SDK](terms/platforms.md#sdk-and-toolchain).** Software development kit. Tools, libraries or other resources for developing for a platform or service.
 - **[Serialization](terms/serialization.md).** Representing data in a form that can be stored or sent.
 - **[Server](terms/client-server.md).** A program that provides a service to clients. Also used for the machine running it.
+- **[Service](terms/service.md).** Work performed for a caller or an ongoing commitment to users. Say which outcome they need.
 - **[Shader](terms/rendering.md).** A program that can run on the GPU to help produce an image.
 - **[Shelf](terms/p4-shelves.md).** A server-side copy of pending work in P4, distinct from both current local edits and submitted revisions.
 - **[Skipped](sources/test-reports.md#when-success-includes-a-skip).** A job or case was left out. Check which tool applied the label and whether the work was required.
@@ -172,14 +183,17 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Source code](terms/compilation.md).** Instructions written in a programming language.
 - **[SRE](role/operations.md).** Site reliability engineering. Applying software engineering to running reliable services.
 - **[Stakeholder](practice/stakeholders.md).** Someone with an interest in the outcome, whether or not they can approve a change.
+- **[Start](terms/start.md).** The event that begins a measurement. Submitting a job and starting execution can be minutes apart.
 - **[State](terms/interfaces.md).** Information retained by a system, such as which version is recommended.
 - **[Static analysis](concepts/static.md).** Checking code or data without running the program being checked.
+- **[Step](terms/step.md).** One action in a procedure. Identify the procedure before interpreting a step number.
 - **[Streaming](terms/game-loop.md).** In level streaming, loading and unloading parts of the world during play.
 
 ## T–Z
 
-- **[Target](concepts/build-graph.md).** Something the build system can make. In “target hardware,” the device the game must run on.
+- **[Target](terms/target.md).** Something the build system can make. In “target hardware,” the device the game must run on.
 - **[Task–technology fit](practice/tool-fit.md).** How well a tool supports the work someone needs to do.
+- **[Team](terms/team.md).** The people contributing to, depending on or responsible for particular work. Name the group you counted.
 - **[Test case](terms/tests.md).** A check of a particular behavior under stated conditions.
 - **[Test double](terms/test-evidence.md).** A substitute for a real component in a test.
 - **[Test fixture](terms/tests.md).** Setup that puts the system in the state a test needs.
@@ -193,6 +207,7 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Toil](concepts/toil.md).** Repetitive operational work that leaves little lasting improvement.
 - **[Toolchain](terms/platforms.md).** The tools used together to produce an output, such as a compiler and linker.
 - **[Trace](concepts/traces.md).** A record of the steps involved in handling one request.
+- **[Tool](terms/tool.md).** A program or feature that performs a task. An editor button may start a separate program.
 - **[Trigger](terms/automation.md).** An association between an event and an action.
 - **[Typemap](terms/p4-types.md).** P4 defaults for assigning file types to newly added files based on their paths.
 - **[Unit test](terms/tests.md).** A check of a small piece of behavior in isolation.
@@ -200,10 +215,11 @@ These are the meanings used in this guide. Follow a term for examples and [other
 - **[Variance](terms/distributions.md).** A measure of spread based on squared distances from the mean.
 - **[Vendoring](terms/toolchains.md).** Keeping a copy of a dependency with the project.
 - **[Verification](concepts/verification.md).** Checking whether specified requirements were met.
-- **[Version](terms/revisions.md#which-version).** Say whether the identifier belongs to source, an installed package or active content.
+- **[Version](terms/version.md).** Say whether the identifier belongs to source, an installed package or active content.
 - **[Vertical slice](terms/phase.md).** A small section of a game built to show how the pieces work together at the intended quality.
 - **[Virtual machine](terms/virtualization.md).** A computer with virtual hardware that runs its own operating system kernel.
 - **[Webhook](terms/automation.md).** An HTTP request sent to a configured receiver when an event occurs.
+- **[Work](terms/work.md).** Specify the unit: tasks, human effort, machine use or elapsed time.
 - **[Worker](terms/worker.md).** An environment or process that carries out work.
 - **[Working directory](terms/execution.md).** The starting folder for relative file paths.
 - **[Workload](terms/workload.md).** The amount and mix of work a system handles.

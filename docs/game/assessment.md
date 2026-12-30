@@ -6,9 +6,11 @@ tags: [Explainer, Measurement, Builds, Playtesting]
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/assessment.md)</span>
 
-Measure from a change reaching the main branch to confirmation that the intended version is playable. The fastest observed time describes only one change.
+Measure from a [change](../terms/change.md "This clock starts when the change reaches the shared branch, not at the first local edit.") reaching the main branch to confirmation that the intended version is playable. The fastest observed time describes only one change.
 
 Use the missed sessions to check whether [additional capacity](../sources/investment.md#equipment-and-service-budgets) would have helped.
+
+Compare [different starting events](../terms/start.md "Admission, pickup and compilation can each give a different start time.") and separate [effort from elapsed time](../terms/work.md).
 
 ## What telemetry is available?
 

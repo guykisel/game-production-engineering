@@ -27,7 +27,7 @@ A team builds the **Release** configuration on Monday, selects a **release candi
 
 - **Active development:** new features or content are planned.
 - **Maintenance:** the team still supports a defined scope of fixes or compatibility work.
-- **Sunset:** the team is winding down a specified service or version.
+- **Sunset:** the team is winding down a specified service or [version](version.md "Identify the supported client, content or service version before withdrawing it.").
 - **Retired:** the named obligation has ended. Specify the date and what stopped.
 
 Delisting ends new sales through a channel. A server shutdown ends a network service. Ending patches is another decision. A game could be delisted, still playable and still receiving fixes.

@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/terms/index.md)</span>
 
-[A–Z glossary](../glossary.md) for quick definitions · [Reference catalog](../concepts/index.md) for why each idea matters
+[Production vocabulary](#production-vocabulary) by task · [A–Z glossary](../glossary.md) for quick definitions · [Reference catalog](../concepts/index.md) for why each idea matters
 
 “An indie game in beta” tells you surprisingly little about the build it needs tomorrow. Start with whichever detail changes the decision. These are conventions for this guide, not an industry standard.
 
@@ -24,6 +24,12 @@ All seven descriptions could apply to **one hypothetical project at the same tim
 - **Several names for related things.** Compare [runner, worker, node and executor](worker.md#what-runs-the-work) before counting how many jobs can run. Compare [clean, fresh and cold](clean.md#what-did-you-reset) before repeating a build.
 - **A number with several meanings.** Try [two devices and two saves](../concepts/coverage.md#two-devices-and-two-saves), then see how [one retry changes the pass rate](../game/test-reports.md#three-pass-rates-for-one-candidate).
 - **A problem without a name.** [Start with what happened](../start.md) or [find an idea by what you need to do](../concepts/index.md).
+
+## Production vocabulary
+
+- **From an edit to a device:** [game](game.md "The project, the program, the session or the player experience?") · [change](change.md "An edit, a proposed merge or a change in player behavior?") · [file](file.md "What does “the same file” mean?") · [path](path.md "A location, a route through work or a player’s route?") · [tool](tool.md "Which program actually did the work?") · [target](target.md "A named output, destination platform or goal?") · [package](package.md "A dependency for development or a game for distribution?") · [version](version.md "Which identifier belongs to which object?") · [device](device.md "Which hardware did the test actually exercise?")
+- **From a request to a result:** [service](service.md "Running software, a player offering or a promise to a team?") · [request](request.md "One user action can trigger several attempts.") · [node](node.md "A machine, a unit of work or part of a scene?") · [job](job.md "A definition, an execution or a task inside the game?") · [step](step.md "Which sequence does this step belong to?") · [check](check.md "The question, the run or the rule that blocks delivery?") · [result](result.md "What did the status actually establish?") · [record](record.md "The event, its stored description or a recording of play?") · [report](report.md "The observation, the file or the dashboard?")
+- **Counting time and effort:** [team](team.md "Who contributes, who depends on the result and who can act?") · [work](work.md "Effort, machine consumption or items waiting?") · [start](start.md "Which event started the clock?")
 
 ## When people use the same word differently
 

@@ -19,7 +19,7 @@ defines: [agent, agents, build agent, AI agent, navigation agent, telemetry agen
 
 ## Build agent
 
-In [Jenkins](https://www.jenkins.io/doc/book/managing/nodes/), an agent is a process that connects a node to the controller. Several **executors** on that node can run jobs. [Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) describes an agent as the computing infrastructure with the software installed, running one job at a time.
+In [Jenkins](https://www.jenkins.io/doc/book/managing/nodes/), an agent is a process that connects a [node](node.md#a-place-to-run-work "The node hosts work. The agent connects it to the controller.") to the controller. Several **executors** on that node can run jobs. [Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) describes an agent as the computing infrastructure with the software installed, running one job at a time.
 
 “We have six agents” doesn’t tell you how many console builds can run together. Count [eligible job slots](../game/build-farms.md "A slot without the required platform tools can’t take this job.") and check what they share. Compare [workers, runners and executors](worker.md#what-runs-the-work).
 

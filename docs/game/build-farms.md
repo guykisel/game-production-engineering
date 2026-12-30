@@ -7,7 +7,7 @@ defines: [build farm, build farms, eligible worker, eligible workers, build queu
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/game-production-engineering/edit/main/docs/game/build-farms.md)</span>
 
-A build farm assigns [jobs](../terms/build.md) to [workers](../terms/worker.md#what-runs-the-work "Count places where this job can run. Several slots may share one machine."). A worker might be a whole machine or one of several environments sharing it. A job might need a particular toolchain, target SDK, operating system or amount of memory. An **eligible worker** meets those requirements. It might still be busy.
+A build farm assigns [jobs](../terms/job.md "One request can schedule jobs on several platforms, each with its own retries.") to [workers](../terms/worker.md#what-runs-the-work "Count places where this job can run. Several slots may share one machine."). A worker might be a whole machine or one of several environments sharing it. A job might need a particular toolchain, [target](../terms/target.md "The SDK is for the platform the output must support.") SDK, operating system or amount of memory. An **eligible worker** meets those requirements. It might still be busy.
 
 A farm has ten workers in this example. Eight can compile desktop code. The remaining two are the only ones set up to [cook](content-builds.md) for a second target. When those two are busy, another cook waits even if all eight desktop workers are idle.
 
